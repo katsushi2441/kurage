@@ -256,7 +256,9 @@ function policyStatus(state, now = new Date()) {
   const cooldownHours = numberEnv('KURAGE_SHORTS_UPLOAD_COOLDOWN_HOURS', DEFAULT_COOLDOWN_HOURS);
   const maxUploadsPerDay = numberEnv('KURAGE_SHORTS_UPLOAD_MAX_PER_DAY', DEFAULT_MAX_UPLOADS_PER_DAY);
   const timeZone = stringEnv('KURAGE_SHORTS_UPLOAD_TIME_ZONE', DEFAULT_POLICY_TIME_ZONE);
-  const records = uploadRecords(state);
+  // 手で指示して上げた分（manual: true・upload <jobId>）は、自動の1日1本の待ち時間と上限に数えない（2026-12-01 ユーザー指示
+  // 「必ず１日１本は今まで通り、自動で上げたい。それとは別枠で、手動で1個ー2個指示してあげたりしたい」）
+  const records = uploadRecords(state).filter((item) => !item.manual);
   const latest = records
     .map((item) => ({ ...item, uploadedAtMs: Date.parse(item.uploadedAt) || 0 }))
     .sort((a, b) => b.uploadedAtMs - a.uploadedAtMs)[0];
@@ -569,7 +571,7 @@ function markJobUploaded(item, upload) {
   saveJson(item.jobFile, next);
 }
 
-function recordUpload(state, item, upload, announcement = undefined) {
+function recordUpload(state, item, upload, announcement = undefined, manual = false) {
   const next = {
     ...state,
     uploads: [
@@ -583,12 +585,45 @@ function recordUpload(state, item, upload, announcement = undefined) {
         uploadedAt: new Date().toISOString(),
         kurageUrl: item.kurageUrl,
         announcement,
+        ...(manual ? { manual: true } : {}),
       },
     ],
     updatedAt: new Date().toISOString(),
   };
   saveJson(STATE_PATH, next);
   return next;
+}
+
+/**
+ * 指示した1本を上げる（手動・別枠）。自動の待ち時間・1日の上限は見ないし、数えない（記録に manual: true）。
+ * 上げたら動画の記録に youtube_url を付けるので、自動のほうが同じ動画を上げ直すことはない。
+ *   node scripts/watch-kurage-shorts-upload.mjs upload <jobId> [<jobId> ...]
+ */
+async function uploadManual(jobIds) {
+  let state = readState();
+  const youtubeAuth = youtubeAuthStatus(state);
+  if (youtubeAuth.required) return { ok: false, reason: 'youtube-reauth-required', youtubeAuth };
+  const results = [];
+  for (const jobId of jobIds) {
+    const item = loadItemByJobId(jobId);
+    const job = item ? readJson(item.jobFile, null) : null;
+    if (!item || !job) { results.push({ jobId, ok: false, reason: 'no-job' }); continue; }
+    if (isPosted(job)) { results.push({ jobId, ok: false, reason: 'already-posted', youtubeUrl: job.youtube_url }); continue; }
+    if (job.status !== 'done') { results.push({ jobId, ok: false, reason: `status-${job.status}` }); continue; }
+    if (!existsSync(item.videoFile)) { results.push({ jobId, ok: false, reason: 'no-video' }); continue; }
+    log('Uploading Kurage short to YouTube (manual)', { jobId, title: item.title });
+    try {
+      const upload = uploadToYoutube(item);
+      markJobUploaded(item, upload);
+      const announcement = await announceUpload(item, upload);
+      state = recordUpload(state, item, upload, announcement, true);
+      results.push({ jobId, ok: true, title: item.title, youtubeUrl: upload.youtubeUrl });
+    } catch (error) {
+      recordFailure(state, item, error);
+      results.push({ jobId, ok: false, reason: String(error instanceof Error ? error.message : error).slice(0, 500) });
+    }
+  }
+  return { ok: results.every((r) => r.ok), results };
 }
 
 function loadItemByJobId(jobId) {
@@ -809,6 +844,10 @@ try {
   } else if (command === 'run-once') {
     const result = await runOnce({ force: process.argv.includes('--force') });
     console.log(JSON.stringify(result, null, 2));
+  } else if (command === 'upload') {
+    const ids = process.argv.slice(3).filter((x) => !x.startsWith('--'));
+    if (!ids.length) throw new Error('usage: upload <jobId> [<jobId> ...]');
+    console.log(JSON.stringify(await uploadManual(ids), null, 2));
   } else if (command === 'announce-last') {
     const result = await announceLast();
     console.log(JSON.stringify(result, null, 2));
