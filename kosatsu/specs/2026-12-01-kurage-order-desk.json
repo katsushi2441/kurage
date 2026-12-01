@@ -1,0 +1,108 @@
+{
+  "slug": "2026-12-01-kurage-order-desk",
+  "title": "見積管理システム｜見積から出荷まで「いま誰待ちか」が分かる Kurage Order Desk",
+  "blog_url": "https://exbridge.jp/vibeblog/2026-12-01-kurage-order-desk-mitsumori-kanri.html",
+  "summary": "見積依頼から仕入先への確認・入金待ち・発注・出荷までを、案件ごとに「いま誰待ちか」と「何日止まっているか」で並べる見積管理システム Kurage Order Desk を1分で紹介します。",
+  "keywords": [
+    "見積管理システム",
+    "受発注管理",
+    "案件管理",
+    "入金待ち",
+    "MCP",
+    "AI",
+    "Kurage Order Desk"
+  ],
+  "bgm": "kpvgen/outputs/acestep_queue/kosatsu-tension-bgm-01.mp3",
+  "bgm_volume": 0.17,
+  "scenes": [
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-2026-12-01-ai-engineer-nenshu-8s.mp4",
+      "bg_start": 0,
+      "kicker": "見積管理システム",
+      "headline": "いま誰待ちか分かる",
+      "narration": "見積依頼から出荷までを、案件ごとに、いま誰待ちかで並べる見積管理システム、Kurage Order Deskを作りました。",
+      "reading": "みつもりいらいから、しゅっかまでを、あんけんごとに、いま、だれまちかで並べる、みつもり管理システム、クラゲ、オーダーデスクを作りました。",
+      "telops": [
+        "見積から出荷まで【誰待ちか】",
+        "【Kurage Order Desk】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-01-kurage-order-desk/s1.png",
+      "bg_marks": [
+        [
+          14,
+          330,
+          1032,
+          110
+        ]
+      ],
+      "kicker": "よくある困りごと",
+      "headline": "返事待ちのつもりが…",
+      "narration": "案件が十件を超えると、どれが自分の番で、どれが返事待ちなのか、受信箱を読み返さないと分からなくなります。",
+      "reading": "あんけんが、じゅっけんを超えると、どれが自分の番で、どれが、へんじまちなのか、じゅしんばこを読み返さないと、分からなくなります。",
+      "telops": [
+        "どれが【自分の番】か分からない",
+        "【一週間止まっていた】ことも"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-01-kurage-order-desk/s2.png",
+      "bg_marks": [
+        [
+          14,
+          305,
+          1032,
+          250
+        ]
+      ],
+      "kicker": "段階で決まる",
+      "headline": "誰待ちが一目で",
+      "narration": "段階を決めると、当社待ち、お客様待ち、仕入先待ちが決まり、止まっている日数の長い順に並びます。",
+      "reading": "だんかいを決めると、とうしゃまち、おきゃくさままち、しいれさきまちが決まり、止まっている日数の長い順に、並びます。",
+      "telops": [
+        "【当社・お客様・仕入先】待ち",
+        "【止まっている日数】の順に"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-01-kurage-order-desk/s3.png",
+      "bg_marks": [
+        [
+          14,
+          500,
+          1032,
+          300
+        ]
+      ],
+      "kicker": "AIと一緒に",
+      "headline": "メールから案件を更新",
+      "narration": "AIがメールを読んで、案件の記録を足し、段階を進めます。AIは案件を消せず、したことはすべて記録に残ります。",
+      "reading": "エーアイが、メールを読んで、あんけんの記録を足し、だんかいを進めます。エーアイは、あんけんを消せず、したことは、すべて記録に残ります。",
+      "telops": [
+        "【AIがメールを読んで】更新",
+        "したことは【すべて記録】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-01-kurage-order-desk/s4.png",
+      "bg_marks": [
+        [
+          14,
+          330,
+          1032,
+          300
+        ]
+      ],
+      "kicker": "デモあり",
+      "headline": "触って確かめる",
+      "narration": "架空の会社のデータで触れるデモがあります。続きは、エクスブリッジのブログで。",
+      "reading": "かくうの会社のデータで、さわれるデモがあります。続きは、エクスブリッジのブログで。",
+      "telops": [
+        "架空の会社の【デモ】あり",
+        "続きは【エクスブリッジのブログ】で"
+      ]
+    }
+  ],
+  "kurage_job_id": "d5aa1248ed92bce3"
+}

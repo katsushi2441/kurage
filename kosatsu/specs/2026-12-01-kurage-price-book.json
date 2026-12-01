@@ -1,0 +1,108 @@
+{
+  "slug": "2026-12-01-kurage-price-book",
+  "title": "価格表の管理システム｜メーカーの価格表で売価を点検する Kurage Price Book",
+  "blog_url": "https://exbridge.jp/vibeblog/2026-12-01-kurage-price-book-kakakuhyo-kanri.html",
+  "summary": "メーカーの価格表と売価の式で、通販サイトの売価を点検し、直すところを値付けの案にまとめる価格表・価格設定の管理システム Kurage Price Book を1分で紹介します。",
+  "keywords": [
+    "価格表 管理システム",
+    "価格設定",
+    "値付け",
+    "売価",
+    "通販",
+    "AI",
+    "Kurage Price Book"
+  ],
+  "bgm": "kpvgen/outputs/acestep_queue/kosatsu-tension-bgm-01.mp3",
+  "bgm_volume": 0.17,
+  "scenes": [
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-2026-12-01-ai-engineer-nenshu-8s.mp4",
+      "bg_start": 0,
+      "kicker": "価格表の管理システム",
+      "headline": "売価を点検する",
+      "narration": "メーカーの価格表で、通販サイトの売価を点検する、価格表と価格設定の管理システム、Kurage Price Bookを作りました。",
+      "reading": "メーカーの、かかくひょうで、つうはんサイトの、ばいかを点検する、かかくひょうと、かかくせっていの管理システム、クラゲ、プライスブックを作りました。",
+      "telops": [
+        "メーカーの価格表で【売価を点検】",
+        "【Kurage Price Book】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-01-kurage-price-book/s1.png",
+      "bg_marks": [
+        [
+          14,
+          272,
+          1032,
+          310
+        ]
+      ],
+      "kicker": "よくある困りごと",
+      "headline": "直し漏れが残る",
+      "narration": "価格表が変わるたびに売価を直していると、品数が数千になったところで、値上げの反映漏れや、定価を超えた売価が残ります。",
+      "reading": "かかくひょうが変わるたびに、ばいかを直していると、ひんすうが、すうせんになったところで、ねあげの、はんえいもれや、ていかを超えた、ばいかが残ります。",
+      "telops": [
+        "【値上げの反映漏れ】",
+        "【定価を超えた売価】が残る"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-01-kurage-price-book/s2.png",
+      "bg_marks": [
+        [
+          14,
+          460,
+          1032,
+          110
+        ]
+      ],
+      "kicker": "しくみ",
+      "headline": "価格表と式で点検",
+      "narration": "価格表を取り込み、メーカーごとの売価の式と突き合わせて、直すところを案にまとめます。",
+      "reading": "かかくひょうを取り込み、メーカーごとの、ばいかの式と、突き合わせて、直すところを、案にまとめます。",
+      "telops": [
+        "【売価の式】と突き合わせ",
+        "直すところを【案にまとめる】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-01-kurage-price-book/s3.png",
+      "bg_marks": [
+        [
+          14,
+          85,
+          1032,
+          640
+        ]
+      ],
+      "kicker": "値付けの案",
+      "headline": "理由つきで並ぶ",
+      "narration": "案には、なぜ直すのかが一行で付きます。理由を見て、承認か見送りをその場で決められます。",
+      "reading": "案には、なぜ直すのかが、いちぎょうで付きます。理由を見て、しょうにんか、みおくりを、その場で決められます。",
+      "telops": [
+        "案には【理由が1行】",
+        "【承認・見送り】をその場で"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-01-kurage-price-book/s4.png",
+      "bg_marks": [
+        [
+          14,
+          220,
+          1032,
+          195
+        ]
+      ],
+      "kicker": "AIとの線引き",
+      "headline": "売価を決めるのは人",
+      "narration": "AIは案を出せますが、売価は変えられません。決めるのは人です。続きは、エクスブリッジのブログで。",
+      "reading": "エーアイは、案を出せますが、ばいかは、変えられません。決めるのは人です。続きは、エクスブリッジのブログで。",
+      "telops": [
+        "AIは【売価を変えられない】",
+        "続きは【エクスブリッジのブログ】で"
+      ]
+    }
+  ],
+  "kurage_job_id": "d1ce68e9d83bb449"
+}
