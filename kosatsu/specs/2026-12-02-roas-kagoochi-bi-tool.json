@@ -1,0 +1,127 @@
+{
+  "slug": "2026-12-02-roas-kagoochi-bi-tool",
+  "title": "ROASとカゴ落ちをBIツールで｜Kurage BI Base に足したこと",
+  "blog_url": "https://exbridge.jp/vibeblog/2026-12-02-roas-kagoochi-bi-tool.html",
+  "summary": "AIが集計するBIツール Kurage BI Base に、税込どうしのROAS、日本時間でそろえたSearch Console、商品ごとの検索広告の費用、カゴ落ちの商品を足しました。何がよくなって、どう分析に使えるかを1分で紹介します。",
+  "keywords": [
+    "ROAS",
+    "BIツール",
+    "カゴ落ち",
+    "広告費用対効果",
+    "ECサイト 分析",
+    "Search Console",
+    "Kurage BI Base"
+  ],
+  "bgm": "kpvgen/outputs/acestep_queue/kosatsu-tension-bgm-01.mp3",
+  "bgm_volume": 0.17,
+  "scenes": [
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-2026-12-01-ai-engineer-nenshu-8s.mp4",
+      "bg_start": 0,
+      "kicker": "BIツール",
+      "headline": "ROASとカゴ落ち",
+      "narration": "通販の数字を集めるBIツール、Kurage BI Baseに、税込のROAS、日本時間の検索の数字、検索広告の費用、カゴ落ちの商品を足しました。",
+      "reading": "つうはんの数字を集める、ビーアイツール、クラゲ、ビーアイベースに、ぜいこみのロアス、にほんじかんの検索の数字、検索こうこくの費用、カゴ落ちの商品を足しました。",
+      "telops": [
+        "Kurage BI Base に【4つ足した】",
+        "【ROAS】と【カゴ落ち】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-02-roas-kagoochi-bi-tool/d1c_campaign.png",
+      "bg_marks": [
+        [
+          310,
+          10,
+          670,
+          72
+        ]
+      ],
+      "kicker": "直したこと1",
+      "headline": "ROASは税込どうし",
+      "narration": "広告費は税抜、売上は税込のまま割ると、ROASが1割よく見えます。税込どうしで割るように直しました。",
+      "reading": "こうこくひは、ぜいぬき、うりあげは、ぜいこみのまま割ると、ロアスが、いちわり、よく見えます。ぜいこみどうしで割るように直しました。",
+      "telops": [
+        "ROASが【1割甘く】見えていた",
+        "【税込どうし】で割る"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-02-roas-kagoochi-bi-tool/d2_daily.png",
+      "bg_marks": [
+        [
+          325,
+          388,
+          362,
+          32
+        ]
+      ],
+      "kicker": "直したこと2",
+      "headline": "日本時間でそろえる",
+      "narration": "Search Consoleの日付は米国の時間で区切られ、日本では夕方5時に変わります。1時間ごとの数字をためて、日本時間の日付で数え直しました。",
+      "reading": "サーチコンソールの日付は、べいこくの時間で区切られ、にほんでは、ゆうがた、ごじに変わります。いちじかんごとの数字をためて、にほんじかんの日付で、かぞえなおしました。",
+      "telops": [
+        "日付が【夕方5時】に変わる",
+        "【日本時間】で数え直す"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-02-roas-kagoochi-bi-tool/d3c_products.png",
+      "bg_marks": [
+        [
+          1020,
+          0,
+          150,
+          432
+        ]
+      ],
+      "kicker": "直したこと3",
+      "headline": "検索広告も商品ごと",
+      "narration": "商品ごとの表に、検索広告の費用が入っていませんでした。広告が着いたページで数えて、商品ごとに足しました。",
+      "reading": "商品ごとの表に、検索こうこくの費用が、入っていませんでした。こうこくが着いたページで数えて、商品ごとに足しました。",
+      "telops": [
+        "検索広告は【1クリック60円台】",
+        "【商品ごと】に費用が見える"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-02-roas-kagoochi-bi-tool/s4.png",
+      "bg_marks": [
+        [
+          14,
+          600,
+          1032,
+          195
+        ]
+      ],
+      "kicker": "足したこと",
+      "headline": "カゴ落ちが見える",
+      "narration": "カートに入れたのに、注文しなかった商品も残すようにしました。いわゆるカゴ落ちの一覧です。",
+      "reading": "カートに入れたのに、ちゅうもんしなかった商品も、残すようにしました。いわゆる、カゴ落ちの一覧です。",
+      "telops": [
+        "カートに入れて【買われなかった】商品",
+        "【カゴ落ち】の一覧"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-02-roas-kagoochi-bi-tool/s5.png",
+      "bg_marks": [
+        [
+          14,
+          300,
+          1032,
+          280
+        ]
+      ],
+      "kicker": "分析に生かす",
+      "headline": "どこで落ちたか",
+      "narration": "クリック、カート、注文のどこで落ちたかが分かれば、広告、商品ページ、送料と、直す場所を分けられます。続きは、エクスブリッジのブログで。",
+      "reading": "クリック、カート、ちゅうもんの、どこで落ちたかが分かれば、こうこく、商品ページ、そうりょうと、直す場所を分けられます。続きは、エクスブリッジのブログで。",
+      "telops": [
+        "【どこで落ちたか】を分ける",
+        "続きは【エクスブリッジのブログ】で"
+      ]
+    }
+  ],
+  "kurage_job_id": "1f2a0342d801b9e9"
+}
