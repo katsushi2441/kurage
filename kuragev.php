@@ -673,11 +673,20 @@ if ($detail_job) {
 // 告知カード。2026-07-27 は kurl2earn（URL2Earn）の告知だった。
 // 2026-11-28 ユーザー指示で AIシステム基盤×AI-IT顧問契約の提案に差し替え（関数名と置き場所2か所はそのまま）。価格は書かない
 function kurl2earn_card_html($detail = false) {
-    return '<a class="k2e-card" href="https://exbridge.jp/pdf/ai-system-kiban.pdf#ref=kuragev-kiban" target="_blank" rel="noopener">'
-         . '<img class="k2e-kurage" src="https://exbridge.jp/pdf/ai-system-kiban.png" alt="AIシステム基盤の資料（A4・1枚）" loading="lazy" style="height:72px;border-radius:4px;background:#fff;filter:none">'
-         . '<span class="k2e-tx"><b>AIシステム基盤</b> — Copilot・Gemini・ChatGPT を入れただけでは、業務は自動化されません。'
-         . 'この動画も、AIが業務システムを操作して作っています。同じ土台を、<b>AI-IT顧問契約</b>で御社の業務に合わせて作ります。'
-         . '<span class="k2e-cta">資料（A4・1枚）を見る →</span></span></a>';
+    // 2026-12-03 ユーザー指示「横幅を他ページに合わせて、同じつくりに」: kappstore・exbridge.jp トップ・vibeblog と同じ形
+    // （資料の画像＋ご提案＋説明＋3つのボタン：資料のダウンロード・AI-IT顧問契約・2日で作る）。価格は書かない
+    $r = $detail ? 'kuragev-detail-kiban' : 'kuragev-kiban';
+    $btn = 'display:inline-block;margin:0 8px 8px 0;border-radius:10px;font-weight:700;text-decoration:none;font-size:14px;';
+    return '<section class="kv-kiban">'
+         . '<a class="kv-kiban-img" href="https://exbridge.jp/pdf/ai-system-kiban.pdf#ref=' . $r . '" download="ai-system-kiban.pdf"><img src="https://exbridge.jp/pdf/ai-system-kiban.png" alt="AIシステム基盤の説明資料（A4・1枚）" width="992" height="1404" loading="lazy"></a>'
+         . '<div class="kv-kiban-body"><p class="kv-kiban-k">ご提案</p>'
+         . '<p class="kv-kiban-h">AIシステム基盤を、AI-IT顧問契約で作りませんか</p>'
+         . '<p class="kv-kiban-p">Copilot・Gemini・ChatGPT を入れただけでは、業務は自動化されません。AIが受注・メール・会計などの業務システムを直接読んで、書いて、操作できる土台が要ります。この動画も、AIが業務システムを操作して作っています。同じ土台を、AI-IT顧問契約の中で、御社の業務に合わせて組み上げます。</p>'
+         . '<p style="margin:0">'
+         . '<a href="https://exbridge.jp/pdf/ai-system-kiban.pdf#ref=' . $r . '" download="ai-system-kiban.pdf" style="' . $btn . 'padding:10px 14px;background:#0a8f85;color:#fff">資料をダウンロード（PDF・A4・1枚）</a>'
+         . '<a href="https://exbridge.jp/ai-it-komon.html#ref=' . $r . '" style="' . $btn . 'padding:8px 12px;border:2px solid #0a8f85;color:#0a8f85;background:#fff">AI-IT顧問契約を見る</a>'
+         . '<a href="https://kappstore.exbridge.jp/ai-2days#ref=' . $r . '-2days" style="' . $btn . 'padding:8px 12px;border:2px solid #0a8f85;color:#0a8f85;background:#fff">AI業務システムを2日で作る</a>'
+         . '</p></div></section>';
 }
 $header_amazon_kw = trim((string)($detail_job['title'] ?? '動画編集 撮影機材 YouTube 本'));
 $header_amazon_from = '/' . $THIS_FILE . ($detail_id ? ('?id=' . $detail_id) : '');
@@ -853,6 +862,17 @@ body.list-page .promo-scroll-pane .affiliate-disclosure{margin-top:10px!importan
 
 /* ── コンテナ ── */
 .container{max-width:640px;margin:0 auto;padding:0 0 80px;}
+/* 2026-12-03 一覧の幅を他ページ（kvsvc・フッターと同じ 1120px）に揃え、広い画面では動画のカードを複数列に */
+body.list-page .container{max-width:1120px;}
+@media (min-width:900px){body.list-page .container{padding:0 16px 80px;}body.list-page #post-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(480px,1fr));column-gap:16px;}}
+.kv-kiban{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;margin:16px 0;padding:16px;border:2px solid #0a8f85;border-radius:12px;background:#f2fbf9;color:#17242b;}
+.kv-kiban-img{flex:0 0 120px;display:block;border:1px solid #d5dee8;border-radius:8px;overflow:hidden;background:#fff;line-height:0;}
+.kv-kiban-img img{width:100%;height:auto;display:block;}
+.kv-kiban-body{flex:1 1 280px;min-width:0;}
+.kv-kiban-k{margin:0 0 4px;font-size:12px;font-weight:800;letter-spacing:.08em;color:#0a8f85;}
+.kv-kiban-h{margin:0 0 8px;font-size:19px;font-weight:800;line-height:1.45;}
+.kv-kiban-p{margin:0 0 12px;font-size:14px;line-height:1.85;}
+@media (max-width:640px){.kv-kiban{margin:12px 16px;}.kv-kiban-img{flex-basis:96px;}.kv-kiban-h{font-size:17px;}}
 .count-bar{padding:10px 20px;font-size:13px;color:#888;border-bottom:1px solid #f0f0f0;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;}
 .sorts{display:flex;gap:6px;align-items:center;}
 .sort-link{border:1px solid #d6e3e8;border-radius:999px;padding:5px 10px;color:#53636b;text-decoration:none;font-size:12px;font-weight:800;background:#fff;}
