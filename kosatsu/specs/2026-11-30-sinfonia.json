@@ -1,0 +1,116 @@
+{
+  "slug": "2026-11-30-sinfonia",
+  "title": "【驚き】H3ロケットの向きを変える装置を作る日本のメーカー｜神風号の発電機から始まったシンフォニアテクノロジー",
+  "blog_url": "https://www.exdirect.net/guide/sinfonia-h3-rocket-actuator",
+  "summary": "H3ロケットの姿勢を制御するアクチュエータは、シンフォニアテクノロジーが作っている。1986年のH-Iロケットから宇宙の仕事を始め、油圧で動かしていた装置を電動にしてきた。1937年の「神風号」の発電機もこの会社の製品で、工場ではものを揺らして運ぶ機械を作る。驚きのメーカーの話を1分で紹介するショート。",
+  "keywords": [
+    "シンフォニアテクノロジー",
+    "H3ロケット",
+    "アクチュエータ",
+    "神鋼電機",
+    "神風号",
+    "バイブレータ",
+    "振動モータ"
+  ],
+  "bgm": "kpvgen/outputs/acestep_queue/kosatsu-tension-bgm-01.mp3",
+  "bgm_volume": 0.17,
+  "scenes": [
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-2026-11-30-sinfonia-8s.mp4",
+      "bg_start": 0,
+      "h3_prompt": "A large plain white two-stage rocket with no markings lifting off from a seaside launch pad at dawn, bright engine flame and huge billowing clouds of smoke, close view of the engine nozzle slightly swiveling to steer the rocket, photorealistic cinematic shot, slow dolly-in camera, dramatic lighting, no text",
+      "kicker": "驚きのメーカー",
+      "headline": "ロケットの舵取り役",
+      "narration": "日本の新しい基幹ロケット、H3。その向きを変える装置を作っているのは、シンフォニアテクノロジーでした。",
+      "reading": "日本の新しい、きかんロケット、エイチスリー。その向きを変える装置を、作っているのは、シンフォニア、テクノロジーでした。",
+      "telops": [
+        "【H3ロケット】の向きを変える装置",
+        "作るのは【シンフォニアテクノロジー】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-11-30-sinfonia/s1.png",
+      "bg_marks": [
+        [
+          14,
+          335,
+          1032,
+          230
+        ]
+      ],
+      "kicker": "姿勢制御の装置",
+      "headline": "噴射の向きを変える",
+      "narration": "ロケットは、エンジンの噴射の向きを少しずつ変えて、姿勢を保ちます。同社は、H3の1段と2段の姿勢制御用アクチュエータを、独占的に供給しているとしています。",
+      "reading": "ロケットは、エンジンの噴射の向きを、少しずつ変えて、姿勢を保ちます。同社は、エイチスリーの、いちだんと、にだんの、姿勢制御用、アクチュエータを、独占的に供給している、としています。",
+      "telops": [
+        "【噴射の向き】を変えて姿勢を保つ",
+        "同社によると【独占的に供給】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-11-30-sinfonia/s2.png",
+      "bg_marks": [
+        [
+          14,
+          90,
+          1032,
+          265
+        ],
+        [
+          14,
+          395,
+          1032,
+          230
+        ]
+      ],
+      "kicker": "1986年から",
+      "headline": "油圧を電動に変えた",
+      "narration": "宇宙の仕事は、1986年のH-Iロケットから。油圧で動かしていた装置を、電動にすることに成功したと、同社は説明しています。",
+      "reading": "宇宙の仕事は、せんきゅうひゃくはちじゅうろくねんの、エイチワンロケットから。ゆあつで動かしていた装置を、電動にすることに成功したと、同社は説明しています。",
+      "telops": [
+        "【1986年】のH-Iロケットから",
+        "【油圧】を【電動】に"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-11-30-sinfonia/s3.png",
+      "bg_marks": [
+        [
+          14,
+          340,
+          1032,
+          160
+        ]
+      ],
+      "kicker": "始まりは空の仕事",
+      "headline": "神風号の発電機",
+      "narration": "さらにさかのぼると、1937年に東京からロンドンまで飛んだ神風号。その発電機も、同社の製品でした。",
+      "reading": "さらに、さかのぼると、せんきゅうひゃくさんじゅうななねんに、東京からロンドンまで飛んだ、かみかぜごう。その発電機も、同社の製品でした。",
+      "telops": [
+        "【1937年】東京からロンドンへ",
+        "【神風号】の発電機も"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-11-30-sinfonia/s4.png",
+      "bg_marks": [
+        [
+          14,
+          90,
+          1032,
+          280
+        ]
+      ],
+      "kicker": "地上での仕事は",
+      "headline": "工場で揺らして運ぶ",
+      "narration": "そんなシンフォニアは、工場でも、ホッパやシュートの詰まりを防ぐバイブレータなど、ものを揺らして運ぶ機械を作っています。続きは、エクスブリッジのブログで。",
+      "reading": "そんな、シンフォニアは、工場でも、ホッパや、シュートの詰まりを防ぐ、バイブレータなど、ものを揺らして運ぶ機械を、作っています。続きは、エクスブリッジのブログで。",
+      "telops": [
+        "工場では【揺らして運ぶ】機械",
+        "詰まりを防ぐ【バイブレータ】",
+        "続きは【エクスブリッジのブログ】で"
+      ]
+    }
+  ],
+  "kurage_job_id": "6887079649fa05d6"
+}

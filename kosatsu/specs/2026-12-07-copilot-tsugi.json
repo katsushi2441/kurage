@@ -1,0 +1,146 @@
+{
+  "slug": "2026-12-07-copilot-tsugi",
+  "title": "【解説】Copilotが使えないと感じたら｜契約しただけでは業務は変わらない。次に入れるもの",
+  "blog_url": "https://exbridge.jp/vibeblog/2026-12-07-copilot-tsukaenai-gyomu-koritsuka-tsugi.html",
+  "summary": "Microsoft 365 Copilot を契約したのに業務が楽にならない理由は、Copilot が受注・在庫・請求などの業務のデータに手が届かないからです。次に要るのは、AIが業務を直接扱えるAIシステム基盤と、その上で使う Claude Code。入れる順番と、社員への渡し方を1分で紹介します。",
+  "keywords": [
+    "Copilot 使えない",
+    "Microsoft 365 Copilot",
+    "業務効率化",
+    "AIシステム基盤",
+    "Claude Code",
+    "バイブコーディング",
+    "AI導入"
+  ],
+  "bgm": "kpvgen/outputs/acestep_queue/kosatsu-tension-bgm-01.mp3",
+  "bgm_volume": 0.17,
+  "scenes": [
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-copilot-office-8s.mp4",
+      "bg_start": 0,
+      "kicker": "契約したのに",
+      "headline": "Copilot 使えない",
+      "narration": "Copilotを契約したのに、業務が楽にならない。そう感じていませんか。",
+      "reading": "コパイロットを、契約したのに、業務が、楽にならない。そう、感じていませんか。",
+      "telops": [
+        "【Copilot】を契約したのに",
+        "業務が【楽にならない】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-07-copilot-tsugi/s1.png",
+      "bg_marks": [
+        [
+          14,
+          82,
+          1032,
+          270
+        ]
+      ],
+      "kicker": "得意なこと",
+      "headline": "文書とメールの手伝い",
+      "narration": "Copilotは、文書、表、メール、会議の手伝いが得意です。ここは確かに速くなります。",
+      "reading": "コパイロットは、文書、表、メール、会議の手伝いが、得意です。ここは、確かに、速くなります。",
+      "telops": [
+        "文書・表・【メール】・会議",
+        "ここは【速くなる】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-07-copilot-tsugi/s2.png",
+      "bg_marks": [
+        [
+          14,
+          82,
+          1032,
+          270
+        ]
+      ],
+      "kicker": "使えない理由",
+      "headline": "データに届かない",
+      "narration": "でも、受注や在庫や請求のデータには手が届きません。だから、業務の流れは前と同じです。",
+      "reading": "でも、受注や、在庫や、請求のデータには、手が、届きません。だから、業務の流れは、前と同じです。",
+      "telops": [
+        "受注・在庫・請求に【届かない】",
+        "業務の流れは【前と同じ】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-07-copilot-tsugi/s3.png",
+      "bg_marks": [
+        [
+          14,
+          82,
+          1032,
+          270
+        ]
+      ],
+      "kicker": "次に要るもの",
+      "headline": "AIシステム基盤",
+      "narration": "次に要るのは、AIが業務のデータを直接読み書きできる土台、AIシステム基盤です。",
+      "reading": "次に要るのは、エーアイが、業務のデータを、直接、読み書きできる土台、エーアイシステム基盤です。",
+      "telops": [
+        "AIが業務を【直接扱う】土台",
+        "【AIシステム基盤】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-07-copilot-tsugi/s4.png",
+      "bg_marks": [
+        [
+          14,
+          82,
+          1032,
+          270
+        ]
+      ],
+      "kicker": "土台の上で",
+      "headline": "Claude Code",
+      "narration": "土台の上で使うのがClaude Code。言葉で伝えて、AIにシステムを作ってもらえます。",
+      "reading": "土台の上で、使うのが、クロードコード。言葉で伝えて、エーアイに、システムを、作ってもらえます。",
+      "telops": [
+        "土台の上で【Claude Code】",
+        "言葉で伝えて【AIが作る】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-07-copilot-tsugi/s5.png",
+      "bg_marks": [
+        [
+          14,
+          82,
+          1032,
+          270
+        ]
+      ],
+      "kicker": "気をつけること",
+      "headline": "いきなり渡さない",
+      "narration": "ただし、いきなり全社員には渡しません。頼み方の決まった範囲から始めます。",
+      "reading": "ただし、いきなり、全社員には、渡しません。頼み方の、決まった範囲から、始めます。",
+      "telops": [
+        "いきなり【全社員に渡さない】",
+        "【決まった範囲】から始める"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-07-copilot-tsugi/s6.png",
+      "bg_marks": [
+        [
+          14,
+          82,
+          1032,
+          270
+        ]
+      ],
+      "kicker": "Kurageの考察",
+      "headline": "やめなくていい",
+      "narration": "Copilotは、やめなくていい。足りないのは、その先の土台です。続きはエクスブリッジのブログで。",
+      "reading": "コパイロットは、やめなくていい。足りないのは、その先の、土台です。続きは、エクスブリッジのブログで。",
+      "telops": [
+        "Copilotは【やめなくていい】",
+        "続きは【エクスブリッジのブログ】で"
+      ]
+    }
+  ],
+  "kurage_job_id": "42f360f455a74548"
+}

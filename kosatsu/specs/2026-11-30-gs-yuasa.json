@@ -1,0 +1,117 @@
+{
+  "slug": "2026-11-30-gs-yuasa",
+  "title": "【驚き】国際宇宙ステーションの電池を作った日本のメーカー｜こうのとりで運ばれたGSユアサのリチウムイオン電池",
+  "blog_url": "https://www.exdirect.net/guide/gs-yuasa-iss-space-battery",
+  "summary": "国際宇宙ステーションの古い電池48台は、GSユアサグループのリチウムイオン電池を使った新しい電池24台に置き換えられた。電池は補給機「こうのとり」で4回に分けて運ばれ、新型補給機HTV-X1にも同じグループの電池が積まれている。地上では停電に備えるUPSの電池を作る、驚きのメーカーの話を1分で紹介するショート。",
+  "keywords": [
+    "GSユアサ",
+    "国際宇宙ステーション",
+    "ISS",
+    "こうのとり",
+    "HTV-X",
+    "リチウムイオン電池",
+    "UPS"
+  ],
+  "bgm": "kpvgen/outputs/acestep_queue/kosatsu-tension-bgm-01.mp3",
+  "bgm_volume": 0.17,
+  "scenes": [
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-2026-11-30-gs-yuasa-8s.mp4",
+      "bg_start": 0,
+      "h3_prompt": "A large modular space station orbiting high above Earth, long rows of solar panel arrays glinting in the sunlight, an astronaut in a white spacesuit with a reflective visor working outside on a boxy battery unit, the blue horizon of Earth curving below, photorealistic cinematic shot, slow dolly-in camera, dramatic lighting, no text",
+      "kicker": "驚きのメーカー",
+      "headline": "宇宙基地を動かす電池",
+      "narration": "地球の上空を回る国際宇宙ステーション。その電池には、日本の電池メーカー、GSユアサのグループの電池が使われていました。",
+      "reading": "地球の上空を回る、こくさい、うちゅうステーション。その電池には、日本の電池メーカー、ジーエスユアサの、グループの電池が、使われていました。",
+      "telops": [
+        "【国際宇宙ステーション】の電池",
+        "日本の【GSユアサ】グループ"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-11-30-gs-yuasa/s1.png",
+      "bg_marks": [
+        [
+          14,
+          395,
+          1032,
+          250
+        ]
+      ],
+      "kicker": "古い電池を交換",
+      "headline": "48台を24台に",
+      "narration": "JAXAは2012年、新しい世代の電池に、同社グループのリチウムイオン電池を採用。古い電池48台を、新しい電池24台で置き換える計画です。",
+      "reading": "ジャクサは、にせんじゅうにねん、新しい世代の電池に、同社グループの、リチウムイオン電池を採用。古い電池、よんじゅうはちだいを、新しい電池、にじゅうよんだいで、置き換える計画です。",
+      "telops": [
+        "【リチウムイオン電池】を採用",
+        "【48台】を【24台】に"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-11-30-gs-yuasa/s2.png",
+      "bg_marks": [
+        [
+          14,
+          280,
+          1032,
+          250
+        ]
+      ],
+      "kicker": "こうのとりで運ぶ",
+      "headline": "4回に分けて宇宙へ",
+      "narration": "24台の電池は、補給機こうのとりで、2016年から2020年まで、4回に分けて届けられました。リリースによると、こうのとりの機体にも、同じメーカーの電池が使われてきました。",
+      "reading": "にじゅうよんだいの電池は、補給機、こうのとりで、にせんじゅうろくねんから、にせんにじゅうねんまで、よんかいに分けて、届けられました。リリースによると、こうのとりの機体にも、同じメーカーの電池が、使われてきました。",
+      "telops": [
+        "補給機【こうのとり】で運ぶ",
+        "【4回】に分けて宇宙へ",
+        "運んだ船の電池も【同じメーカー】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-11-30-gs-yuasa/s3.png",
+      "bg_marks": [
+        [
+          14,
+          92,
+          1032,
+          255
+        ],
+        [
+          14,
+          395,
+          1032,
+          160
+        ]
+      ],
+      "kicker": "新型補給機にも",
+      "headline": "HTV-X1にも",
+      "narration": "2025年に打ち上げられた新型補給機HTV-X1にも、同社の電池が積まれています。同社によると、これまでに国内外の250機以上の宇宙機に積まれてきました。",
+      "reading": "にせんにじゅうごねんに、打ち上げられた、新型補給機、エイチティーブイ、エックスワンにも、同社の電池が積まれています。同社によると、これまでに、こくないがいの、にひゃくごじゅっき以上の、うちゅうきに、積まれてきました。",
+      "telops": [
+        "新型補給機【HTV-X1】にも",
+        "同社によると【250機以上】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-11-30-gs-yuasa/s4.png",
+      "bg_marks": [
+        [
+          14,
+          90,
+          1032,
+          320
+        ]
+      ],
+      "kicker": "地上での仕事は",
+      "headline": "止まれない設備に",
+      "narration": "そんなGSユアサは、地上でも、停電のときにサーバーや通信機器、防災設備を動かし続ける、UPSの電池を作っています。続きは、エクスブリッジのブログで。",
+      "reading": "そんな、ジーエスユアサは、地上でも、停電のときに、サーバーや通信機器、防災設備を、動かし続ける、ユーピーエスの電池を作っています。続きは、エクスブリッジのブログで。",
+      "telops": [
+        "停電に備える【UPSの電池】",
+        "【防災設備】も動かし続ける",
+        "続きは【エクスブリッジのブログ】で"
+      ]
+    }
+  ],
+  "kurage_job_id": "6cf4d2757a76fa1c"
+}

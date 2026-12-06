@@ -1,0 +1,123 @@
+{
+  "slug": "2026-11-30-takagi",
+  "title": "【驚き】ホースリールがドイツのデザイン賞を2つ同時受賞｜北九州のタカギ、特許庁の知財功労賞も",
+  "blog_url": "https://www.exdirect.net/guide/takagi-design-award-hose-reel",
+  "summary": "北九州市のタカギが作ったホースリール「VTYGG100」と蛇口一体型浄水器「LS」は、2021年にドイツのiF DESIGN AWARDとRed Dot Awardをそろって受賞した。アルミ合金とコルク、392個の穴のノズル。2020年度には特許庁の知財功労賞も受けている。驚きのメーカーの話を1分で紹介するショート。",
+  "keywords": [
+    "タカギ",
+    "ホースリール",
+    "iF DESIGN AWARD",
+    "Red Dot Award",
+    "デザイン賞",
+    "蛇口一体型浄水器",
+    "知財功労賞",
+    "北九州"
+  ],
+  "bgm": "kpvgen/outputs/acestep_queue/kosatsu-tension-bgm-01.mp3",
+  "bgm_volume": 0.17,
+  "scenes": [
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-2026-11-30-takagi-8s.mp4",
+      "bg_start": 0,
+      "h3_prompt": "A sleek brushed-aluminum garden hose reel with a cork grip standing on a sunlit green lawn, a fine spray of water from a nozzle sparkling in the morning light over plants, shallow depth of field, generic unbranded design, cinematic photorealistic, slow dolly-in camera, dramatic lighting, no text",
+      "kicker": "驚きのメーカー",
+      "headline": "ドイツで2冠",
+      "narration": "庭の水やりに使うホースリールが、ドイツのデザイン賞を、同じ年に2つ受賞していました。作ったのは、北九州市のタカギです。",
+      "reading": "庭の、水やりに使う、ホースリールが、ドイツの、デザイン賞を、同じ年に、ふたつ受賞していました。作ったのは、きたきゅうしゅうしの、タカギです。",
+      "telops": [
+        "【ホースリール】が",
+        "ドイツのデザイン賞を【2つ】",
+        "北九州の【タカギ】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-11-30-takagi/s1.png",
+      "bg_marks": [
+        [
+          14,
+          85,
+          1032,
+          160
+        ],
+        [
+          14,
+          620,
+          1032,
+          230
+        ]
+      ],
+      "kicker": "2021年",
+      "headline": "iFとレッドドット",
+      "narration": "2021年、ホースリールと蛇口一体型浄水器が、iFデザインアワードとレッドドット・アワードをそろって受賞。同社は世界三大デザイン賞の2冠としています。",
+      "reading": "にせんにじゅういちねん、ホースリールと、じゃぐちいったいがた、浄水器が、アイエフデザインアワードと、レッドドットアワードを、そろって受賞。同社は、世界三大デザイン賞の、にかんとしています。",
+      "telops": [
+        "【iF】と【レッドドット】",
+        "同社は【三大デザイン賞2冠】と"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-11-30-takagi/s2.png",
+      "bg_marks": [
+        [
+          14,
+          85,
+          1032,
+          260
+        ]
+      ],
+      "kicker": "ホースリール",
+      "headline": "穴は392個",
+      "narration": "ボディはアルミ合金、手に触れるところにはコルク。ノズルには、一般的な散水ノズルのおよそ2倍、392個の穴があり、水形を4種類に切り替えられます。",
+      "reading": "ボディは、アルミごうきん、手に触れるところには、コルク。ノズルには、一般的な、散水ノズルの、およそ2倍、さんびゃくきゅうじゅうにこの穴があり、すいけいを、よんしゅるいに、切り替えられます。",
+      "telops": [
+        "【アルミ合金】と【コルク】",
+        "ノズルの穴は【392個】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-11-30-takagi/s3.png",
+      "bg_marks": [
+        [
+          14,
+          85,
+          1032,
+          120
+        ],
+        [
+          14,
+          520,
+          1032,
+          160
+        ]
+      ],
+      "kicker": "デザインだけでなく",
+      "headline": "知財功労賞",
+      "narration": "2020年度には、特許庁の知財功労賞も受賞。特許出願した案件は確実に権利にし、知財で守れない事業はやらない方針と、受賞資料に書かれています。",
+      "reading": "にせんにじゅうねんどには、とっきょちょうの、ちざいこうろうしょうも受賞。特許出願した案件は、確実に権利にし、ちざいで守れない事業は、やらない方針と、受賞資料に、書かれています。",
+      "telops": [
+        "特許庁の【知財功労賞】",
+        "知財で守れない事業は【やらない】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-11-30-takagi/s4.png",
+      "bg_marks": [
+        [
+          14,
+          280,
+          1032,
+          340
+        ]
+      ],
+      "kicker": "同じタカギの",
+      "headline": "水やりの道具",
+      "narration": "同じタカギは、散水ホースや水やりタイマーなど、毎日の水まわりの道具を作っています。続きは、エクスブリッジのブログで。",
+      "reading": "同じタカギは、散水ホースや、水やりタイマーなど、毎日の、水まわりの道具を作っています。続きは、エクスブリッジのブログで。",
+      "telops": [
+        "【散水ホース】や【水やりタイマー】",
+        "続きは【エクスブリッジのブログ】で"
+      ]
+    }
+  ],
+  "kurage_job_id": "8dd2cdf6ed0e1f80"
+}

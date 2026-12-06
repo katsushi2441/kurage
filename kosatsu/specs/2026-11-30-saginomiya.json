@@ -1,0 +1,112 @@
+{
+  "slug": "2026-11-30-saginomiya",
+  "title": "【驚き】揺れで発電する小さな部品で経済産業大臣賞｜冷凍・空調の圧力スイッチの鷺宮製作所",
+  "blog_url": "https://www.exdirect.net/guide/saginomiya-mems-vibration-power",
+  "summary": "冷凍・空調の圧力スイッチで知られる鷺宮製作所は、まわりの小さな揺れから電気を作るMEMS振動発電素子の研究で、2019年に経済産業大臣賞を受けた。同社が加わる技術研究組合のコインサイズの振動発電器はCEATEC AWARD 2020のグランプリに。ベローズの研究所から始まった驚きのメーカーを1分で紹介するショート。",
+  "keywords": [
+    "鷺宮製作所",
+    "サギノミヤ",
+    "振動発電",
+    "MEMS",
+    "エナジーハーベスタ",
+    "経済産業大臣賞",
+    "圧力スイッチ",
+    "IoTセンサ"
+  ],
+  "bgm": "kpvgen/outputs/acestep_queue/kosatsu-tension-bgm-01.mp3",
+  "bgm_volume": 0.17,
+  "scenes": [
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-2026-11-30-saginomiya-8s.mp4",
+      "bg_start": 0,
+      "h3_prompt": "Macro shot of a tiny silicon micro-machine chip resting on a steel girder of a railway bridge, faint vibrations rippling through the metal, a small wireless sensor beside it glowing softly with a blue LED, industrial background slightly out of focus, cinematic photorealistic, slow dolly-in camera, dramatic lighting, no text",
+      "kicker": "驚きのメーカー",
+      "headline": "揺れで発電",
+      "narration": "まわりの小さな揺れから、電気を作る。そんな部品で経済産業大臣賞を受けたのは、冷凍・空調の部品メーカー、鷺宮製作所でした。",
+      "reading": "まわりの、小さな揺れから、電気を作る。そんな部品で、けいざいさんぎょうだいじんしょうを受けたのは、冷凍、空調の部品メーカー、さぎのみやせいさくしょでした。",
+      "telops": [
+        "揺れから【電気を作る】部品",
+        "【鷺宮製作所】が大臣賞"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-11-30-saginomiya/s1.png",
+      "bg_marks": [
+        [
+          14,
+          85,
+          1032,
+          160
+        ]
+      ],
+      "kicker": "2019年の受賞",
+      "headline": "経済産業大臣賞",
+      "narration": "2019年、同社の研究テーマ、MEMSエナジーハーベスタが、独創性を拓く先端技術大賞で、経済産業大臣賞を受けました。",
+      "reading": "にせんじゅうきゅうねん、同社の研究テーマ、メムス、エナジーハーベスタが、どくそうせいをひらく、せんたんぎじゅつたいしょうで、けいざいさんぎょうだいじんしょうを受けました。",
+      "telops": [
+        "【MEMS】エナジーハーベスタ",
+        "先端技術大賞で【経済産業大臣賞】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-11-30-saginomiya/s1.png",
+      "bg_marks": [
+        [
+          14,
+          490,
+          1032,
+          360
+        ]
+      ],
+      "kicker": "なぜ必要か",
+      "headline": "センサの電源",
+      "narration": "道路や鉄道、工場の機械に付けるIoTのセンサは、電池のほかに電気を届ける決め手がありませんでした。同社は、揺れで半永久的に電気を送る小さな電源の基盤技術を確立したと説明しています。",
+      "reading": "道路や、鉄道、工場の機械に付ける、アイオーティーのセンサは、電池のほかに、電気を届ける決め手が、ありませんでした。同社は、揺れで、はんえいきゅうてきに電気を送る、小さな電源の、基盤技術を確立したと、説明しています。",
+      "telops": [
+        "【IoTセンサ】の電源",
+        "電池のほかに【決め手がない】",
+        "揺れで【半永久的に】電気を"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-11-30-saginomiya/s2.png",
+      "bg_marks": [
+        [
+          14,
+          130,
+          1032,
+          330
+        ]
+      ],
+      "kicker": "コインサイズ",
+      "headline": "グランプリ",
+      "narration": "2020年には、同社が加わる技術研究組合とNEDOのコインサイズの振動発電器が、シーテックアワードのグランプリに選ばれました。",
+      "reading": "にせんにじゅうねんには、同社が加わる、技術研究組合と、ネドの、コインサイズの振動発電器が、シーテックアワードの、グランプリに選ばれました。",
+      "telops": [
+        "【コインサイズ】の振動発電器",
+        "CEATEC AWARD【グランプリ】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-11-30-saginomiya/s3.png",
+      "bg_marks": [
+        [
+          14,
+          90,
+          1032,
+          170
+        ]
+      ],
+      "kicker": "始まりは",
+      "headline": "ベローズ研究所",
+      "narration": "鷺宮製作所の始まりは、1940年のベローズ研究所。蛇腹の部品の研究から、冷凍・空調の圧力スイッチや温度スイッチのメーカーになりました。続きは、エクスブリッジのブログで。",
+      "reading": "さぎのみやせいさくしょの始まりは、せんきゅうひゃくよんじゅうねんの、ベローズ研究所。じゃばらの部品の研究から、冷凍、空調の、圧力スイッチや、温度スイッチのメーカーになりました。続きは、エクスブリッジのブログで。",
+      "telops": [
+        "始まりは【ベローズ研究所】",
+        "冷凍・空調の【圧力スイッチ】",
+        "続きは【エクスブリッジのブログ】で"
+      ]
+    }
+  ],
+  "kurage_job_id": "677778e581a45e4f"
+}

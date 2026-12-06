@@ -1,0 +1,112 @@
+{
+  "slug": "2026-11-30-wataame-ki",
+  "title": "【選び方】業務用の綿菓子機（わたあめ機）とポップコーンマシーン｜サンテックの機種で比べる",
+  "blog_url": "https://www.exdirect.net/guide/wataame-ki-gyomuyo-popcorn-machine",
+  "summary": "お祭りや学校行事、商業施設のイベントで使う業務用の綿菓子機とポップコーンマシーンの選び方を、サンテックコーポレーションの機種で紹介する。いちばん差が出るのは1分あたりに作れる本数で、自動販売機タイプのCA-6や材料のセットもある。選び方の要点を1分で紹介するショート。",
+  "keywords": [
+    "綿菓子機 業務用",
+    "わたあめ機",
+    "ポップコーンマシーン",
+    "サンテック",
+    "CA-120",
+    "CA-6",
+    "イベント",
+    "お祭り"
+  ],
+  "bgm": "kpvgen/outputs/acestep_queue/kosatsu-tension-bgm-01.mp3",
+  "bgm_volume": 0.17,
+  "scenes": [
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-2026-11-30-wataame-ki-8s.mp4",
+      "bg_start": 0,
+      "kicker": "イベントの定番",
+      "headline": "業務用の綿菓子機",
+      "narration": "お祭りや学校の行事、商業施設のイベントで、わたあめを出したい。業務用の綿菓子機は、何を見て選べばいいのでしょうか。",
+      "reading": "お祭りや、学校の行事、商業施設のイベントで、わたあめを出したい。業務用の、わたがしきは、何を見て選べばいいのでしょうか。",
+      "telops": [
+        "お祭りやイベントで【わたあめ】",
+        "業務用の【綿菓子機】の選び方"
+      ],
+      "h3_prompt": "A lively Japanese summer festival at dusk with glowing paper lanterns, a stainless steel cotton candy machine spinning fine pink sugar threads that a hand winds onto a wooden stick, a popcorn machine popping kernels beside it, warm bokeh lights, slow dolly-in camera, dramatic lighting, no text"
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-11-30-wataame-ki/s1.png",
+      "bg_marks": [
+        [
+          14,
+          90,
+          1032,
+          210
+        ]
+      ],
+      "kicker": "まず見るのは",
+      "headline": "1分に何本作れるか",
+      "narration": "いちばん差が出るのは、1分あたりに作れる本数です。サンテックのCA-120は1分に3〜5本と、TK-5やCA-7のおよそ3倍。行列ができるイベントでは、ここで待ち時間が変わります。電源は、どれもAC100Vです。",
+      "reading": "いちばん差が出るのは、いっぷんあたりに作れる本数です。サンテックの、シーエー、ひゃくにじゅうは、いっぷんに、さんから、ごほんと、ティーケー、ごや、シーエー、ななの、およそ、さんばい。行列ができるイベントでは、ここで待ち時間が変わります。電源は、どれも、エーシー、ひゃくボルトです。",
+      "telops": [
+        "差が出るのは【1分あたりの本数】",
+        "CA-120は【1分に3〜5本】",
+        "電源は【AC100V】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-11-30-wataame-ki/s2.png",
+      "bg_marks": [
+        [
+          14,
+          8,
+          1032,
+          60
+        ]
+      ],
+      "kicker": "自動販売機タイプ",
+      "headline": "お客さまが自分で",
+      "narration": "CA-6は、お客さまが自分で硬貨を入れて作る、自動販売機タイプの綿菓子機です。ゲームコーナーや商業施設の通路に置いて、集客に使えます。",
+      "reading": "シーエー、ろくは、お客さまが自分で、硬貨を入れて作る、自動販売機タイプの、わたがしきです。ゲームコーナーや、商業施設の通路に置いて、集客に使えます。",
+      "telops": [
+        "【自動販売機タイプ】のCA-6",
+        "置いて【集客】に"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-11-30-wataame-ki/s3.png",
+      "bg_marks": [
+        [
+          14,
+          90,
+          1032,
+          210
+        ]
+      ],
+      "kicker": "材料もそろう",
+      "headline": "材料のセットも出る",
+      "narration": "メーカーからは、ザラメと割り箸、袋をまとめた材料のセットも出ています。100人用から1000人用まであります。",
+      "reading": "メーカーからは、ザラメと、割りばし、袋をまとめた、材料のセットも出ています。ひゃくにんようから、せんにんようまであります。",
+      "telops": [
+        "ザラメ・割り箸・袋の【材料セット】",
+        "【100人用〜1000人用】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-11-30-wataame-ki/s4.png",
+      "bg_marks": [
+        [
+          14,
+          90,
+          1032,
+          210
+        ]
+      ],
+      "kicker": "もう一つの定番",
+      "headline": "ポップコーンマシーン",
+      "narration": "ポップコーンマシーンもAC100Vで使え、できあがったポップコーンを温かいまま出せる保温ヒーターが付いています。続きは、エクスブリッジのブログで。",
+      "reading": "ポップコーンマシーンも、エーシー、ひゃくボルトで使え、できあがったポップコーンを、温かいまま出せる、保温ヒーターが付いています。続きは、エクスブリッジのブログで。",
+      "telops": [
+        "【ポップコーンマシーン】も",
+        "温かいまま出せる【保温ヒーター】",
+        "続きは【エクスブリッジのブログ】で"
+      ]
+    }
+  ],
+  "kurage_job_id": "fa5321a4b7c19f30"
+}

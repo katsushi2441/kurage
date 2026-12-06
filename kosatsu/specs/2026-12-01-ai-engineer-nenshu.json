@@ -1,0 +1,109 @@
+{
+  "slug": "2026-12-01-ai-engineer-nenshu",
+  "title": "【本音】AIエンジニアの年収は会社員より稼げる｜優秀な人ほど会社にいなくなり、中小企業のシステム開発が変わる",
+  "blog_url": "https://exbridge.jp/vibeblog/2026-12-01-system-kaihatsu-hiyo-chusho-kigyo.html",
+  "summary": "AIを使いこなせるAIエンジニアは、会社員として働くより自分で稼いだほうがずっと稼げる。年収400〜600万円の会社員で、優秀なAIエンジニアはほとんどいなくなった。中小企業がシステム開発会社に高い費用を払う意味と、AIソロ企業やフリーランスへの頼み方を1分で話すショート。",
+  "keywords": [
+    "AIエンジニア 年収",
+    "AIエンジニア フリーランス",
+    "システム開発 費用",
+    "中小企業",
+    "Claude Code",
+    "AIソロ企業",
+    "外注"
+  ],
+  "bgm": "kpvgen/outputs/acestep_queue/kosatsu-tension-bgm-01.mp3",
+  "bgm_volume": 0.17,
+  "scenes": [
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-2026-12-01-ai-engineer-nenshu-8s.mp4",
+      "bg_start": 0,
+      "h3_prompt": "A lone software engineer working late at night in a small minimalist home office, seen from behind, multiple glowing monitors filled with abstract colorful code and flowing data graphs, warm desk lamp light against blue screen glow, city lights through a large window, photorealistic cinematic shot, slow dolly-in camera, dramatic lighting, no text",
+      "kicker": "AIの時代の本音",
+      "headline": "会社員より稼げる",
+      "narration": "AIをいちばん使いこなせるのは、AIエンジニアです。AIで作る時間は1/30〜1/50。会社に8時間しばられるより、自分で稼いだほうが、ずっと稼げます。",
+      "reading": "エーアイを、いちばん使いこなせるのは、エーアイエンジニアです。エーアイで作る時間は、さんじゅうぶんのいちから、ごじゅうぶんのいち。会社に、はちじかん、しばられるより、自分で稼いだほうが、ずっと稼げます。",
+      "telops": [
+        "作る時間は【1/30〜1/50】",
+        "会社員より【ずっと稼げる】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-01-ai-engineer-nenshu/s1.png",
+      "bg_marks": [
+        [
+          14,
+          415,
+          1032,
+          220
+        ]
+      ],
+      "kicker": "会社に残る理由",
+      "headline": "メリットがない",
+      "narration": "大企業の年収数千万円の席は別です。でも、年収400〜600万円の会社員で、優秀なAIエンジニアは、もうほとんどいません。そうするメリットがないからです。",
+      "reading": "だいきぎょうの、ねんしゅう、すうせんまんえんの席は、別です。でも、ねんしゅう、よんひゃくまんから、ろっぴゃくまんえんの会社員で、優秀なエーアイエンジニアは、もうほとんどいません。そうするメリットが、ないからです。",
+      "telops": [
+        "年収【400〜600万円】の会社員",
+        "優秀な人は【ほとんどいない】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-01-ai-engineer-nenshu/s2.png",
+      "bg_marks": [
+        [
+          14,
+          370,
+          1032,
+          290
+        ]
+      ],
+      "kicker": "現場で見るもの",
+      "headline": "納品物に見当たらない",
+      "narration": "中小企業のセキュリティ診断や、今のシステムを見ても、AIを使いこなす人が作ったと思えるものは、ほとんど見当たりません。",
+      "reading": "ちゅうしょうきぎょうの、セキュリティしんだんや、今のシステムを見ても、エーアイを使いこなす人が、作ったと思えるものは、ほとんど見当たりません。",
+      "telops": [
+        "【セキュリティ診断】で見ると",
+        "AIを使いこなす人の仕事は【見当たらない】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-01-ai-engineer-nenshu/s3.png",
+      "bg_marks": [
+        [
+          14,
+          425,
+          1032,
+          150
+        ]
+      ],
+      "kicker": "中小企業の頼み方",
+      "headline": "直接頼むほうが得",
+      "narration": "だから、高い費用でシステム開発会社に頼むより、AIソロ企業やフリーランスのAIエンジニアに直接頼むほうが、費用対効果は高いと考えています。",
+      "reading": "だから、高い費用で、システム開発会社に頼むより、エーアイソロ企業や、フリーランスの、エーアイエンジニアに、直接頼むほうが、ひようたいこうかは、高いと考えています。",
+      "telops": [
+        "【AIソロ企業】や【フリーランス】に",
+        "費用対効果は【ずっと高い】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-01-ai-engineer-nenshu/s4.png",
+      "bg_marks": [
+        [
+          14,
+          225,
+          1032,
+          210
+        ]
+      ],
+      "kicker": "安心料は不要",
+      "headline": "だれでも引き継げる",
+      "narration": "作った人がいなくなっても、Claude Codeで作ったものは、Claude Codeで開発できる人なら保守できます。続きは、エクスブリッジのブログで。",
+      "reading": "作った人が、いなくなっても、クロードコードで作ったものは、クロードコードで、開発できる人なら、保守できます。続きは、エクスブリッジのブログで。",
+      "telops": [
+        "【Claude Code】で作れば引き継げる",
+        "続きは【エクスブリッジのブログ】で"
+      ]
+    }
+  ],
+  "kurage_job_id": "465d580c2ea571c9"
+}

@@ -1,0 +1,110 @@
+{
+  "slug": "2026-11-30-asada",
+  "title": "【驚き】−30℃で使えるフロン漏れ検知器で環境大臣賞｜名古屋の配管工具メーカー、アサダのリークディテクタ",
+  "blog_url": "https://www.exdirect.net/guide/asada-freon-leak-detector-award",
+  "summary": "名古屋の配管工具メーカー、アサダは、フロン対策の機器で環境大臣賞を2度受けている。2017年の受賞は、−30℃の冷凍倉庫でも使えるリークディテクタLD316C。始まりは1953年の国産初の可搬式電動パイプねじ切機だと同社はしている。驚きのメーカーの話を1分で紹介するショート。",
+  "keywords": [
+    "アサダ",
+    "リークディテクタ",
+    "LD316C",
+    "フロン漏れ",
+    "環境大臣賞",
+    "冷凍倉庫",
+    "パイプねじ切機"
+  ],
+  "bgm": "kpvgen/outputs/acestep_queue/kosatsu-tension-bgm-01.mp3",
+  "bgm_volume": 0.17,
+  "scenes": [
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-2026-11-30-asada-8s.mp4",
+      "bg_start": 0,
+      "h3_prompt": "Inside a frosty industrial cold storage warehouse, icy refrigeration pipes and cooling coils covered in white frost, a gloved hand holding a handheld gas leak detector with a flexible probe near a pipe joint, small green and red indicator lights blinking, cold vapor drifting in the air, photorealistic cinematic shot, slow dolly-in camera, dramatic lighting, no text",
+      "kicker": "驚きのメーカー",
+      "headline": "環境大臣賞を2度",
+      "narration": "名古屋の配管工具メーカー、アサダ。フロンが漏れたり大気に出たりするのを防ぐ機器で、環境大臣賞を2度受けていました。",
+      "reading": "なごやの、配管工具メーカー、アサダ。フロンが漏れたり、大気に出たりするのを防ぐ機器で、かんきょうだいじんしょうを、にど受けていました。",
+      "telops": [
+        "名古屋の【アサダ】",
+        "【環境大臣賞】を2度"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-11-30-asada/s1.png",
+      "bg_marks": [
+        [
+          14,
+          475,
+          1032,
+          175
+        ]
+      ],
+      "kicker": "冷凍倉庫の課題",
+      "headline": "氷点下で測れない",
+      "narration": "国内の冷凍倉庫の半分は、−30℃から−20℃。それまでの赤外線式の検知器は、0℃から50℃までしか使えませんでした。",
+      "reading": "こくないの、れいとうそうこの半分は、マイナスさんじゅうどから、マイナスにじゅうど。それまでの、せきがいせんしきの検知器は、れいどから、ごじゅうどまでしか、使えませんでした。",
+      "telops": [
+        "冷凍倉庫の半分は【−30℃〜−20℃】",
+        "赤外線式は【0℃から】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-11-30-asada/s3.png",
+      "bg_marks": [
+        [
+          165,
+          285,
+          720,
+          570
+        ]
+      ],
+      "kicker": "2017年に受賞",
+      "headline": "−30℃で使える",
+      "narration": "アサダは電子部品と電池を低温に強いものにして、−30℃でも使えるリークディテクタLD316Cを作り、2017年に環境大臣賞を受けました。",
+      "reading": "アサダは、電子部品と電池を、低温に強いものにして、マイナスさんじゅうどでも使える、リークディテクタ、エルディー、さんいちろくシーを作り、にせんじゅうななねんに、かんきょうだいじんしょうを受けました。",
+      "telops": [
+        "【−30℃】でも使える",
+        "【LD316C】で環境大臣賞"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-11-30-asada/s4.png",
+      "bg_marks": [
+        [
+          14,
+          90,
+          1032,
+          260
+        ]
+      ],
+      "kicker": "2度目の受賞",
+      "headline": "2007年にも受賞",
+      "narration": "同社の受賞歴によると、2007年にも、高速フロン回収再生装置などの開発で、環境大臣賞を受けています。",
+      "reading": "同社の、じゅしょうれきによると、にせんななねんにも、こうそく、フロン回収、再生装置などの開発で、かんきょうだいじんしょうを、受けています。",
+      "telops": [
+        "【2007年】にも環境大臣賞",
+        "【フロン回収】の装置で"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-11-30-asada/s2.png",
+      "bg_marks": [
+        [
+          14,
+          90,
+          1032,
+          210
+        ]
+      ],
+      "kicker": "始まりの製品は",
+      "headline": "国産初のねじ切機",
+      "narration": "同社によると、始まりは1953年に開発した、国産初の可搬式電動パイプねじ切機。いまも、ねじ切機や排水管の清掃機を作っています。続きは、エクスブリッジのブログで。",
+      "reading": "同社によると、始まりは、せんきゅうひゃくごじゅうさんねんに開発した、国産初の、かはんしき、でんどう、パイプねじきりき。いまも、ねじきりきや、はいすいかんの清掃機を作っています。続きは、エクスブリッジのブログで。",
+      "telops": [
+        "同社によると【国産初】のねじ切機",
+        "いまも【配管工具】を作る",
+        "続きは【エクスブリッジのブログ】で"
+      ]
+    }
+  ],
+  "kurage_job_id": "1257e99f2adf911b"
+}

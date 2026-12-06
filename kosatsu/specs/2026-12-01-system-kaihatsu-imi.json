@@ -1,0 +1,115 @@
+{
+  "slug": "2026-12-01-system-kaihatsu-imi",
+  "title": "【本音】中小企業がシステム開発会社に高い費用を払う意味は、もう無い｜優秀なAIエンジニアは会社にいない",
+  "blog_url": "https://exbridge.jp/vibeblog/2026-12-01-system-kaihatsu-hiyo-chusho-kigyo.html",
+  "summary": "中小企業がシステム開発会社に高い費用を払ってシステムを頼む意味は、もう無い。AIを使いこなす優秀なエンジニアは、会社員より自分で稼いだほうが稼げるので、中小企業向けの開発会社にはほとんどいない。AIソロ企業やフリーランスのAIエンジニアに直接頼むほうが費用対効果は高い、という話を1分で。",
+  "keywords": [
+    "システム開発 費用",
+    "中小企業",
+    "システム開発会社",
+    "外注",
+    "AIエンジニア",
+    "フリーランス",
+    "Claude Code"
+  ],
+  "bgm": "kpvgen/outputs/acestep_queue/kosatsu-tension-bgm-01.mp3",
+  "bgm_volume": 0.17,
+  "scenes": [
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-2026-12-01-ai-engineer-nenshu-8s.mp4",
+      "bg_start": 0,
+      "h3_prompt": "A lone software engineer working late at night in a small minimalist home office, seen from behind, multiple glowing monitors filled with abstract colorful code and flowing data graphs, warm desk lamp light against blue screen glow, city lights through a large window, photorealistic cinematic shot, slow dolly-in camera, dramatic lighting, no text",
+      "kicker": "中小企業の本音",
+      "headline": "頼む意味は、もう無い",
+      "narration": "中小企業が、システム開発会社に高い費用を払ってシステムを頼む意味は、もう無いと考えています。AIを使いこなす優秀なエンジニアは、そこにはいないからです。",
+      "reading": "ちゅうしょうきぎょうが、システムかいはつがいしゃに、高いひようを払って、システムを頼む意味は、もう無いと考えています。エーアイを使いこなす、優秀なエンジニアは、そこには、いないからです。",
+      "telops": [
+        "システム開発会社に【高い費用】",
+        "頼む意味は【もう無い】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-01-system-kaihatsu-imi/s1.png",
+      "bg_marks": [
+        [
+          14,
+          285,
+          1032,
+          150
+        ],
+        [
+          14,
+          485,
+          1032,
+          205
+        ]
+      ],
+      "kicker": "会社にいない理由",
+      "headline": "自分で稼いだほうが上",
+      "narration": "AIで作る時間は1/30〜1/50。会社員の給料より、自分で稼いだほうがずっと稼げます。YouTubeやデジタルコンテンツで、自動で稼ぐ人もいます。",
+      "reading": "エーアイで作る時間は、さんじゅうぶんのいちから、ごじゅうぶんのいち。会社員のきゅうりょうより、自分で稼いだほうが、ずっと稼げます。ユーチューブや、デジタルコンテンツで、自動で稼ぐ人もいます。",
+      "telops": [
+        "作る時間は【1/30〜1/50】",
+        "【自動で稼ぐ】人もいる"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-01-system-kaihatsu-imi/s2.png",
+      "bg_marks": [
+        [
+          14,
+          370,
+          1032,
+          290
+        ]
+      ],
+      "kicker": "現場で見るもの",
+      "headline": "納品物に見当たらない",
+      "narration": "中小企業のセキュリティ診断や、今のシステムを見ても、AIを使いこなす人が作ったと思えるものは、ほとんど見当たりません。",
+      "reading": "ちゅうしょうきぎょうの、セキュリティしんだんや、今のシステムを見ても、エーアイを使いこなす人が、作ったと思えるものは、ほとんど見当たりません。",
+      "telops": [
+        "【セキュリティ診断】で見ると",
+        "AIを使いこなす人の仕事は【見当たらない】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-01-system-kaihatsu-imi/s3.png",
+      "bg_marks": [
+        [
+          14,
+          230,
+          1032,
+          150
+        ]
+      ],
+      "kicker": "中小企業の頼み方",
+      "headline": "直接頼むほうが得",
+      "narration": "高い費用を払っても、作る人は選べません。AIソロ企業やフリーランスのAIエンジニアに直接頼むほうが、費用対効果はずっと高いと考えています。",
+      "reading": "高いひようを払っても、作る人は、選べません。エーアイソロ企業や、フリーランスの、エーアイエンジニアに、直接頼むほうが、ひようたいこうかは、ずっと高いと考えています。",
+      "telops": [
+        "【作る人は選べない】",
+        "【AIソロ企業】や【フリーランス】に直接"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-01-system-kaihatsu-imi/s4.png",
+      "bg_marks": [
+        [
+          14,
+          225,
+          1032,
+          210
+        ]
+      ],
+      "kicker": "安心料は不要",
+      "headline": "だれでも引き継げる",
+      "narration": "作った人がいなくなっても、Claude Codeで作ったものは、Claude Codeで開発できる人なら保守できます。続きは、エクスブリッジのブログで。",
+      "reading": "作った人が、いなくなっても、クロードコードで作ったものは、クロードコードで、開発できる人なら、保守できます。続きは、エクスブリッジのブログで。",
+      "telops": [
+        "【Claude Code】で作れば引き継げる",
+        "続きは【エクスブリッジのブログ】で"
+      ]
+    }
+  ],
+  "kurage_job_id": "c08c6cc973d75b60"
+}

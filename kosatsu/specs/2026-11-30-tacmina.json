@@ -1,0 +1,116 @@
+{
+  "slug": "2026-11-30-tacmina",
+  "title": "【驚き】国産初の動力付き定量ポンプを作ったメーカー｜タクミナとNフィーダーS型、始まりは飲み水を守る塩素滅菌機",
+  "blog_url": "https://www.exdirect.net/guide/tacmina-first-japanese-metering-pump",
+  "summary": "タクミナは、1965年に発売した「NフィーダーS型」が国産初の動力付き定量ポンプだとしている。会社の始まりは、飲み水が原因の伝染病が流行っていた兵庫県生野町で、創業者が自宅を工場にして作った塩素滅菌機だった。水の安全から始まった驚きのメーカーの話を1分で紹介するショート。",
+  "keywords": [
+    "タクミナ",
+    "定量ポンプ",
+    "NフィーダーS型",
+    "国産初",
+    "塩素滅菌機",
+    "次亜塩素酸ナトリウム",
+    "薬注ポンプ"
+  ],
+  "bgm": "kpvgen/outputs/acestep_queue/kosatsu-tension-bgm-01.mp3",
+  "bgm_volume": 0.17,
+  "scenes": [
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-2026-11-30-tacmina-8s.mp4",
+      "bg_start": 0,
+      "kicker": "驚きのメーカー",
+      "headline": "国産初の定量ポンプ",
+      "narration": "水道やプールの塩素を、決まった量ずつ送り込む定量ポンプ。国産初の動力付き定量ポンプを作ったのはタクミナだと、同社は説明しています。",
+      "reading": "水道や、プールの塩素を、決まった量ずつ送り込む、ていりょうポンプ。国産初の、動力付き、ていりょうポンプを作ったのは、タクミナだと、同社は説明しています。",
+      "telops": [
+        "決まった量ずつ送る【定量ポンプ】",
+        "国産初は【タクミナ】と同社"
+      ],
+      "h3_prompt": "A quiet Japanese mountain town in the 1950s at dawn with an old stone well and wooden houses in mist, then a clean modern water treatment room where clear water flows through transparent pipes and a small dosing pump pulses droplets of liquid into a pipe, sparkling water surface, slow dolly-in camera, dramatic lighting, no text"
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-11-30-tacmina/s1.png",
+      "bg_marks": [
+        [
+          14,
+          90,
+          1032,
+          140
+        ],
+        [
+          14,
+          290,
+          1032,
+          200
+        ]
+      ],
+      "kicker": "1965年の発売",
+      "headline": "NフィーダーS型",
+      "narration": "1965年に発売したNフィーダーS型。当時、動力付きの定量ポンプは輸入品しかなく、高くて手に入りにくかったそうです。学校のプールが作られていった時代、塩素を入れるポンプとして広く使われました。",
+      "reading": "せんきゅうひゃくろくじゅうごねんに発売した、エヌフィーダー、エスがた。当時、動力付きの、ていりょうポンプは、輸入品しかなく、高くて手に入りにくかったそうです。学校のプールが作られていった時代、塩素を入れるポンプとして、広く使われました。",
+      "telops": [
+        "【1965年】NフィーダーS型",
+        "当時は【輸入品しかなかった】",
+        "学校の【プール】で広く使われる"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-11-30-tacmina/s2.png",
+      "bg_marks": [
+        [
+          14,
+          180,
+          1032,
+          320
+        ]
+      ],
+      "kicker": "始まりは1956年",
+      "headline": "飲み水を守るために",
+      "narration": "始まりは1956年、兵庫県の生野町。上水道がなく、飲み水が原因の伝染病が流行っていました。創業者は自宅を工場にして、塩素滅菌機を作り始めたそうです。",
+      "reading": "始まりは、せんきゅうひゃくごじゅうろくねん、兵庫県の、いくのちょう。上水道がなく、飲み水が原因の、伝染病が流行っていました。創業者は、自宅を工場にして、塩素めっきんきを、作り始めたそうです。",
+      "telops": [
+        "飲み水が原因の【伝染病】",
+        "自宅を工場に【塩素滅菌機】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-11-30-tacmina/s3.png",
+      "bg_marks": [
+        [
+          14,
+          90,
+          1032,
+          170
+        ]
+      ],
+      "kicker": "公害の時代に",
+      "headline": "工場の排水処理へ",
+      "narration": "1970年に水質汚濁防止法ができると、計測機器や撹拌機を加え、ポンプと組み合わせた装置を製品にしていきました。",
+      "reading": "せんきゅうひゃくななじゅうねんに、水質おだく防止法ができると、計測機器や、かくはんきを加え、ポンプと組み合わせた装置を、製品にしていきました。",
+      "telops": [
+        "【水質汚濁防止法】の時代",
+        "ポンプと組む【排水処理】の装置"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-11-30-tacmina/s4.png",
+      "bg_marks": [
+        [
+          14,
+          340,
+          1032,
+          100
+        ]
+      ],
+      "kicker": "X-Directでは",
+      "headline": "塩素の注入ポンプ",
+      "narration": "X-Directでいちばん多くご注文いただいているのも、NフィーダーS型と同じく、塩素を注入するためのタクミナのポンプです。続きは、エクスブリッジのブログで。",
+      "reading": "エックスダイレクトで、いちばん多くご注文いただいているのも、エヌフィーダー、エスがたと同じく、塩素を注入するための、タクミナのポンプです。続きは、エクスブリッジのブログで。",
+      "telops": [
+        "いちばん多いのは【塩素の注入ポンプ】",
+        "続きは【エクスブリッジのブログ】で"
+      ]
+    }
+  ],
+  "kurage_job_id": "dbd6e2429953d305"
+}

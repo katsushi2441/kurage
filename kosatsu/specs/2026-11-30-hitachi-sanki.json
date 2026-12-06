@@ -1,0 +1,111 @@
+{
+  "slug": "2026-11-30-hitachi-sanki",
+  "title": "【驚き】変圧器で「省エネ大賞」｜日立産機システムのアモルファス変圧器と、重要文化財になった日立の5馬力モーター",
+  "blog_url": "https://www.exdirect.net/guide/hitachi-sanki-amorphous-transformer",
+  "summary": "日立産機システムの超省エネ変圧器「SuperアモルファスXSHシリーズ」は、平成24年度の省エネ大賞で資源エネルギー庁長官賞を受けた。アモルファス合金の鉄心で損失を減らした仕組みと、国の重要文化財になった日立の最初の製品、5馬力モーター。驚きのメーカーの話を1分で紹介するショート。",
+  "keywords": [
+    "日立産機システム",
+    "アモルファス変圧器",
+    "省エネ大賞",
+    "変圧器",
+    "重要文化財",
+    "5馬力モーター",
+    "ベビコン"
+  ],
+  "bgm": "kpvgen/outputs/acestep_queue/kosatsu-tension-bgm-01.mp3",
+  "bgm_volume": 0.17,
+  "scenes": [
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-2026-11-30-hitachi-sanki-8s.mp4",
+      "bg_start": 0,
+      "h3_prompt": "A large industrial electrical transformer humming inside a clean factory substation at dusk, faint glowing magnetic field lines swirling around its core, cooling fins catching cool blue light, generic unbranded equipment, cinematic photorealistic, slow dolly-in camera, dramatic lighting, no text",
+      "kicker": "驚きのメーカー",
+      "headline": "変圧器で省エネ大賞",
+      "narration": "工場やビルで電圧を変える、変圧器。これで国の省エネ大賞を受けたメーカーがありました。日立産機システムです。",
+      "reading": "工場や、ビルで、電圧を変える、へんあつき。これで、国の、しょうエネたいしょうを受けた、メーカーがありました。ひたちさんきシステムです。",
+      "telops": [
+        "電圧を変える【変圧器】で",
+        "【省エネ大賞】",
+        "【日立産機システム】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-11-30-hitachi-sanki/s1.png",
+      "bg_marks": [
+        [
+          14,
+          85,
+          1032,
+          255
+        ]
+      ],
+      "kicker": "平成24年度",
+      "headline": "長官賞",
+      "narration": "受賞したのは、超省エネ変圧器、スーパーアモルファスXSHシリーズ。平成24年度の省エネ大賞で、資源エネルギー庁長官賞を受けました。",
+      "reading": "受賞したのは、ちょうしょうエネ変圧器、スーパーアモルファス、エックスエスエイチシリーズ。へいせいにじゅうよねんどの、しょうエネたいしょうで、しげんエネルギーちょう、ちょうかんしょうを受けました。",
+      "telops": [
+        "【SuperアモルファスXSH】",
+        "【資源エネルギー庁長官賞】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-11-30-hitachi-sanki/s2.png",
+      "bg_marks": [
+        [
+          14,
+          160,
+          1032,
+          290
+        ]
+      ],
+      "kicker": "仕組み",
+      "headline": "アモルファス鉄心",
+      "narration": "鉄心に、磁束密度の高い新しいアモルファス合金を使い、電力の損失を大きく減らしました。省エネ基準達成率は、最大184パーセントです。",
+      "reading": "てっしんに、じそくみつどの高い、新しい、アモルファスごうきんを使い、電力の損失を、大きく減らしました。しょうエネ基準達成率は、最大、ひゃくはちじゅうよんパーセントです。",
+      "telops": [
+        "鉄心に【アモルファス合金】",
+        "損失を【大きく減らした】",
+        "達成率【最大184%】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-11-30-hitachi-sanki/s3.png",
+      "bg_marks": [
+        [
+          14,
+          330,
+          1032,
+          330
+        ]
+      ],
+      "kicker": "原点は",
+      "headline": "5馬力モーター",
+      "narration": "原点は、1910年に作られた日立の最初の製品、5馬力のモーター。日立製作所の発表では、電動機として初めて、国の重要文化財になりました。",
+      "reading": "原点は、せんきゅうひゃくじゅうねんに作られた、ひたちの、最初の製品、ごばりきのモーター。ひたちせいさくしょの発表では、でんどうきとして初めて、国の、じゅうようぶんかざいに、なりました。",
+      "telops": [
+        "1910年の【5馬力モーター】",
+        "電動機で初の【重要文化財】と発表"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-11-30-hitachi-sanki/s4.png",
+      "bg_marks": [
+        [
+          14,
+          90,
+          1032,
+          170
+        ]
+      ],
+      "kicker": "いまは",
+      "headline": "ベビコンも",
+      "narration": "日立産機システムは、小型コンプレッサーのベビコンや空気タンクも作っています。続きは、エクスブリッジのブログで。",
+      "reading": "ひたちさんきシステムは、小型コンプレッサーの、ベビコンや、空気タンクも、作っています。続きは、エクスブリッジのブログで。",
+      "telops": [
+        "小型コンプレッサー【ベビコン】",
+        "続きは【エクスブリッジのブログ】で"
+      ]
+    }
+  ],
+  "kurage_job_id": "3468735a6c398be2"
+}

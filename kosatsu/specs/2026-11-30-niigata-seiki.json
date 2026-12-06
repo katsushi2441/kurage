@@ -1,0 +1,114 @@
+{
+  "slug": "2026-11-30-niigata-seiki",
+  "title": "【驚き】78社の頂点・経済産業大臣賞のスケール｜新潟精機（SK）の階段状の目盛「快段目盛」",
+  "blog_url": "https://www.exdirect.net/guide/niigata-seiki-kaidan-memori-award",
+  "summary": "新潟精機（SK）の「フック付スケール 快段目盛 両面 HSD-15KD」が、2025年のJAPAN DIY HOMECENTER SHOW新商品コンテストで、参加78社の中の最高賞、経済産業大臣賞を受けた。階段状の目盛は、もとは目盛が読みにくくなった年配の作業員のために作られ、障がいのある子どもたちの定規にもなった。驚きのメーカーの話を1分で紹介するショート。",
+  "keywords": [
+    "新潟精機",
+    "SK",
+    "快段目盛",
+    "経済産業大臣賞",
+    "JAPAN DIY HOMECENTER SHOW",
+    "フック付スケール",
+    "測定工具",
+    "三条市"
+  ],
+  "bgm": "kpvgen/outputs/acestep_queue/kosatsu-tension-bgm-01.mp3",
+  "bgm_volume": 0.17,
+  "scenes": [
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-2026-11-30-niigata-seiki-8s.mp4",
+      "bg_start": 0,
+      "h3_prompt": "Close-up of a thin stainless steel ruler lying on a wooden workbench in a craftsman's workshop, an elderly worker's weathered hands (no face) holding a pencil beside it, warm sunlight through the window, metal shavings and measuring tools softly blurred in the background, cinematic photorealistic, slow dolly-in camera, dramatic lighting, no text",
+      "kicker": "驚きのメーカー",
+      "headline": "78社の頂点",
+      "narration": "長さ17センチほどの、小さな金属のスケール。これが、78社の中の最高賞、経済産業大臣賞を受けました。作ったのは、新潟県三条市の新潟精機です。",
+      "reading": "長さ、じゅうななセンチほどの、小さな金属のスケール。これが、ななじゅうはっしゃの中の、最高賞、けいざいさんぎょうだいじんしょうを受けました。作ったのは、にいがたけん、さんじょうしの、にいがたせいきです。",
+      "telops": [
+        "小さな【金属のスケール】が",
+        "78社の中の【最高賞】",
+        "三条市の【新潟精機】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-11-30-niigata-seiki/s1.png",
+      "bg_marks": [
+        [
+          14,
+          85,
+          1032,
+          215
+        ]
+      ],
+      "kicker": "2025年の受賞",
+      "headline": "経済産業大臣賞",
+      "narration": "2025年のジャパンDIYホームセンターショーの新商品コンテスト。受賞したのは、フック付スケール、快段目盛、両面です。",
+      "reading": "にせんにじゅうごねんの、ジャパン、ディーアイワイ、ホームセンターショーの、新商品コンテスト。受賞したのは、フック付きスケール、かいだんめもり、両面です。",
+      "telops": [
+        "DIYホームセンターショー【新商品コンテスト】",
+        "【快段目盛】のスケール"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-11-30-niigata-seiki/s3.png",
+      "bg_marks": [
+        [
+          14,
+          370,
+          1032,
+          190
+        ]
+      ],
+      "kicker": "快段目盛とは",
+      "headline": "階段状の目盛",
+      "narration": "快段目盛は、目盛の線を階段のように段差をつけて並べ、2ミリごとに点を打った目盛。どの線がどの数字か、すばやく読み取れます。",
+      "reading": "かいだんめもりは、目盛の線を、階段のように、段差をつけて並べ、にミリごとに、点を打った目盛。どの線が、どの数字か、すばやく読み取れます。",
+      "telops": [
+        "目盛を【階段】のように",
+        "2mmごとに【点】",
+        "すばやく【読み取れる】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-11-30-niigata-seiki/s2.png",
+      "bg_marks": [
+        [
+          14,
+          280,
+          1032,
+          320
+        ]
+      ],
+      "kicker": "生まれたわけ",
+      "headline": "年配の作業員に",
+      "narration": "もとは、目盛が読み取りづらくなった、年配の作業員のために作った目盛でした。それが、発達障がいのある子どもが測れるようになったと喜ばれ、学校に定規が寄贈されました。",
+      "reading": "もとは、目盛が、読み取りづらくなった、年配の作業員のために、作った目盛でした。それが、発達障がいのある子どもが、測れるようになったと喜ばれ、学校に、定規が寄贈されました。",
+      "telops": [
+        "もとは【年配の作業員】のため",
+        "子どもが【測れるように】",
+        "学校に定規を【寄贈】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-11-30-niigata-seiki/s4.png",
+      "bg_marks": [
+        [
+          14,
+          90,
+          1032,
+          110
+        ]
+      ],
+      "kicker": "仕事の現場でも",
+      "headline": "測定工具に",
+      "narration": "快段目盛は、ハイトゲージやスケール、T型定規など、仕事で使う測定工具にも使われています。続きは、エクスブリッジのブログで。",
+      "reading": "かいだんめもりは、ハイトゲージや、スケール、ティーがた定規など、仕事で使う、測定工具にも使われています。続きは、エクスブリッジのブログで。",
+      "telops": [
+        "【ハイトゲージ】やスケールにも",
+        "仕事の【測定工具】に",
+        "続きは【エクスブリッジのブログ】で"
+      ]
+    }
+  ],
+  "kurage_job_id": "9f73c08c10a2f227"
+}
