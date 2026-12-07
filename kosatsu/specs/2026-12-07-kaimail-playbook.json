@@ -1,0 +1,146 @@
+{
+  "slug": "2026-12-07-kaimail-playbook",
+  "title": "【驚き】AIへの指示を手順書に｜メールのURLだけでAIの仕事が決まる Kurage AI Mail",
+  "blog_url": "https://exbridge.jp/vibeblog/2026-12-07-ai-tejunsho-mail-kurage-ai-mail.html",
+  "summary": "Kurage AI Mail に、AI のための手順書を足しました。メールの URL や「出荷連絡して」のひとことで、AI がやること・確かめること・止まるところが決まります。AI は手順書を選んで示してから進め、どこまで済んだかはメールのカードに出ます。1分で紹介します。",
+  "keywords": [
+    "AI 手順書",
+    "業務マニュアル AI",
+    "AIエージェント メール",
+    "メール対応 AI",
+    "MCPサーバー",
+    "Claude Skills",
+    "Kurage AI Mail"
+  ],
+  "bgm": "kpvgen/outputs/acestep_queue/kosatsu-tension-bgm-01.mp3",
+  "bgm_volume": 0.17,
+  "scenes": [
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-kaimail-playbook-8s.mp4",
+      "bg_start": 0,
+      "kicker": "AIへの指示は",
+      "headline": "手順書に",
+      "narration": "AIに、毎回同じ説明をしていませんか。Kurage AI Mailに、AIのための手順書を作りました。",
+      "reading": "エーアイに、毎回、同じ説明を、していませんか。クラゲ、エーアイメールに、エーアイのための、手順書を、作りました。",
+      "telops": [
+        "AIに【毎回同じ説明】を？",
+        "【AIの手順書】を作りました"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-07-kaimail-playbook/p1.png",
+      "bg_marks": [
+        [
+          20,
+          345,
+          500,
+          210
+        ]
+      ],
+      "kicker": "頼み方はひとこと",
+      "headline": "出荷連絡して",
+      "narration": "メールのURLを渡すだけ。または、出荷連絡して、と言うだけ。どの手順書を使うかが、決まります。",
+      "reading": "メールの、ユーアールエルを、渡すだけ。または、出荷連絡して、と、言うだけ。どの手順書を、使うかが、決まります。",
+      "telops": [
+        "【メールのURL】を渡すだけ",
+        "「【出荷連絡して】」と言うだけ"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-07-kaimail-playbook/p2.png",
+      "bg_marks": [
+        [
+          36,
+          84,
+          990,
+          195
+        ]
+      ],
+      "kicker": "やることの横に",
+      "headline": "確かめること",
+      "narration": "手順書には、やることと、確かめることを、1行ずつ書きます。AIは、何を見て確かめたかを残します。",
+      "reading": "手順書には、やることと、確かめることを、一行ずつ、書きます。エーアイは、何を見て、確かめたかを、残します。",
+      "telops": [
+        "やることと【確かめること】",
+        "【何を見て確かめたか】を残す"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-07-kaimail-playbook/p3.png",
+      "bg_marks": [
+        [
+          34,
+          180,
+          992,
+          196
+        ]
+      ],
+      "kicker": "止まるところ",
+      "headline": "勝手に進まない",
+      "narration": "お客様へのメールは、下書きを見せて止まる。止まるところも、手順書に書いておけます。",
+      "reading": "お客様への、メールは、下書きを見せて、止まる。止まるところも、手順書に、書いておけます。",
+      "telops": [
+        "下書きを見せて【止まる】",
+        "【止まるところ】も手順書に"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-07-kaimail-playbook/p4.png",
+      "bg_marks": [
+        [
+          56,
+          62,
+          940,
+          90
+        ]
+      ],
+      "kicker": "AIが選んで示す",
+      "headline": "この手順書で進めます",
+      "narration": "頼むと、AIは手順書を選んで、この手順書で進めます、と示します。そして下書きで、止まります。",
+      "reading": "頼むと、エーアイは、手順書を選んで、この手順書で、進めます、と、示します。そして、下書きで、止まります。",
+      "telops": [
+        "「【この手順書で進めます】」",
+        "【下書きで止まる】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-07-kaimail-playbook/p5.png",
+      "bg_marks": [
+        [
+          80,
+          224,
+          908,
+          56
+        ]
+      ],
+      "kicker": "どこまで済んだか",
+      "headline": "カードに出る",
+      "narration": "どこまで済んだかは、メールのカードに出ます。まだ5行、のように、残りがひと目で分かります。",
+      "reading": "どこまで、済んだかは、メールのカードに、出ます。まだ、五行、のように、残りが、ひとめで、分かります。",
+      "telops": [
+        "【どこまで済んだか】がカードに",
+        "「【まだ5行】」と残りが出る"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-07-kaimail-playbook/p6.png",
+      "bg_marks": [
+        [
+          30,
+          160,
+          1000,
+          116
+        ]
+      ],
+      "kicker": "Kurageの考察",
+      "headline": "AIの仕事が見える",
+      "narration": "AIに任せた仕事が、1行ずつ見えるようになります。続きはエクスブリッジのブログで。",
+      "reading": "エーアイに、任せた仕事が、一行ずつ、見えるように、なります。続きは、エクスブリッジのブログで。",
+      "telops": [
+        "任せた仕事が【1行ずつ見える】",
+        "続きは【エクスブリッジのブログ】で"
+      ]
+    }
+  ],
+  "kurage_job_id": "eba909bd872417eb"
+}
