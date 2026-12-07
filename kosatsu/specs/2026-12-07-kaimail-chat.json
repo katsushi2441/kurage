@@ -1,0 +1,146 @@
+{
+  "slug": "2026-12-07-kaimail-chat",
+  "title": "【驚き】Claude Code をスマホから音声入力で｜メールの仕事を声で頼める Kurage AI Mail",
+  "blog_url": "https://exbridge.jp/vibeblog/2026-12-07-claude-code-smartphone-onsei-kurage-ai-mail.html",
+  "summary": "Kurage AI Mail に「AI に頼む」の画面を足しました。メールを開いたまま、そのメールを付けて Claude Code に頼めます。スマホでも使え、声で頼んで、返事を声で聞けます。道具を使う前の確認にも、声で「はい」「いいえ」と答えられます。1分で紹介します。",
+  "keywords": [
+    "Claude Code スマホ",
+    "Claude Code 音声入力",
+    "音声入力 AI",
+    "Claude Code リモート",
+    "AIエージェント メール",
+    "Roundcube",
+    "Kurage AI Mail"
+  ],
+  "bgm": "kpvgen/outputs/acestep_queue/kosatsu-tension-bgm-01.mp3",
+  "bgm_volume": 0.17,
+  "scenes": [
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-kaimail-chat-8s.mp4",
+      "bg_start": 0,
+      "kicker": "スマホから声で",
+      "headline": "AIに頼む",
+      "narration": "AIに仕事を頼むのに、パソコンの前へ戻っていませんか。Kurage AI Mailは、スマホから、声で頼めます。",
+      "reading": "エーアイに、仕事を頼むのに、パソコンの前へ、戻っていませんか。クラゲ、エーアイメールは、スマホから、声で、頼めます。",
+      "telops": [
+        "【パソコンの前】に戻っていませんか",
+        "【スマホから声で】頼めます"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-07-kaimail-chat/p1.png",
+      "bg_marks": [
+        [
+          24,
+          576,
+          1012,
+          112
+        ]
+      ],
+      "kicker": "メールと同じ画面",
+      "headline": "メールが付いている",
+      "narration": "メールを開いたまま、AIに頼む、を押すだけ。そのメールが付いた状態で、頼む画面が開きます。",
+      "reading": "メールを、開いたまま、エーアイに頼む、を、押すだけ。そのメールが、付いた状態で、頼む画面が、開きます。",
+      "telops": [
+        "メールを開いて【AIに頼む】",
+        "【そのメールが付いて】開く"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-07-kaimail-chat/p2.png",
+      "bg_marks": [
+        [
+          24,
+          622,
+          1012,
+          66
+        ]
+      ],
+      "kicker": "声で話す",
+      "headline": "聞いています",
+      "narration": "声で話す、を押すと、聞き始めます。言い終わると、そのままAIに送ります。キーボードは要りません。",
+      "reading": "声で話す、を、押すと、聞き始めます。言い終わると、そのまま、エーアイに、送ります。キーボードは、要りません。",
+      "telops": [
+        "【声で話す】を押すだけ",
+        "【言い終わると送る】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-07-kaimail-chat/p3.png",
+      "bg_marks": [
+        [
+          20,
+          378,
+          560,
+          150
+        ]
+      ],
+      "kicker": "会社のマシンで動く",
+      "headline": "Claude Code",
+      "narration": "動くのは、会社のマシンのClaude Codeです。いつもと同じ手順書を引いて、仕事を進めます。",
+      "reading": "動くのは、会社のマシンの、クロードコードです。いつもと同じ、手順書を引いて、仕事を、進めます。",
+      "telops": [
+        "会社の【Claude Code】が動く",
+        "いつもと同じ【手順書】で"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-07-kaimail-chat/p4.png",
+      "bg_marks": [
+        [
+          20,
+          590,
+          1000,
+          64
+        ]
+      ],
+      "kicker": "勝手に送らない",
+      "headline": "下書きで止まる",
+      "narration": "返事は、声で読み上げます。お客様へのメールは、下書きを見せて、止まります。",
+      "reading": "返事は、声で、読み上げます。お客様への、メールは、下書きを見せて、止まります。",
+      "telops": [
+        "返事は【声で読み上げ】",
+        "【下書きを見せて止まる】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-07-kaimail-chat/p5.png",
+      "bg_marks": [
+        [
+          48,
+          404,
+          840,
+          96
+        ]
+      ],
+      "kicker": "確認も声で",
+      "headline": "はい・いいえ",
+      "narration": "道具を使う前には、使ってよいですか、と聞きます。声で、はい、いいえ、と答えるだけです。",
+      "reading": "道具を、使う前には、使ってよいですか、と、聞きます。声で、はい、いいえ、と、答えるだけです。",
+      "telops": [
+        "【使ってよいですか】と聞く",
+        "声で【はい・いいえ】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-07-kaimail-chat/p5.png",
+      "bg_marks": [
+        [
+          24,
+          618,
+          1012,
+          72
+        ]
+      ],
+      "kicker": "Kurageの考察",
+      "headline": "手が離せなくても",
+      "narration": "手が離せなくても、メールの仕事が進みます。続きはエクスブリッジのブログで。",
+      "reading": "手が、離せなくても、メールの仕事が、進みます。続きは、エクスブリッジのブログで。",
+      "telops": [
+        "【手が離せなくても】仕事が進む",
+        "続きは【エクスブリッジのブログ】で"
+      ]
+    }
+  ],
+  "kurage_job_id": "68c2afcaf73e7f2c"
+}
