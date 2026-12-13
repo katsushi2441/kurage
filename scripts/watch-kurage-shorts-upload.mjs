@@ -599,7 +599,7 @@ function recordUpload(state, item, upload, announcement = undefined, manual = fa
  * 上げたら動画の記録に youtube_url を付けるので、自動のほうが同じ動画を上げ直すことはない。
  *   node scripts/watch-kurage-shorts-upload.mjs upload <jobId> [<jobId> ...]
  */
-async function uploadManual(jobIds) {
+async function uploadManual(jobIds, titleOverride = '') {
   let state = readState();
   const youtubeAuth = youtubeAuthStatus(state);
   if (youtubeAuth.required) return { ok: false, reason: 'youtube-reauth-required', youtubeAuth };
@@ -611,6 +611,8 @@ async function uploadManual(jobIds) {
     if (isPosted(job)) { results.push({ jobId, ok: false, reason: 'already-posted', youtubeUrl: job.youtube_url }); continue; }
     if (job.status !== 'done') { results.push({ jobId, ok: false, reason: `status-${job.status}` }); continue; }
     if (!existsSync(item.videoFile)) { results.push({ jobId, ok: false, reason: 'no-video' }); continue; }
+    // YouTube の題名は本体55字まで（後ろに固定の文字が付く）。長い題名は --title= で短くして上げる（動画ページの題名は変えない）
+    if (titleOverride) item.title = titleOverride;
     log('Uploading Kurage short to YouTube (manual)', { jobId, title: item.title });
     try {
       const upload = uploadToYoutube(item);
@@ -846,8 +848,11 @@ try {
     console.log(JSON.stringify(result, null, 2));
   } else if (command === 'upload') {
     const ids = process.argv.slice(3).filter((x) => !x.startsWith('--'));
-    if (!ids.length) throw new Error('usage: upload <jobId> [<jobId> ...]');
-    console.log(JSON.stringify(await uploadManual(ids), null, 2));
+    if (!ids.length) throw new Error('usage: upload <jobId> [<jobId> ...] [--title=<YouTubeの題名>]');
+    const titleArg = process.argv.slice(3).find((x) => x.startsWith('--title='));
+    const titleOverride = titleArg ? titleArg.slice('--title='.length).trim() : '';
+    if (titleOverride && ids.length !== 1) throw new Error('--title= は1本のときだけ使える');
+    console.log(JSON.stringify(await uploadManual(ids, titleOverride), null, 2));
   } else if (command === 'announce-last') {
     const result = await announceLast();
     console.log(JSON.stringify(result, null, 2));
