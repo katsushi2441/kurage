@@ -30,7 +30,7 @@ scenes = [
          telops=["【EPUB】でKindleでも", "【ChatGPT・Claude】が解説"]),
     dict(bg=f"{A}/cert.jpg", bg_marks=[], kicker="応援のあかし", headline="応援証明書",
          narration="いつ、どの版のときに応援したかを記した、応援証明書も出ます。早くから支えたファンのあかしです。",
-         reading="いつ、どの版のときに、応援したかを記した、応援証明書も出ます。早くから支えた、ファンの、あかしです。",
+         reading="いつ、どの版のときに、応援したかを、しるした、応援証明書も出ます。早くから支えた、ファンの、あかしです。",
          telops=["【どの版で】応援したか", "早くから支えた【あかし】"]),
     dict(bg=H3, bg_start=4, kicker="Kurage Mind-Store", headline="制作をファンと一緒に",
          narration="電子書籍の制作を、ファンと一緒に進める。Kurage Mind-Store。続きは、エクスブリッジのブログで。",
