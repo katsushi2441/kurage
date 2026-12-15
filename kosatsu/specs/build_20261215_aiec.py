@@ -13,7 +13,7 @@ A = f"kurage/kosatsu/assets/{SLUG}"
 H3 = "kpvgen/outputs/h3_queue/h3-kosatsu-aiec-8s.mp4"
 
 scenes = [
-    dict(bg=H3, bg_start=0, kicker="驚きのカード払い", headline="注文しても引き落とさない",
+    dict(bg=H3, bg_start=0, kicker="驚きのカード払い", headline="注文時は引き落とさない",
          narration="ネットショップで、カードで注文しても、その場では引き落とさない。在庫と納期と送料を確かめてから、人が確定する。そういうお店を、自分たちで作りました。",
          reading="ネットショップで、カードで注文しても、その場では引き落とさない。在庫と、納期と、送料を確かめてから、人が確定する。そういうお店を、自分たちで作りました。",
          telops=["その場では【引き落とさない】", "確定するのは【人】"]),
