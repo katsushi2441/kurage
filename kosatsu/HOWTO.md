@@ -4,6 +4,8 @@
 前例: 除雪ロボット AF GENESIS（`specs/2026-12-10-aeroforge.json`・Kurage ジョブ 39e4443f5b38bcf5）、
 取扱メーカーの驚きの実績（2026-11-30 の18本）、『AIシステム基盤の作り方』の章の紹介（2026-12-12）、Kurage Mind-Store（`specs/build_20261214_kmind.py`）。
 
+**いつ作るか：ブログ（vibeblog・X-Direct ブログ exdirect.net/guide/）を書いたら、頼まれなくても必ず作る**（2026-12-15 ユーザー指示）。前例: Kurage JPYC Pay（`specs/build_20261215_jpyc.py`）。
+
 PV（`/kpv/<id>`・kpvgen・kplaybook の pv-make）とは別のものです。驚きショートは Kurage の動画（`kuragev.php?id=<id>`）として登録し、記事に埋め込む。
 
 ## 手順
