@@ -17,7 +17,7 @@
   "bgm_volume": 0.17,
   "scenes": [
     {
-      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-difybook-8s.mp4",
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-difybook-v2-8s.mp4",
       "bg_start": 0,
       "kicker": "驚きの社内AI",
       "headline": "規程に無いことは断る",
@@ -77,7 +77,7 @@
       ]
     },
     {
-      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-difybook-8s.mp4",
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-difybook-v2-8s.mp4",
       "bg_start": 4,
       "kicker": "Dify 入門",
       "headline": "社内規程にAIが答える",

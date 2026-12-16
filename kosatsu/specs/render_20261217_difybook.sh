@@ -1,8 +1,8 @@
 #!/bin/bash
-# 2026-12-17 『dify 入門』の驚きショートを、H3 の背景ができたら作って Kurage に登録する
+# 2026-12-17 『dify 入門』（背景を作り直し v2）の驚きショートを、H3 の背景ができたら作って Kurage に登録する
 cd /home/kojima/work
 slug=2026-12-17-difybook
-for bg in kpvgen/outputs/h3_queue/h3-kosatsu-difybook-8s.mp4; do
+for bg in kpvgen/outputs/h3_queue/h3-kosatsu-difybook-v2-8s.mp4; do
   n=0; until [ -s "$bg" ]; do sleep 30; n=$((n+1)); [ $n -gt 240 ] && { echo "TIMEOUT $bg"; exit 2; }; done
 done
 sleep 20

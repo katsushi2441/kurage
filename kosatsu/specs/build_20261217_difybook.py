@@ -9,7 +9,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 SLUG = "2026-12-17-difybook"
 A = f"kurage/kosatsu/assets/{SLUG}"
-H3 = "kpvgen/outputs/h3_queue/h3-kosatsu-difybook-8s.mp4"
+H3 = "kpvgen/outputs/h3_queue/h3-kosatsu-difybook-v2-8s.mp4"
 BLOG = "https://exbridge.jp/vibeblog/2026-12-17-dify-chatbot-shanai-kitei-api.html"
 
 scenes = [
