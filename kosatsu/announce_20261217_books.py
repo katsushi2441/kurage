@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """2026-12-17 本3冊（Dify・n8n・ONLYOFFICE 入門）の驚きショートを AIxSNS で告知する（author=kurage）。
-  /usr/bin/python3 kurage/kosatsu/announce_20261217_books.py <difybook|n8nbook|onlyofficebook>"""
+  /usr/bin/python3 kurage/kosatsu/announce_20261217_books.py <difybook|n8nbook|onlyofficebook|groupware> または spec の slug"""
 import json, sys, urllib.request
 from pathlib import Path
-slug = "2026-12-17-" + sys.argv[1]
+slug = sys.argv[1] if sys.argv[1].startswith("20") else "2026-12-17-" + sys.argv[1]
 j = json.loads((Path(__file__).resolve().parent / "specs" / f"{slug}.json").read_text())
 vid = j["kurage_job_id"]
 body = (f"{j['title']}\n{j['summary']}\n"
