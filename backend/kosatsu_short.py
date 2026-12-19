@@ -105,7 +105,8 @@ def glow_text(text: str, fnt: ImageFont.FreeTypeFont, fill, layers: list[tuple[i
 def headline_image(kicker: str, headline: str) -> Image.Image:
     """大見出し（明朝の白・光る縁）と小見出し（黄色のゴシック・赤の縁）。"""
     size = 168
-    while size > 90 and text_w(font(SERIF, size), headline) > W - 120:
+    # 光る縁（30px・ぼかし14）の分も入れて、左右に60px以上の余白を残す（2026-12-19 見出しが画面の端に触れていた）
+    while size > 90 and text_w(font(SERIF, size), headline) > W - 220:
         size -= 6
     main = glow_text(headline, font(SERIF, size), (255, 255, 255, 255),
                      [(30, (255, 40, 210, 200), 14), (22, (60, 255, 40, 255), 2), (11, (0, 0, 0, 255), 0)])
