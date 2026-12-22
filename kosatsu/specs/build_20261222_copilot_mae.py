@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """2026-12-22 電子書籍『Copilot を入れる前に読む本』の驚きショート（記事: vibeblog の copilot-hitsuyou-ka… と X-Direct ブログ copilot-donyu-mae-ni-yomu-hon-5tsu-no-toi）。
-1・6場面目は H3（朝の事務所で、ノートパソコンがひとりでに閉じ、光が流れて書類が積み上がる。文字は写さない）、2〜5場面目は記事の箇条書き。
+1・6場面目は H3（朝の事務所で、光が流れて書類がひとりでに積み上がる。文字もロゴも写さない）、2〜5場面目は記事の箇条書き。
 切り出しは assets/2026-12-22-copilot-mae/README.txt のとおり。価格は書かない。
   /usr/bin/python3 kurage/kosatsu/specs/build_20261222_copilot_mae.py"""
 import json
@@ -9,7 +9,9 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 SLUG = "2026-12-22-copilot-mae"
 A = f"kurage/kosatsu/assets/{SLUG}"
-H3 = "kpvgen/outputs/h3_queue/h3-kosatsu-copilotmae-8s.mp4"
+# H3 の元（h3-kosatsu-copilotmae-8s.mp4）には他社のロゴと壁紙に似た画面が写り込んだので、写らない上半分・後半だけを切り出してゆっくりにしたものを使う
+# ffmpeg -ss 4.7 -t 3.3 -i …8s.mp4 -vf "crop=432:756:250:0,scale=768:1344:flags=lanczos,setpts=2.4*PTS,minterpolate=fps=24:mi_mode=mci" …crop.mp4
+H3 = "kpvgen/outputs/h3_queue/h3-kosatsu-copilotmae-crop.mp4"
 BLOG = "https://exbridge.jp/vibeblog/2026-12-22-copilot-hitsuyou-ka-yuuisei-gyomu-jidouka.html"
 
 scenes = [
@@ -33,7 +35,7 @@ scenes = [
          narration="業務のデータが、基幹システムや Excel の台帳にある会社は、急がなくてかまいません。先に、データの置き場所を整えます。",
          reading="業務のデータが、基幹システムや、エクセルの台帳にある会社は、急がなくてかまいません。先に、データの置き場所を整えます。",
          telops=["データが【Excel の台帳】にある会社", "【急がなくてよい】"]),
-    dict(bg=H3, bg_start=4, kicker="Copilot を入れる前に", headline="向かう先を決める",
+    dict(bg=H3, bg_start=3, kicker="Copilot を入れる前に", headline="向かう先を決める",
          narration="AI が業務を進めれば、人は Office を開かなくなります。続きは、エクスブリッジのブログで。",
          reading="エーアイが業務を進めれば、人はオフィスを開かなくなります。続きは、エクスブリッジのブログで。",
          telops=["人は【Office を開かなくなる】", "続きは【エクスブリッジのブログ】で"]),

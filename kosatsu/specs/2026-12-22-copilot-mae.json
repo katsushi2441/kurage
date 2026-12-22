@@ -14,7 +14,7 @@
   "bgm_volume": 0.17,
   "scenes": [
     {
-      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-copilotmae-8s.mp4",
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-copilotmae-crop.mp4",
       "bg_start": 0,
       "kicker": "驚きの事実",
       "headline": "Officeを開かない",
@@ -102,8 +102,8 @@
       ]
     },
     {
-      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-copilotmae-8s.mp4",
-      "bg_start": 4,
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-copilotmae-crop.mp4",
+      "bg_start": 3,
       "kicker": "Copilot を入れる前に",
       "headline": "向かう先を決める",
       "narration": "AI が業務を進めれば、人は Office を開かなくなります。続きは、エクスブリッジのブログで。",
@@ -113,5 +113,6 @@
         "続きは【エクスブリッジのブログ】で"
       ]
     }
-  ]
+  ],
+  "kurage_job_id": "98a32f87a768ea39"
 }
