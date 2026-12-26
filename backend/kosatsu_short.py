@@ -479,6 +479,8 @@ def main():
     a = ap.parse_args()
     spec_path = Path(a.spec).resolve()
     spec = json.loads(spec_path.read_text(encoding="utf-8"))
+    # 題名に「驚き」を入れない（2026-12-27 利用者の指示）。古い書き方の spec でもここで外す
+    spec["title"] = spec["title"].replace("【驚き】", "").strip()
     out_dir = KURAGE / "outputs" / "kosatsu" / spec["slug"]
     video, thumb = render(spec, out_dir, cache=not a.no_tts_cache)
     if a.register:

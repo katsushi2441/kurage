@@ -1,12 +1,15 @@
-# 驚きのショート動画（Kurage 考察ショート）の作り方
+# ショート動画（Kurage 考察ショート）の作り方
 
-ブログ記事やデモの中身を、30〜60秒の縦型ショートにする。見出しは「【驚き】…｜…」。
+ブログ記事やデモの中身を、30〜60秒の縦型ショートにする。見出しは「…｜…」。
+
+**題名・画面・記事の説明・告知に「驚き」という言葉を入れない**（2026-12-27 ユーザー指示「作り方としてはいいんだけど、驚きって動画にしなくてもいい」）。題名は中身をそのまま言う「…｜…」。
+
 前例: 除雪ロボット AF GENESIS（`specs/2026-12-10-aeroforge.json`・Kurage ジョブ 39e4443f5b38bcf5）、
-取扱メーカーの驚きの実績（2026-11-30 の18本）、『AIシステム基盤の作り方』の章の紹介（2026-12-12）、Kurage Mind-Store（`specs/build_20261214_kmind.py`）。
+取扱メーカーの実績（2026-11-30 の18本）、『AIシステム基盤の作り方』の章の紹介（2026-12-12）、Kurage Mind-Store（`specs/build_20261214_kmind.py`）。
 
 **いつ作るか：ブログ（vibeblog・X-Direct ブログ exdirect.net/guide/）を書いたら、頼まれなくても必ず作る**（2026-12-15 ユーザー指示）。前例: Kurage JPYC Pay（`specs/build_20261215_jpyc.py`）。
 
-PV（`/kpv/<id>`・kpvgen・kplaybook の pv-make）とは別のものです。驚きショートは Kurage の動画（`kuragev.php?id=<id>`）として登録し、記事に埋め込む。
+PV（`/kpv/<id>`・kpvgen・kplaybook の pv-make）とは別のものです。考察ショートは Kurage の動画（`kuragev.php?id=<id>`）として登録し、記事に埋め込む。
 
 ## 手順
 
@@ -19,7 +22,7 @@ PV（`/kpv/<id>`・kpvgen・kplaybook の pv-make）とは別のものです。�
    - ブログやデモの画面を横長で撮る（1280 幅で撮って要るところを切る。幅 980・帯の高さに縮めて黄色い枠のカードになる）。価格が写る欄は外す
    - 強調したいところは `bg_marks: [[x, y, w, h]]`（元画像の座標）で黄色いマーカー
 4. **spec を build スクリプトで書く**（`specs/build_YYYYMMDD_<tag>.py` → `specs/<slug>.json`）
-   - `title`「【驚き】…｜…」・`blog_url`・`summary`・`keywords`
+   - `title`「…｜…」（「驚き」は入れない）・`blog_url`・`summary`・`keywords`
    - `bgm: kpvgen/outputs/acestep_queue/kosatsu-tension-bgm-01.mp3`・`bgm_volume: 0.17`
    - 場面は5〜6個。1場面目と最後は H3（最後は `bg_start: 4` で別のところを使う）、間は画像
    - 各場面に `kicker`（小見出し）・`headline`（大見出し・12字前後）・`narration`（字幕）・`reading`（読み上げ。数字・英字・読み違えやすい語はかなに）・`telops`（2〜3個・強調する語を【】で囲む）
