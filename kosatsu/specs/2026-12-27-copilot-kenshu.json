@@ -1,0 +1,91 @@
+{
+  "slug": "2026-12-27-copilot-kenshu",
+  "title": "Copilot 研修で社員に何を教えるか｜配っただけでは使われない",
+  "blog_url": "https://exbridge.jp/vibeblog/2026-12-27-copilot-kenshu-shain-ni-oshieru-koto.html",
+  "summary": "Microsoft 365 Copilot の社員研修を任されたら、何から教えるか。配っただけでは使われない、新機能の紹介より部署ごとに1つの業務、苦手な作業を先に教える、研修の前に共有の権限を見直す。公開された日本の会社の事例と Microsoft の資料から、研修の組み立て方を1分ほどで話すショート。",
+  "keywords": [
+    "Copilot 研修",
+    "Microsoft 365 Copilot",
+    "社員研修",
+    "生成AI 研修",
+    "Copilot 定着",
+    "情シス"
+  ],
+  "bgm": "kpvgen/outputs/acestep_queue/kosatsu-tension-bgm-01.mp3",
+  "bgm_volume": 0.12,
+  "scenes": [
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-copilot-kenshu-8s.mp4",
+      "bg_start": 0,
+      "kicker": "Copilot 研修",
+      "headline": "何から教える？",
+      "narration": "Copilot を会社に入れたあと、社員の研修を任されたら、何から教えればよいのでしょう。",
+      "reading": "コパイロットを会社に入れたあと、社員の研修を任されたら、何から教えればよいのでしょう。",
+      "telops": [
+        "【Copilot】の社員研修",
+        "何から【教える】？"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-27-copilot-kenshu/s_kubaru.jpg",
+      "bg_marks": [],
+      "kicker": "1 配るだけでは",
+      "headline": "使われない",
+      "narration": "ある会社は、7,000人に配り、動画も相談会も用意して、2か月の利用率は58%でした。配っただけでは、使われるようになりません。",
+      "reading": "ある会社は、ななせんにんに配り、動画も相談会も用意して、にかげつの利用率は、ごじゅうはちパーセントでした。配っただけでは、使われるようになりません。",
+      "telops": [
+        "【配っただけ】では止まる",
+        "利用率は【58%】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-27-copilot-kenshu/s_busho.jpg",
+      "bg_marks": [],
+      "kicker": "2 教える順番",
+      "headline": "部署ごとに1つ",
+      "narration": "全員に機能を順に見せるより、部署ごとに、まずこの業務、と1つ決めて、実際にやってみせるほうが残ります。",
+      "reading": "全員に機能を順に見せるより、部署ごとに、まずこの業務、とひとつ決めて、実際にやってみせるほうが残ります。",
+      "telops": [
+        "機能の紹介より【1つの業務】",
+        "【やってみせる】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-27-copilot-kenshu/s_nigate.jpg",
+      "bg_marks": [],
+      "kicker": "3 先に言っておく",
+      "headline": "苦手を先に",
+      "narration": "Excel の分析や資料の仕上がりは、期待どおりにならないことがあります。最初の1回が空振りすると、戻ってこないので、苦手は先に伝えます。",
+      "reading": "エクセルの分析や、資料の仕上がりは、期待どおりにならないことがあります。最初のいっかいが空振りすると、戻ってこないので、苦手は先に伝えます。",
+      "telops": [
+        "最初の1回の【空振り】",
+        "苦手は【先に伝える】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-27-copilot-kenshu/s_kengen.jpg",
+      "bg_marks": [],
+      "kicker": "4 研修の前に",
+      "headline": "権限を見直す",
+      "narration": "Copilot は、その人が見られる社内の資料を答えに使います。研修の前に、共有の権限を見直しておきます。",
+      "reading": "コパイロットは、その人が見られる社内の資料を答えに使います。研修の前に、共有の権限を見直しておきます。",
+      "telops": [
+        "【過剰共有】に注意",
+        "研修の前に【権限を見直す】"
+      ]
+    },
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-copilot-kenshu-8s.mp4",
+      "bg_start": 4,
+      "kicker": "まとめ",
+      "headline": "効く業務を広げる",
+      "narration": "効果は1つの業務で測り、効いた業務を広げます。続きは、エクスブリッジのブログで。",
+      "reading": "効果はひとつの業務で測り、効いた業務を広げます。続きは、エクスブリッジのブログで。",
+      "telops": [
+        "効果は【1つの業務】で測る",
+        "続きは【エクスブリッジのブログ】で"
+      ]
+    }
+  ],
+  "kurage_job_id": "ed939e63c8486b00"
+}

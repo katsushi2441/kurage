@@ -1,0 +1,92 @@
+{
+  "slug": "2026-12-27-copilot-katsuyou",
+  "title": "Copilot はどこで効くか｜Excel・Teams・Outlook・PowerPoint の活用事例",
+  "blog_url": "https://exbridge.jp/vibeblog/2026-12-27-copilot-katsuyou-jirei-excel-teams-outlook.html",
+  "summary": "Microsoft 365 Copilot の活用事例を、公的機関の試験と日本の声からアプリごとに1分ほどで話すショート。いちばん使われているのは Teams の会議の要約。会議の要約はマイクの音で変わる。Excel の分析は検算が要る。PowerPoint は章立てのたたき台に。",
+  "keywords": [
+    "Copilot 活用",
+    "Copilot 活用事例",
+    "Microsoft 365 Copilot",
+    "Excel",
+    "Teams",
+    "Outlook",
+    "PowerPoint"
+  ],
+  "bgm": "kpvgen/outputs/acestep_queue/kosatsu-tension-bgm-01.mp3",
+  "bgm_volume": 0.12,
+  "scenes": [
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-copilot-katsuyou-8s.mp4",
+      "bg_start": 0,
+      "kicker": "Copilot 活用事例",
+      "headline": "どこで効く？",
+      "narration": "Copilot は、Excel、Teams、Outlook、PowerPoint の、どこでいちばん効いているのでしょう。",
+      "reading": "コパイロットは、エクセル、チームズ、アウトルック、パワーポイントの、どこでいちばん効いているのでしょう。",
+      "telops": [
+        "【Copilot】の活用事例",
+        "どのアプリで【効く】？"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-27-copilot-katsuyou/s_teams_top.jpg",
+      "bg_marks": [],
+      "kicker": "1 全体の傾向",
+      "headline": "一番はTeams",
+      "narration": "イギリス政府の、約2万人の試験では、いちばん使われたのは Teams でした。Excel と PowerPoint は、最高でも2割台です。",
+      "reading": "イギリス政府の、やくにまんにんの試験では、いちばん使われたのは、チームズでした。エクセルとパワーポイントは、最高でも、にわりだいです。",
+      "telops": [
+        "いちばんは【Teams】",
+        "Excel・PowerPoint は【2割台】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-27-copilot-katsuyou/s_teams.jpg",
+      "bg_marks": [],
+      "kicker": "2 会議の要約",
+      "headline": "マイクしだい",
+      "narration": "会議の要約は、文字起こしから作られます。マイクの音が悪い、発言が重なる会議では、要約も悪くなります。",
+      "reading": "会議の要約は、文字起こしから作られます。マイクの音が悪い、発言が重なる会議では、要約も悪くなります。",
+      "telops": [
+        "要約は【文字起こし】から",
+        "【マイクの音】で変わる"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-27-copilot-katsuyou/s_excel.jpg",
+      "bg_marks": [],
+      "kicker": "3 Excel",
+      "headline": "分析は検算する",
+      "narration": "Excel の分析は、結合したセルの多い実務のファイルでは、誤りが出ることがあります。確かめてから使います。",
+      "reading": "エクセルの分析は、結合したセルの多い、実務のファイルでは、誤りが出ることがあります。確かめてから使います。",
+      "telops": [
+        "【結合セル】に弱い",
+        "数式は【検算】してから"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-27-copilot-katsuyou/s_ppt.jpg",
+      "bg_marks": [],
+      "kicker": "4 PowerPoint",
+      "headline": "資料はたたき台",
+      "narration": "PowerPoint の資料は、そのまま使える出来にはなりにくいので、章立てのたたき台として使います。",
+      "reading": "パワーポイントの資料は、そのまま使える出来にはなりにくいので、章立てのたたき台として使います。",
+      "telops": [
+        "そのままは【使いにくい】",
+        "【章立て】のたたき台に"
+      ]
+    },
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-copilot-katsuyou-8s.mp4",
+      "bg_start": 4,
+      "kicker": "まとめ",
+      "headline": "会議とメールから",
+      "narration": "活用の入口は、会議、メール、社内の文書探しです。続きは、エクスブリッジのブログで。",
+      "reading": "活用の入口は、会議、メール、社内の文書探しです。続きは、エクスブリッジのブログで。",
+      "telops": [
+        "入口は【会議・メール・文書探し】",
+        "続きは【エクスブリッジのブログ】で"
+      ]
+    }
+  ],
+  "kurage_job_id": "d344bd34b8602dde"
+}

@@ -1,0 +1,91 @@
+{
+  "slug": "2026-12-27-copilot-studio",
+  "title": "Copilot Studio で業務はどこまで自動化できるか｜エージェントはデータに届かないと動けない",
+  "blog_url": "https://exbridge.jp/vibeblog/2026-12-27-copilot-studio-agent-doko-made-jidouka.html",
+  "summary": "Copilot Studio と Copilot のエージェントで業務を自動化する前に確かめることを1分ほどで話すショート。エージェントは4種類。使用量の課金は広がっているので上限を先に決める。Microsoft 365 の外のデータには MCP の窓口が要る。止まりやすいのは、手順・データ・承認が決まっていないとき。",
+  "keywords": [
+    "Copilot Studio",
+    "Copilot エージェント",
+    "Microsoft 365 Copilot",
+    "MCP",
+    "AIエージェント",
+    "業務自動化"
+  ],
+  "bgm": "kpvgen/outputs/acestep_queue/kosatsu-tension-bgm-01.mp3",
+  "bgm_volume": 0.12,
+  "scenes": [
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-copilot-studio-8s.mp4",
+      "bg_start": 0,
+      "kicker": "Copilot Studio",
+      "headline": "どこまで自動化？",
+      "narration": "Copilot Studio でエージェントを作れば、業務はどこまで自動化できるのでしょう。",
+      "reading": "コパイロット スタジオで、エージェントを作れば、業務はどこまで自動化できるのでしょう。",
+      "telops": [
+        "【Copilot Studio】で",
+        "業務を【自動化】できる？"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-27-copilot-studio/s_shurui.jpg",
+      "bg_marks": [],
+      "kicker": "1 エージェント",
+      "headline": "4種類ある",
+      "narration": "Copilot のエージェントは、出来合い、自分で作る、動き続ける、管理する、の4つに分けると分かりやすくなります。",
+      "reading": "コパイロットのエージェントは、できあい、自分で作る、動き続ける、管理する、の、よっつに分けると分かりやすくなります。",
+      "telops": [
+        "エージェントは【4種類】",
+        "作るのは【Copilot Studio】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-27-copilot-studio/s_jougen.jpg",
+      "bg_marks": [],
+      "kicker": "2 使った分の課金",
+      "headline": "上限を先に",
+      "narration": "高度な AI は、使った量で課金される範囲が広がっています。試す前に、支出の上限を決めておきます。",
+      "reading": "高度なエーアイは、使った量で課金される範囲が広がっています。試す前に、支出の上限を決めておきます。",
+      "telops": [
+        "【使用量】の課金が広がる",
+        "【支出の上限】を先に"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-27-copilot-studio/s_mcp.jpg",
+      "bg_marks": [],
+      "kicker": "3 データに届くか",
+      "headline": "窓口が要る",
+      "narration": "基幹システムや Excel の台帳は、Microsoft 365 の外にあります。エージェントが届くには、MCP の窓口が要ります。",
+      "reading": "基幹システムや、エクセルの台帳は、マイクロソフト さんろくごの外にあります。エージェントが届くには、エムシーピーの窓口が要ります。",
+      "telops": [
+        "データは【Microsoft 365 の外】",
+        "【MCP の窓口】が要る"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-27-copilot-studio/s_tomaru.jpg",
+      "bg_marks": [],
+      "kicker": "4 止まる理由",
+      "headline": "手順・データ・承認",
+      "narration": "手順が決まっていない、データがばらばら、誰が承認するか決まっていない。この3つで、エージェントは止まります。",
+      "reading": "手順が決まっていない、データがばらばら、だれが承認するか決まっていない。このみっつで、エージェントは止まります。",
+      "telops": [
+        "【手順】と【データ】",
+        "【承認】の形を決める"
+      ]
+    },
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-copilot-studio-8s.mp4",
+      "bg_start": 4,
+      "kicker": "まとめ",
+      "headline": "AIは下書きまで",
+      "narration": "AI は下書きまで、送る、変えるは、人が承認してから。続きは、エクスブリッジのブログで。",
+      "reading": "エーアイは下書きまで、送る、変えるは、人が承認してから。続きは、エクスブリッジのブログで。",
+      "telops": [
+        "AI は【下書き】まで",
+        "続きは【エクスブリッジのブログ】で"
+      ]
+    }
+  ],
+  "kurage_job_id": "396af74fc1fd8ef2"
+}
