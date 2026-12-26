@@ -44,9 +44,9 @@
       "bg": "kurage/kosatsu/assets/2026-12-27-plane/s_auth.jpg",
       "bg_marks": [
         [
-          30,
-          24,
-          1850,
+          34,
+          200,
+          1852,
           150
         ]
       ],
@@ -63,10 +63,10 @@
       "bg": "kurage/kosatsu/assets/2026-12-27-plane/s_cycle.jpg",
       "bg_marks": [
         [
-          30,
-          134,
-          290,
-          60
+          36,
+          166,
+          256,
+          54
         ]
       ],
       "kicker": "3 日本の時刻",
@@ -102,5 +102,6 @@
         "続きは【エクスブリッジのブログ】で"
       ]
     }
-  ]
+  ],
+  "kurage_job_id": "b6cbb6c8332e4340"
 }
