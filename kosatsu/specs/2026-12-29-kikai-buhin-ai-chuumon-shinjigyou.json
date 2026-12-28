@@ -37,9 +37,9 @@
       "bg_marks": [
         [
           165,
-          126,
+          128,
           300,
-          96
+          104
         ]
       ],
       "kicker": "1 違いを並べる",
@@ -74,10 +74,10 @@
       "bg": "kurage/kosatsu/assets/2026-12-29-kikai-buhin-ai-chuumon-shinjigyou/s_order.jpg",
       "bg_marks": [
         [
-          20,
-          128,
-          500,
-          40
+          36,
+          177,
+          474,
+          38
         ]
       ],
       "kicker": "3 商社が受ける",
