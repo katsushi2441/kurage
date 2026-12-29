@@ -9,7 +9,7 @@ SLUG = "2026-12-29-homepage-book"
 A = f"kurage/kosatsu/assets/{SLUG}"
 H3 = "kpvgen/outputs/h3_queue/h3-kosatsu-homepage-book-8s.mp4"
 scenes = [
-    dict(bg=H3, bg_start=0, kicker="会社のホームページ", headline="作り直して困るのは前のURL",
+    dict(bg=H3, bg_start=0, kicker="会社のホームページ", headline="困るのは前のURL",
          narration="ホームページを作り直すと、前のURLが、見つかりませんになることがあります。いまのページを引き継いで作り直す方法を、1冊の本にしました。",
          reading="ホームページを作り直すと、前のユーアールエルが、見つかりません、になることがあります。いまのページを引き継いで作り直す方法を、いっさつの本にしました。",
          telops=["前のURLが【見つかりません】に", "【引き継いで】作り直す"]),
@@ -21,7 +21,7 @@ scenes = [
          narration="白い紙からは書きません。いまのページの文から始めます。工務店や美容室など、5つの業種のひな形も付けました。",
          reading="白い紙からは書きません。いまのページの文から始めます。工務店や美容室など、いつつの業種の、ひながたも付けました。",
          telops=["【いまの文】から始める", "【5業種】のひな形つき"]),
-    dict(bg=f"{A}/s_form.png", bg_marks=[], kicker="3 問い合わせ", headline="フォームは送って確かめる",
+    dict(bg=f"{A}/s_form.png", bg_marks=[], kicker="3 問い合わせ", headline="フォームは送って試す",
          narration="問い合わせのフォームは、見た目だけでは分かりません。本当に送って、会社にメールが届くところまで確かめます。",
          reading="問い合わせのフォームは、見た目だけでは分かりません。本当に送って、会社にメールが届くところまで確かめます。",
          telops=["見た目だけでは【分からない】", "【届くところ】まで確かめる"]),

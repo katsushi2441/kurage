@@ -57,7 +57,7 @@
       "bg": "kurage/kosatsu/assets/2026-12-29-omise-shukyaku-book/s_kazoeru.png",
       "bg_marks": [],
       "kicker": "3 数える",
-      "headline": "まだ分からない人を分ける",
+      "headline": "分からない人を分ける",
       "narration": "予約の記録から、2回目に来た人を数えます。先週初めて来た人は、まだ分からない人。戻らなかった人には入れません。",
       "reading": "予約の記録から、にかいめに来た人を数えます。先週初めて来た人は、まだ分からない人。戻らなかった人には、入れません。",
       "telops": [

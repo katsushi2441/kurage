@@ -9,7 +9,7 @@ SLUG = "2026-12-29-chirashi-pop-book"
 A = f"kurage/kosatsu/assets/{SLUG}"
 H3 = "kpvgen/outputs/h3_queue/h3-kosatsu-chirashi-pop-8s.mp4"
 scenes = [
-    dict(bg=H3, bg_start=0, kicker="お店のチラシをAIと作る", headline="絵はAI、文字はあとから",
+    dict(bg=H3, bg_start=0, kicker="お店のチラシをAIと作る", headline="絵はAI、字はあとから",
          narration="AIにチラシを頼んだら、住所の字が読めない。そんなときは、絵と文字を分けて作ります。",
          reading="エーアイにチラシを頼んだら、住所の字が読めない。そんなときは、絵と文字を、分けて作ります。",
          telops=["AIのチラシ、【字が読めない】", "【絵と文字を分けて】作る"]),

@@ -9,15 +9,15 @@ SLUG = "2026-12-29-excel-app-book"
 A = f"kurage/kosatsu/assets/{SLUG}"
 H3 = "kpvgen/outputs/h3_queue/h3-kosatsu-excel-app-8s.mp4"
 scenes = [
-    dict(bg=H3, bg_start=0, kicker="Excelの表を社内アプリに", headline="上書きで消えるのを止める",
+    dict(bg=H3, bg_start=0, kicker="Excelの表を社内アプリに", headline="上書きで消さない",
          narration="いま、だれか開いてる？ 1つのExcelを何人もで使うと、この声が増えます。その表を、社内アプリに替えます。",
          reading="いま、だれか開いてる？ひとつのエクセルを、何人もで使うと、この声が増えます。その表を、社内アプリに替えます。",
          telops=["【いま、だれか開いてる？】", "表を【社内アプリ】に替える"]),
-    dict(bg=f"{A}/s_kieru.png", bg_marks=[], kicker="1 困りごと", headline="だれも悪くないのに消える",
+    dict(bg=f"{A}/s_kieru.png", bg_marks=[], kicker="1 困りごと", headline="悪くないのに消える",
          narration="2人が同じ行を開き、順に保存します。あとの人の画面は古いままなので、先に書いた日付が消えます。アプリに替えただけでは、同じことが起きます。",
          reading="ふたりが同じ行を開き、順に保存します。あとの人の画面は古いままなので、先に書いた日付が、消えます。アプリに替えただけでは、同じことが起きます。",
          telops=["あとの保存で【先の分が消える】", "アプリに替えても【同じこと】"]),
-    dict(bg=f"{A}/s_doujini.png", bg_marks=[], kicker="2 止める", headline="違っていたら保存しない",
+    dict(bg=f"{A}/s_doujini.png", bg_marks=[], kicker="2 止める", headline="違えば保存しない",
          narration="開いたときの版の番号を覚えておき、違っていたら保存を止めます。いまの値を並べて見せるので、書いたものは無駄になりません。",
          reading="開いたときの、はんの番号を覚えておき、違っていたら、保存を止めます。いまの値を並べて見せるので、書いたものは、無駄になりません。",
          telops=["【版の番号】を比べる", "【いまの値】を並べて見せる"]),
