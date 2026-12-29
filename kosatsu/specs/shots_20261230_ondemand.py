@@ -34,6 +34,7 @@ with sync_playwright() as p:
     webfont(pg)
     save(pg.locator("header.od-hero").screenshot(), OD / "s_hero.jpg")
     save(pg.locator("div.od-flow").locator("xpath=..").screenshot(), OD / "s_steps.jpg")
+    save(pg.locator("div.od-share").screenshot(), OD / "s_share.jpg")
     pg.goto("https://www.exdirect.net/mind/mind-on-demand", wait_until="networkidle")
     webfont(pg)
     save(pg.locator("div.bk").screenshot(), BK / "s_book.jpg", (0, 0, 1080, 700))
