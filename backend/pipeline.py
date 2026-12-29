@@ -23,6 +23,7 @@ from image_gen import (
 from video_gen import generate_video, generate_thumbnail
 from video_styles import apply_video_style, resolve_video_style
 from static_media import publish_static_media
+from title_words import clean_job_titles, clean_title
 import wan_gen
 
 WAN_OPENING_SCENES = int(os.environ.get("KURAGE_WAN_OPENING_SCENES", "2"))
@@ -43,6 +44,7 @@ def job_path(job_id: str) -> Path:
 def atomic_write_job_file(path: Path, data: dict) -> None:
     """Atomically replace job JSON with a per-write temporary file."""
     path.parent.mkdir(parents=True, exist_ok=True)
+    clean_job_titles(data)   # 題名に「驚き」「驚愕」などを出さない（title_words.py）
     temporary = path.with_name(f".{path.name}.{uuid.uuid4().hex}.tmp")
     try:
         temporary.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -366,7 +368,7 @@ def normalize_provided_script(script: dict, video_style: str = "auto", scene_dur
     if not isinstance(scenes, list) or not scenes:
         raise ValueError("script.scenes is required")
     out = {
-        "title": str(script.get("title") or "Kurage動画").strip()[:80],
+        "title": clean_title(str(script.get("title") or "Kurage動画").strip()[:80]),
         "scenes": [],
     }
 

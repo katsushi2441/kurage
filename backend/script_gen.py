@@ -6,6 +6,7 @@ import requests
 from config import OLLAMA_URL, OLLAMA_MODEL
 from tts_normalizer import normalize_tts_text
 from video_styles import apply_video_style, resolve_video_style, style_prompt
+from title_words import clean_title
 
 
 SYSTEM_PROMPT = """You are a short vertical video scriptwriter. Based on an X (Twitter) post, generate an 8-scene short drama script with image prompts.
@@ -103,7 +104,7 @@ def normalize_script(script: dict, scene_duration: int = 10, force_title: str = 
         scene["narration"] = normalize_narration_text(scene.get("narration") or "")
     # Titles are display metadata, not TTS text. Keep product names such as
     # "Kurage AI VTuber Radio" in their original branded form.
-    script["title"] = str(script.get("title") or "").strip()
+    script["title"] = clean_title(str(script.get("title") or "").strip())
     return script
 
 

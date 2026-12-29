@@ -34,6 +34,7 @@ ROOT = Path(__file__).resolve().parents[1]
 JOBS_DIR = ROOT / "storage" / "jobs"
 sys.path.insert(0, str(ROOT / "backend"))
 from config import OLLAMA_URL, OLLAMA_MODEL  # noqa: E402
+from title_words import clean_title  # noqa: E402
 
 
 def clean(value) -> str:
@@ -77,7 +78,7 @@ def generate_seo(context: str) -> dict | None:
 
 次のJSONだけを出力(他の文章は書かない):
 {{"proper_nouns": ["固有名詞のリスト(なければ空)"],
- "seo_title": "58字以内。固有名詞を先頭近くに",
+ "seo_title": "58字以内。固有名詞を先頭近くに。驚き・驚異・驚愕・驚くは使わない",
  "seo_description": "120〜158字。固有名詞を含む自然な紹介文",
  "seo_body": "3〜5文の日本語。固有名詞を含み、動画で何が見られるかを説明。捏造禁止",
  "seo_keywords": ["8個まで"]}}"""
@@ -106,7 +107,7 @@ def process_job(path: Path, force: bool = False) -> bool:
     if not seo:
         print(f"  [skip] {path.stem}: 生成失敗")
         return False
-    job["seo_title"] = clean(seo.get("seo_title"))[:70]
+    job["seo_title"] = clean_title(clean(seo.get("seo_title"))[:70])
     job["seo_description"] = clean(seo.get("seo_description"))[:200]
     job["seo_body"] = str(seo.get("seo_body") or "").strip()[:1200]
     kws = [clean(k) for k in (seo.get("seo_keywords") or []) if clean(k)]
