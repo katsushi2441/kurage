@@ -1,0 +1,92 @@
+{
+  "slug": "2026-12-29-q-mcp-server-towa",
+  "title": "MCPサーバーとは？本当に要る？｜AIから社内のシステムを使う窓口",
+  "blog_url": "https://exbridge.jp/agent/q/mcp-server-towa.html",
+  "summary": "MCPサーバーは、ClaudeやChatGPTなどのAIアプリが、社内のシステムやデータを決まった形で読んだり操作したりするための窓口です。人が書いたプログラムからAPIを呼ぶだけなら要りません。APIの代わりではなく、APIやデータベースの手前に置くものと考えると整理しやすくなります。当社は自社の受発注・メール・帳簿のシステムにMCPサーバーを付け、書き換えは下書きまでにして人が画面で確定しています。",
+  "keywords": [
+    "MCP",
+    "MCPサーバー",
+    "Model Context Protocol",
+    "API",
+    "Claude",
+    "ChatGPT",
+    "AIエージェント",
+    "社内システム",
+    "ツール",
+    "リソース",
+    "エクスブリッジ"
+  ],
+  "bgm": "kpvgen/outputs/acestep_queue/kosatsu-tension-bgm-01.mp3",
+  "bgm_volume": 0.12,
+  "scenes": [
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-q-mcp-server-towa-8s.mp4",
+      "kicker": "AIエージェントの困りごと",
+      "headline": "APIと、何が違う",
+      "narration": "AIに帳簿を読ませたくて調べると、必ずMCPが出てきます。でも、APIがあるのに、まだ作る必要があるのか。",
+      "reading": "エーアイに、帳簿を読ませたくて、調べると、必ず、エム・シー・ピーが、出てきます。でも、エー・ピー・アイがあるのに、まだ作る必要が、あるのか。",
+      "telops": [
+        "必ず出てくる【MCP】",
+        "APIが【あるのに？】"
+      ],
+      "bg_start": 0
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-29-q-mcp-server-towa/a.png",
+      "kicker": "答え",
+      "headline": "AIのための窓口",
+      "narration": "MCPサーバーは、AIアプリが社内のシステムを使うための窓口です。プログラムからAPIを呼ぶだけなら要りません。",
+      "reading": "エム・シー・ピー・サーバーは、エーアイ・アプリが、社内のシステムを使うための、窓口です。プログラムから、エー・ピー・アイを呼ぶだけなら、要りません。",
+      "telops": [
+        "AIアプリの【窓口】",
+        "APIを呼ぶだけなら【要らない】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-29-q-mcp-server-towa/b.png",
+      "kicker": "やり方は4通り",
+      "headline": "APIの手前に置く",
+      "narration": "今のAPIはそのままに、AIに使わせる操作だけを選んで手前に置きます。まずは読むだけから始めるのが安全です。",
+      "reading": "今の、エー・ピー・アイは、そのままに、エーアイに、使わせる操作だけを、選んで、手前に置きます。まずは、読むだけから始めるのが、安全です。",
+      "telops": [
+        "APIの【手前に置く】",
+        "まずは【読むだけ】から"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-29-q-mcp-server-towa/c.png",
+      "kicker": "始める前に",
+      "headline": "誰の権限で入るか",
+      "narration": "読むだけか、書き換えまでか。AIが誰の権限で入るのか。呼び出した記録が残るかも、先に決めておきます。",
+      "reading": "読むだけか、書き換えまでか。エーアイが、誰の権限で入るのか。呼び出した記録が、残るかも、先に、決めておきます。",
+      "telops": [
+        "読むだけか【書き換えまでか】",
+        "誰の【権限】で入るか"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-29-q-mcp-server-towa/d.png",
+      "kicker": "当社でできること",
+      "headline": "確定は、人が画面で",
+      "narration": "当社は受発注やメール、帳簿のシステムにMCPを付けています。書き換えは下書きまでで、確定は人が画面で。",
+      "reading": "当社は、受発注や、メール、帳簿の、システムに、エム・シー・ピーを、付けています。書き換えは、下書きまでで、確定は、人が画面で。",
+      "telops": [
+        "受発注・メール・帳簿に【MCP】",
+        "書き換えは【下書きまで】"
+      ]
+    },
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-q-mcp-server-towa-8s.mp4",
+      "kicker": "AIエージェントの困りごと",
+      "headline": "AIに、何を読ませたい",
+      "narration": "あなたの会社で、AIに最初に読ませたいシステムはどれですか。続きは、エクスブリッジのサイトで。",
+      "reading": "あなたの会社で、エーアイに、最初に読ませたい、システムは、どれですか。続きは、エクスブリッジのサイトで。",
+      "telops": [
+        "最初に読ませたいのは【どれ】",
+        "続きは【エクスブリッジのサイト】で"
+      ],
+      "bg_start": 4
+    }
+  ],
+  "kurage_job_id": "b4b8280de92d1edf"
+}

@@ -1,0 +1,93 @@
+{
+  "slug": "2026-12-29-q-tegaki-denpyou-fax",
+  "title": "手書きの伝票・FAXの注文をデータにするには｜入力代行・AI-OCR・システムの使い分け",
+  "blog_url": "https://exbridge.jp/solution/q/tegaki-denpyou-fax.html",
+  "summary": "手書きの伝票や FAX の注文をデータにするには、件数が少なく様式がばらばらなら入力の代行、毎日まとまった件数が来るなら AI-OCR で読み取って人が確かめる形、取引先に入力してもらえるなら Web の注文の仕組み、と件数と様式で選ぶ。どれを選んでも、読み取ったあとに人が確かめる手順は残す。",
+  "keywords": [
+    "FAX 注文",
+    "手書き 伝票",
+    "AI-OCR",
+    "入力代行",
+    "伝票入力",
+    "受注処理",
+    "Web注文",
+    "電子帳簿保存法",
+    "販売管理",
+    "業務システム",
+    "エクスブリッジ",
+    "Kurage"
+  ],
+  "bgm": "kpvgen/outputs/acestep_queue/kosatsu-tension-bgm-01.mp3",
+  "bgm_volume": 0.12,
+  "scenes": [
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-q-tegaki-denpyou-fax-8s.mp4",
+      "kicker": "伝票・FAXの困りごと",
+      "headline": "毎日、打ち直している",
+      "narration": "FAXの注文や手書きの伝票を、毎日システムに打ち直している。読み違いが出やすく、担当の方が休むと止まってしまいます。",
+      "reading": "ファックスの注文や、手書きの伝票を、毎日、システムに、打ち直している。読み違いが出やすく、担当の方が休むと、止まってしまいます。",
+      "telops": [
+        "毎日【打ち直す】",
+        "休むと【止まる】"
+      ],
+      "bg_start": 0
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-29-q-tegaki-denpyou-fax/a.png",
+      "kicker": "答え",
+      "headline": "件数と様式で選ぶ",
+      "narration": "少なくてばらばらなら入力の代行、毎日まとまって来るならAI-OCRで読んで人が確かめる。件数と様式で選びます。",
+      "reading": "少なくて、ばらばらなら、入力の代行、毎日、まとまって来るなら、エーアイ、オーシーアールで読んで、人が確かめる。件数と、様式で、選びます。",
+      "telops": [
+        "目安は【件数と様式】",
+        "どれでも【人が確かめる】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-29-q-tegaki-denpyou-fax/b.png",
+      "kicker": "やり方の比べ方",
+      "headline": "4つのやり方",
+      "narration": "やり方は4通りあります。FAXに慣れた取引先は急には変わらないので、当面はFAXと並べて受ける前提で考えます。",
+      "reading": "やり方は、よんとおり、あります。ファックスに慣れた取引先は、急には変わらないので、当面は、ファックスと並べて受ける前提で、考えます。",
+      "telops": [
+        "やり方は【4通り】",
+        "FAXと【並べて受ける】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-29-q-tegaki-denpyou-fax/c.png",
+      "kicker": "始める前に確かめること",
+      "headline": "まず件数を数える",
+      "narration": "始める前に、届く件数と様式の種類を出してください。読み違いをだれがどこで直すかも、決めておきます。",
+      "reading": "始める前に、届く件数と、様式の種類を、出してください。読み違いを、だれが、どこで直すかも、決めておきます。",
+      "telops": [
+        "件数と【様式の種類】",
+        "読み違いを【だれが直す】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-29-q-tegaki-denpyou-fax/d.png",
+      "kicker": "当社でできること",
+      "headline": "読むから、つなぐまで",
+      "narration": "エクスブリッジは、AI-OCRで読み取る仕組みと入力の代行を行い、受発注や在庫のシステムにつなぐまで組み立てます。",
+      "reading": "エクスブリッジは、エーアイ、オーシーアールで、読み取る仕組みと、入力の代行を行い、受発注や、在庫のシステムに、つなぐまで、組み立てます。",
+      "telops": [
+        "AI-OCRで【読み取る】",
+        "業務システムに【つなぐ】"
+      ]
+    },
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-q-tegaki-denpyou-fax-8s.mp4",
+      "kicker": "伝票・FAXの困りごと",
+      "headline": "先月、何枚届きましたか",
+      "narration": "先月、FAXの注文は何枚届きましたか。続きは、エクスブリッジのサイトで。",
+      "reading": "先月、ファックスの注文は、なんまい、届きましたか。続きは、エクスブリッジのサイトで。",
+      "telops": [
+        "先月の【FAXは何枚】？",
+        "続きは【エクスブリッジのサイト】で"
+      ],
+      "bg_start": 4
+    }
+  ],
+  "kurage_job_id": "23e599e96792a920"
+}

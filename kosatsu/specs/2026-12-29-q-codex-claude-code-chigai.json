@@ -1,0 +1,92 @@
+{
+  "slug": "2026-12-29-q-codex-claude-code-chigai",
+  "title": "ChatGPTのCodexとClaude Codeの違い｜今の契約に合わせて選ぶ",
+  "blog_url": "https://exbridge.jp/agent/q/codex-claude-code-chigai.html",
+  "summary": "CodexはOpenAIの、Claude CodeはAnthropicのコーディングエージェントで、どちらも手元のフォルダのファイルを読み、書き換え、コマンドを実行します。大きな違いは契約で、CodexはChatGPTのプラン、Claude CodeはClaudeのプランかClaude Consoleで使います。すでに払っている契約に合わせて選び、迷うなら同じ作業を両方に頼んで比べるのが確実です。",
+  "keywords": [
+    "Codex",
+    "Claude Code",
+    "ChatGPT",
+    "コーディングエージェント",
+    "違い",
+    "使い分け",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "OpenAI",
+    "Anthropic",
+    "エクスブリッジ"
+  ],
+  "bgm": "kpvgen/outputs/acestep_queue/kosatsu-tension-bgm-01.mp3",
+  "bgm_volume": 0.12,
+  "scenes": [
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-q-codex-claude-code-chigai-8s.mp4",
+      "kicker": "AIエージェントの困りごと",
+      "headline": "どちらを入れればいい",
+      "narration": "コードを書かせるならCodexと聞いたけれど、周りはClaude Codeの人も多い。どちらを入れるか決められません。",
+      "reading": "コードを書かせるなら、コーデックスと聞いたけれど、周りは、クロード・コードの人も多い。どちらを入れるか、決められません。",
+      "telops": [
+        "Codexか【Claude Codeか】",
+        "どちらを【入れるか】"
+      ],
+      "bg_start": 0
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-29-q-codex-claude-code-chigai/a.png",
+      "kicker": "答え",
+      "headline": "違いは、契約",
+      "narration": "どちらも手元のファイルを書き換え、コマンドまで実行します。大きな違いは契約で、迷うなら両方で比べます。",
+      "reading": "どちらも、手元のファイルを書き換え、コマンドまで、実行します。大きな違いは、契約で、迷うなら、両方で比べます。",
+      "telops": [
+        "大きな違いは【契約】",
+        "迷ったら【両方で比べる】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-29-q-codex-claude-code-chigai/b.png",
+      "kicker": "やり方は4通り",
+      "headline": "両方入れる手もある",
+      "narration": "片方に作らせ、もう片方に確かめさせる手もあります。決まりはAGENTS.mdに書けば、どちらも読めます。",
+      "reading": "片方に作らせ、もう片方に、確かめさせる手も、あります。決まりは、エージェンツ・エム・ディーに書けば、どちらも読めます。",
+      "telops": [
+        "作る側と【確かめる側】",
+        "決まりは【AGENTS.md】に"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-29-q-codex-claude-code-chigai/c.png",
+      "kicker": "始める前に",
+      "headline": "社外に送ってよいか",
+      "narration": "会社のコードを社外のAIに送ってよいか、決まりを確かめます。gitで戻せるようにもしておきます。",
+      "reading": "会社のコードを、社外のエーアイに、送ってよいか、決まりを、確かめます。ギットで、戻せるようにも、しておきます。",
+      "telops": [
+        "社外に送って【よいか】",
+        "gitで【戻せるように】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-29-q-codex-claude-code-chigai/d.png",
+      "kicker": "当社でできること",
+      "headline": "導入から、そのあとまで",
+      "narration": "当社は開発の多くをコーディングエージェントに任せています。導入の代行や、そのあとの相談もお受けします。",
+      "reading": "当社は、開発の多くを、コーディング・エージェントに、任せています。導入の代行や、そのあとの相談も、お受けします。",
+      "telops": [
+        "社内の開発を【エージェントに】",
+        "使い始めたあとの【相談】も"
+      ]
+    },
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-q-codex-claude-code-chigai-8s.mp4",
+      "kicker": "AIエージェントの困りごと",
+      "headline": "今の契約は、どちら",
+      "narration": "今払っているのは、ChatGPTのプランですか、Claudeのプランですか。続きは、エクスブリッジのサイトで。",
+      "reading": "今払っているのは、チャット・ジー・ピー・ティーのプランですか、クロードのプランですか。続きは、エクスブリッジのサイトで。",
+      "telops": [
+        "今の契約は【どちら】",
+        "続きは【エクスブリッジのサイト】で"
+      ],
+      "bg_start": 4
+    }
+  ],
+  "kurage_job_id": "0a3a2c9aa8281c9d"
+}

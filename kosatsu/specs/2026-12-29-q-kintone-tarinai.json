@@ -1,0 +1,93 @@
+{
+  "slug": "2026-12-29-q-kintone-tarinai",
+  "title": "kintoneで足りなくなったら｜移る先の選び方と、データの持ち出し方",
+  "blog_url": "https://exbridge.jp/solution/q/kintone-tarinai.html",
+  "summary": "kintone でアプリが増えて複雑になったら、まずアプリの役割を整理し直し、それでも業務の流れに合わない部分だけを業務システムに移すのが無理のない進め方。データはレコードの一覧から CSV に書き出せるが、添付ファイルと変更履歴は CSV に入らないので、移す前に扱いを決めておく。部署ごとの小さな管理なら kintone のまま続けるほうが向いている。",
+  "keywords": [
+    "kintone",
+    "kintone 移行",
+    "kintone 限界",
+    "CSV 書き出し",
+    "添付ファイル",
+    "変更履歴",
+    "業務システム",
+    "オープンソース",
+    "アプリ整理",
+    "Access",
+    "エクスブリッジ",
+    "Kurage"
+  ],
+  "bgm": "kpvgen/outputs/acestep_queue/kosatsu-tension-bgm-01.mp3",
+  "bgm_volume": 0.12,
+  "scenes": [
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-q-kintone-tarinai-8s.mp4",
+      "kicker": "kintoneの困りごと",
+      "headline": "アプリが増えすぎた",
+      "narration": "部署ごとにkintoneのアプリを増やしたら、つながりが複雑になって、全体を分かる人がいなくなった。",
+      "reading": "部署ごとに、キントーンの、アプリを増やしたら、つながりが複雑になって、全体を分かる人が、いなくなった。",
+      "telops": [
+        "部署ごとに【アプリが増える】",
+        "全体が【だれも分からない】"
+      ],
+      "bg_start": 0
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-29-q-kintone-tarinai/a.png",
+      "kicker": "答え",
+      "headline": "まず整理、次に一部だけ",
+      "narration": "まずアプリの役割を整理し直して、それでも業務の流れに合わない部分だけを、業務システムに移すのが無理のない進め方です。",
+      "reading": "まず、アプリの役割を、整理し直して、それでも、業務の流れに、合わない部分だけを、業務システムに移すのが、無理のない、進めかたです。",
+      "telops": [
+        "まず【整理し直す】",
+        "合わない所だけ【移す】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-29-q-kintone-tarinai/b.png",
+      "kicker": "やり方の比べ方",
+      "headline": "整理か、一部か、全部か",
+      "narration": "やり方は、整理する、一部だけ移す、まとめて移すの3通り。全部移すと、現場で自分で直せる良さは手放すことになります。",
+      "reading": "やり方は、整理する、一部だけ移す、まとめて移すの、さんとおり。全部移すと、現場で、自分で直せる良さは、手放すことになります。",
+      "telops": [
+        "やり方は【3通り】",
+        "全部移すと【自分で直せない】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-29-q-kintone-tarinai/c.png",
+      "kicker": "始める前に確かめること",
+      "headline": "CSVに入らないもの",
+      "narration": "データはCSVに書き出せますが、添付ファイルと変更履歴は入りません。移した先でも見るのか、先に決めておいてください。",
+      "reading": "データは、シーエスブイに、書き出せますが、添付ファイルと、変更履歴は、入りません。移した先でも見るのか、先に、決めておいてください。",
+      "telops": [
+        "添付と履歴は【CSVに入らない】",
+        "扱いを【先に決める】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-29-q-kintone-tarinai/d.png",
+      "kicker": "当社でできること",
+      "headline": "足りない所を作る",
+      "narration": "エクスブリッジは、kintoneで足りなくなった部分を、その会社の業務に合わせた業務システムとして作っています。",
+      "reading": "エクスブリッジは、キントーンで、足りなくなった部分を、その会社の業務に合わせた、業務システムとして、作っています。",
+      "telops": [
+        "機能の【対応表】",
+        "業務に合わせて【作る】"
+      ]
+    },
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-q-kintone-tarinai-8s.mp4",
+      "kicker": "kintoneの困りごと",
+      "headline": "どの処理が足りない？",
+      "narration": "足りないのは、どの業務の、どの処理でしょうか。続きは、エクスブリッジのサイトで。",
+      "reading": "足りないのは、どの業務の、どの処理で、しょうか。続きは、エクスブリッジのサイトで。",
+      "telops": [
+        "足りないのは【どの処理】？",
+        "続きは【エクスブリッジのサイト】で"
+      ],
+      "bg_start": 4
+    }
+  ],
+  "kurage_job_id": "1f5e10b4506c0f8b"
+}

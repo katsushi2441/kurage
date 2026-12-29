@@ -1,0 +1,92 @@
+{
+  "slug": "2026-12-29-q-claude-code-codex-nagaku-ugokasu",
+  "title": "Claude Code・Codexを承認なしで長く動かしたい｜確認を全部外さずに任せる設定",
+  "blog_url": "https://exbridge.jp/agent/q/claude-code-codex-nagaku-ugokasu.html",
+  "summary": "テストのたび、ファイルを直すたびに確認が出て、席を外すと作業が止まる。長く任せたいときは確認を全部外すのではなく、Claude Code なら auto モードと許可の一覧、Codex なら Auto を使うのが安全です。確認を丸ごと外す起動の仕方は、コンテナや仮想マシンのような隔離した環境の中だけに。どこまで任せるかと、操作が届く範囲は分けて決めます。",
+  "keywords": [
+    "Claude Code",
+    "Codex",
+    "auto モード",
+    "承認",
+    "権限",
+    "サンドボックス",
+    "dangerously-skip-permissions",
+    "コンテナ",
+    "AIエージェント",
+    "セキュリティ",
+    "エクスブリッジ"
+  ],
+  "bgm": "kpvgen/outputs/acestep_queue/kosatsu-tension-bgm-01.mp3",
+  "bgm_volume": 0.12,
+  "scenes": [
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-q-claude-code-codex-nagaku-ugokasu-8s.mp4",
+      "kicker": "AIエージェントの困りごと",
+      "headline": "戻ったら、止まっていた",
+      "narration": "朝来てみると、Claude Codeは最初の確認で止まったまま。それで、確認を出さない起動の仕方を探してしまいます。",
+      "reading": "朝来てみると、クロード・コードは、最初の確認で、止まったまま。それで、確認を出さない、起動のしかたを、探してしまいます。",
+      "telops": [
+        "朝来たら【止まったまま】",
+        "確認を【全部外したくなる】"
+      ],
+      "bg_start": 0
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-29-q-claude-code-codex-nagaku-ugokasu/a.png",
+      "kicker": "答え",
+      "headline": "全部外さずに任せる",
+      "narration": "確認は全部外さず、Claude Codeならautoモード、CodexならAutoで。丸ごと外すのは、隔離した環境だけです。",
+      "reading": "確認は、全部外さず、クロード・コードなら、オート・モード、コーデックスなら、オートで。丸ごと外すのは、隔離した環境だけです。",
+      "telops": [
+        "Claude Codeは【autoモード】",
+        "全部外すのは【隔離した環境】だけ"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-29-q-claude-code-codex-nagaku-ugokasu/b.png",
+      "kicker": "やり方は4通り",
+      "headline": "どこまで任せるか",
+      "narration": "autoモードは、実行の前に別のモデルが危ない操作かを確かめます。ただ、安全を保証するものではありません。",
+      "reading": "オート・モードは、実行の前に、別のモデルが、危ない操作かを、確かめます。ただ、安全を保証するものでは、ありません。",
+      "telops": [
+        "実行の前に【別のモデルが確かめる】",
+        "許可した以外は【断らせる】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-29-q-claude-code-codex-nagaku-ugokasu/c.png",
+      "kicker": "始める前に",
+      "headline": "戻せるようにしておく",
+      "narration": "作業用のブランチで動かして、戻せるようにしておきます。消されて困るものは、拒否の一覧に書きます。",
+      "reading": "作業用のブランチで動かして、戻せるようにしておきます。消されて困るものは、拒否の一覧に、書きます。",
+      "telops": [
+        "作業用の【ブランチ】で",
+        "消されて困るものは【拒否の一覧】へ"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-29-q-claude-code-codex-nagaku-ugokasu/d.png",
+      "kicker": "当社でできること",
+      "headline": "確定は、人が画面で",
+      "narration": "当社は開発の多くをClaude Codeに任せ、書き換えの確定は人が画面で行います。導入の代行もお受けしています。",
+      "reading": "当社は、開発の多くを、クロード・コードに任せ、書き換えの確定は、人が画面で行います。導入の代行も、お受けしています。",
+      "telops": [
+        "書き換えの確定は【人が画面で】",
+        "権限の決め方も【導入の代行】"
+      ]
+    },
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-q-claude-code-codex-nagaku-ugokasu-8s.mp4",
+      "kicker": "AIエージェントの困りごと",
+      "headline": "その環境に、何がある",
+      "narration": "その環境から、本番のログイン情報は読めませんか。続きは、エクスブリッジのサイトで。",
+      "reading": "その環境から、本番の、ログイン情報は、読めませんか。続きは、エクスブリッジのサイトで。",
+      "telops": [
+        "その環境から【本番が読めないか】",
+        "続きは【エクスブリッジのサイト】で"
+      ],
+      "bg_start": 4
+    }
+  ],
+  "kurage_job_id": "121f4da8f3f8c788"
+}

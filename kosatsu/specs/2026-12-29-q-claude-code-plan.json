@@ -1,0 +1,93 @@
+{
+  "slug": "2026-12-29-q-claude-code-plan",
+  "title": "Claude Codeはどのプランを選ぶ？｜Pro・Max・Team・APIの選び方",
+  "blog_url": "https://exbridge.jp/agent/q/claude-code-plan.html",
+  "summary": "Proで足りるのか、最初からMaxにすべきか、APIキーで使うほうがよいのか。1人で試すならPro、上限に何度も当たるならMaxやUltra、会社で何人かで使うならTeamかEnterprise、使った分だけ払いたい・自動の処理で使うならClaude ConsoleのAPIの料金、という選び方が基本です。使える量と、誰が管理するかと、払い方の3つで整理すると決めやすくなります。金額と使える量は公式の料金のページで確かめてください。",
+  "keywords": [
+    "Claude Code",
+    "プラン",
+    "Pro",
+    "Max",
+    "Ultra",
+    "Team",
+    "Enterprise",
+    "Claude Console",
+    "API",
+    "使用量の上限",
+    "導入の代行",
+    "エクスブリッジ"
+  ],
+  "bgm": "kpvgen/outputs/acestep_queue/kosatsu-tension-bgm-01.mp3",
+  "bgm_volume": 0.12,
+  "scenes": [
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-q-claude-code-plan-8s.mp4",
+      "kicker": "AIエージェントの困りごと",
+      "headline": "Proで足りるのか",
+      "narration": "Claude Codeを使いたいけれど、Proで足りるのか、Maxにすべきか分からない。よく聞く迷いです。",
+      "reading": "クロード・コードを、使いたいけれど、プロで足りるのか、マックスにすべきか、分からない。よく聞く迷いです。",
+      "telops": [
+        "Proか【Maxか】",
+        "APIキーでも【使える】"
+      ],
+      "bg_start": 0
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-29-q-claude-code-plan/a.png",
+      "kicker": "答え",
+      "headline": "使い方で、選ぶ",
+      "narration": "1人で試すならPro、上限に何度も当たるならMaxやUltra、会社で使うならTeamかEnterpriseが基本です。",
+      "reading": "ひとりで試すなら、プロ、上限に、何度も当たるなら、マックスや、ウルトラ、会社で使うなら、チームか、エンタープライズが、基本です。",
+      "telops": [
+        "1人で試すなら【Pro】",
+        "会社なら【Team・Enterprise】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-29-q-claude-code-plan/b.png",
+      "kicker": "やり方は4通り",
+      "headline": "量と、管理と、払い方",
+      "narration": "違いは、使える量と、誰が管理するかと、払い方の3つ。APIの料金なら、使える額の上限を必ず付けます。",
+      "reading": "違いは、使える量と、誰が管理するかと、払いかたの、みっつ。エー・ピー・アイの料金なら、使える額の上限を、必ず付けます。",
+      "telops": [
+        "違いは【量・管理・払い方】",
+        "APIは【上限を設定】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-29-q-claude-code-plan/c.png",
+      "kicker": "始める前に",
+      "headline": "APIキーを確かめる",
+      "narration": "ANTHROPIC_API_KEYが設定されていると、プランではなくAPIの料金で動くので、先に確かめます。",
+      "reading": "アンソロピック・エー・ピー・アイ・キーが、設定されていると、プランではなく、エー・ピー・アイの料金で動くので、先に、確かめます。",
+      "telops": [
+        "1人か【会社か】",
+        "APIキーがあると【APIの料金】で動く"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-29-q-claude-code-plan/d.png",
+      "kicker": "当社でできること",
+      "headline": "契約の選び方から",
+      "narration": "当社は開発の多くをClaude Codeに任せています。契約の選び方や設定を含めて、導入を代行します。",
+      "reading": "当社は、開発の多くを、クロード・コードに、任せています。契約の選びかたや、設定を含めて、導入を代行します。",
+      "telops": [
+        "社内の開発を【Claude Codeに】",
+        "契約の選び方から【導入の代行】"
+      ]
+    },
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-q-claude-code-plan-8s.mp4",
+      "kicker": "AIエージェントの困りごと",
+      "headline": "1日に何時間、任せますか",
+      "narration": "1日に何時間くらい、Claude Codeに作業を任せそうですか。続きは、エクスブリッジのサイトで。",
+      "reading": "いちにちに、なんじかんくらい、クロード・コードに、作業を、任せそうですか。続きは、エクスブリッジのサイトで。",
+      "telops": [
+        "1日に【何時間】任せるか",
+        "続きは【エクスブリッジのサイト】で"
+      ],
+      "bg_start": 4
+    }
+  ],
+  "kurage_job_id": "17981bd77b1b7d03"
+}

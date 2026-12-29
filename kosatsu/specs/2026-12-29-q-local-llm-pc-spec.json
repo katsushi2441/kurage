@@ -1,0 +1,92 @@
+{
+  "slug": "2026-12-29-q-local-llm-pc-spec",
+  "title": "ローカルLLMに必要なPCのスペック｜GPUのメモリで動かせるモデルが決まる",
+  "blog_url": "https://exbridge.jp/agent/q/local-llm-pc-spec.html",
+  "summary": "ローカルLLMで一番効くのはGPUのメモリの量です。目安は、8GBなら4B前後、10〜12GBなら12B前後の量子化版、24GBなら27B〜31B前後の量子化版。足りない分はCPU側のメモリで動かせますが、速さはかなり落ちます。当社はRTX 3090とRTX 3080のマシンで、Ollamaのgemma4の12Bの量子化版を日常の要約・分類・翻訳に使っています。",
+  "keywords": [
+    "ローカルLLM",
+    "PCスペック",
+    "GPU",
+    "VRAM",
+    "Ollama",
+    "gemma4",
+    "量子化",
+    "RTX 3090",
+    "ゲーミングPC",
+    "グラフィックボード",
+    "エクスブリッジ"
+  ],
+  "bgm": "kpvgen/outputs/acestep_queue/kosatsu-tension-bgm-01.mp3",
+  "bgm_volume": 0.12,
+  "scenes": [
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-q-local-llm-pc-spec-8s.mp4",
+      "kicker": "AIエージェントの困りごと",
+      "headline": "このPCで、動くのか",
+      "narration": "ローカルLLMを試したいけれど、手持ちのゲーミングPCで足りるのか、グラボを買い足すべきか分からない。",
+      "reading": "ローカル・エル・エル・エムを、試したいけれど、手持ちの、ゲーミング・ピー・シーで、足りるのか、グラボを、買い足すべきか、分からない。",
+      "telops": [
+        "手持ちのPCで【足りるのか】",
+        "グラボを【買い足すか】"
+      ],
+      "bg_start": 0
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-29-q-local-llm-pc-spec/a.png",
+      "kicker": "答え",
+      "headline": "効くのはGPUのメモリ",
+      "narration": "一番効くのはGPUのメモリです。8GBなら4B前後、12GBなら12B前後、24GBなら27B前後の量子化版が目安。",
+      "reading": "いちばん効くのは、ジー・ピー・ユーの、メモリです。はちギガなら、よんビー前後、じゅうにギガなら、じゅうにビー前後、にじゅうよんギガなら、にじゅうななビー前後の、量子化版が、目安。",
+      "telops": [
+        "一番効くのは【GPUのメモリ】",
+        "足りないと【遅くなる】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-29-q-local-llm-pc-spec/b.png",
+      "kicker": "やり方は4通り",
+      "headline": "小さめから試す",
+      "narration": "まずはOllamaで4B前後から試せます。小さいモデルは日本語の長い文で間違いが増えるので、実際の文書で確かめます。",
+      "reading": "まずは、オラマで、よんビー前後から、試せます。小さいモデルは、日本語の長い文で、間違いが増えるので、実際の文書で、確かめます。",
+      "telops": [
+        "まずは【4B前後】から",
+        "実際の【文書で試す】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-29-q-local-llm-pc-spec/c.png",
+      "kicker": "始める前に",
+      "headline": "型番とメモリを見る",
+      "narration": "始める前に、GPUの型番とメモリの量を確かめ、使いたい作業と扱う文の長さを決めておきます。",
+      "reading": "始める前に、ジー・ピー・ユーの、型番と、メモリの量を、確かめ、使いたい作業と、扱う文の長さを、決めておきます。",
+      "telops": [
+        "GPUの【型番とメモリ】",
+        "作業と【文の長さ】を決める"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-29-q-local-llm-pc-spec/d.png",
+      "kicker": "当社でできること",
+      "headline": "御社の文書で試す",
+      "narration": "当社はgemma4の12Bの量子化版を、要約や翻訳に使っています。御社の文書で試すところからご相談ください。",
+      "reading": "当社は、ジェマ・フォーの、じゅうにビーの、量子化版を、要約や翻訳に、使っています。御社の文書で、試すところから、ご相談ください。",
+      "telops": [
+        "当社は【12Bの量子化版】を日常に",
+        "御社の文書で【試すところから】"
+      ]
+    },
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-q-local-llm-pc-spec-8s.mp4",
+      "kicker": "AIエージェントの困りごと",
+      "headline": "GPUのメモリ、何GB",
+      "narration": "あなたのGPUには、何GBのメモリが載っていますか。続きは、エクスブリッジのサイトで。",
+      "reading": "あなたの、ジー・ピー・ユーには、なんギガの、メモリが、載っていますか。続きは、エクスブリッジのサイトで。",
+      "telops": [
+        "あなたのGPUは【何GB】",
+        "続きは【エクスブリッジのサイト】で"
+      ],
+      "bg_start": 4
+    }
+  ],
+  "kurage_job_id": "304e3abb653a736d"
+}

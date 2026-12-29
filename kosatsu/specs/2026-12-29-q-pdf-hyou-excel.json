@@ -1,0 +1,92 @@
+{
+  "slug": "2026-12-29-q-pdf-hyou-excel",
+  "title": "PDFの表をエクセルにしたい｜会社のPCの中だけで済む方法",
+  "blog_url": "https://exbridge.jp/solution/q/pdf-hyou-excel.html",
+  "summary": "PDF の表をエクセルにするなら、まず Excel の「データの取得」から PDF を選ぶ方法（Power Query）を試すのが近道で、ネットの変換サイトに書類を上げずに会社のパソコンの中だけで済む。Acrobat があれば Excel 形式への書き出しも使える。紙をスキャンしただけの PDF は文字が画像なので、先に OCR で文字にする。",
+  "keywords": [
+    "PDF エクセル 変換",
+    "PDF 表 Excel",
+    "Power Query",
+    "データの取得",
+    "Acrobat",
+    "OCR",
+    "スキャン PDF",
+    "MarkItDown",
+    "データ入力代行",
+    "エクスブリッジ",
+    "Kurage"
+  ],
+  "bgm": "kpvgen/outputs/acestep_queue/kosatsu-tension-bgm-01.mp3",
+  "bgm_volume": 0.12,
+  "scenes": [
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-q-pdf-hyou-excel-8s.mp4",
+      "kicker": "PDFの困りごと",
+      "headline": "貼ると、列がずれる",
+      "narration": "PDFの表をExcelに貼ると、列がずれて計算もできない。変換サイトに書類を上げられない職場だと、手で打ち直しがちです。",
+      "reading": "ピーディーエフの表を、エクセルに貼ると、列がずれて、計算もできない。変換サイトに、書類を上げられない職場だと、手で、打ち直しがちです。",
+      "telops": [
+        "貼ると【列がずれる】",
+        "変換サイトは【使えない】"
+      ],
+      "bg_start": 0
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-29-q-pdf-hyou-excel/a.png",
+      "kicker": "答え",
+      "headline": "データの取得から読む",
+      "narration": "まずはExcelのデータの取得からPDFを選ぶ方法を試してください。会社のパソコンの中だけで、表を取り出せます。",
+      "reading": "まずは、エクセルの、データの取得から、ピーディーエフを選ぶ方法を、試してください。会社のパソコンの中だけで、表を、取り出せます。",
+      "telops": [
+        "Excelの【データの取得】",
+        "会社の【パソコンの中だけ】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-29-q-pdf-hyou-excel/b.png",
+      "kicker": "やり方の比べ方",
+      "headline": "PDFの種類で選ぶ",
+      "narration": "やり方は4通り。文字の入ったPDFなら、データの取得かAcrobat。スキャンしたPDFは、OCRで文字にしてからです。",
+      "reading": "やり方は、よんとおり。文字の入った、ピーディーエフなら、データの取得か、アクロバット。スキャンした、ピーディーエフは、オーシーアールで、文字にしてからです。",
+      "telops": [
+        "やり方は【4通り】",
+        "スキャンは【OCRが先】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-29-q-pdf-hyou-excel/c.png",
+      "kicker": "始める前に確かめること",
+      "headline": "文字を、選べるか",
+      "narration": "始める前に、PDFの文字をマウスで選べるか試してください。変換後は、合計を元と照らします。",
+      "reading": "始める前に、ピーディーエフの文字を、マウスで、選べるか、試してください。変換後は、合計を、元と、照らします。",
+      "telops": [
+        "文字を【マウスで選べるか】",
+        "合計を【元と照らす】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-29-q-pdf-hyou-excel/d.png",
+      "kicker": "当社でできること",
+      "headline": "実際に測って書いた",
+      "narration": "エクスブリッジは、PDFの表がどう変換されるかを実際に測り、記事にしています。データ入力の代行も受けています。",
+      "reading": "エクスブリッジは、ピーディーエフの表が、どう変換されるかを、実際に測り、記事にしています。データ入力の、代行も、受けています。",
+      "telops": [
+        "変換を【実際に測った】",
+        "データ入力の【代行】"
+      ]
+    },
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-q-pdf-hyou-excel-8s.mp4",
+      "kicker": "PDFの困りごと",
+      "headline": "毎月、何枚ですか",
+      "narration": "その表、毎月何枚、手で打ち直していますか。続きは、エクスブリッジのサイトで。",
+      "reading": "その表、毎月、なんまい、手で、打ち直していますか。続きは、エクスブリッジのサイトで。",
+      "telops": [
+        "毎月【何枚】打ち直す？",
+        "続きは【エクスブリッジのサイト】で"
+      ],
+      "bg_start": 4
+    }
+  ],
+  "kurage_job_id": "ffbece13a59efdbf"
+}

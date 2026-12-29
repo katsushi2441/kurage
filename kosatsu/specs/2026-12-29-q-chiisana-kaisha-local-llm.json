@@ -1,0 +1,92 @@
+{
+  "slug": "2026-12-29-q-chiisana-kaisha-local-llm",
+  "title": "小さな会社でもAIを社内だけで使いたい｜ローカルLLMを1台から広げる順番",
+  "blog_url": "https://exbridge.jp/agent/q/chiisana-kaisha-local-llm.html",
+  "summary": "小さな会社でも、GPUを載せたパソコン1台にOllamaを入れれば、社内のデータを社外に出さずにAIを使い始められます。まず1台で担当者が試し、使えると分かったら社内のサーバーに置いて、Open WebUIのような画面から社員がブラウザで使う形に広げ、決まった業務に組み込むのはその次で十分です。Ollama自体には利用者ごとのログインが無いので、インターネット側には出さず、社内のネットワークだけで使います。",
+  "keywords": [
+    "ローカルLLM",
+    "中小企業",
+    "Ollama",
+    "Open WebUI",
+    "社内AI",
+    "情報漏洩対策",
+    "GPU",
+    "社内サーバー",
+    "AI導入",
+    "生成AI",
+    "エクスブリッジ"
+  ],
+  "bgm": "kpvgen/outputs/acestep_queue/kosatsu-tension-bgm-01.mp3",
+  "bgm_volume": 0.12,
+  "scenes": [
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-q-chiisana-kaisha-local-llm-8s.mp4",
+      "kicker": "小さな会社のローカルLLM",
+      "headline": "社外のAIに入れにくい",
+      "narration": "顧客の情報や図面は、ChatGPTに入れにくい。でもAIで事務は楽にしたい。小さな会社でよく聞く相談です。",
+      "reading": "顧客の情報や、図面は、チャットジーピーティーに、入れにくい。でも、エーアイで、事務は楽にしたい。小さな会社で、よく聞く相談です。",
+      "telops": [
+        "顧客の情報は【外に出せない】",
+        "でも【AIで楽にしたい】"
+      ],
+      "bg_start": 0
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-29-q-chiisana-kaisha-local-llm/a.png",
+      "kicker": "答え",
+      "headline": "パソコン1台から",
+      "narration": "GPUを載せたパソコン1台にOllamaを入れれば、データを外に出さずにAIを使い始められます。",
+      "reading": "ジーピーユーを載せた、パソコンいちだいに、オラマを入れれば、データを、外に出さずに、エーアイを、使い始められます。",
+      "telops": [
+        "始めは【パソコン1台】",
+        "データを【外に出さない】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-29-q-chiisana-kaisha-local-llm/b.png",
+      "kicker": "広げ方は4段階",
+      "headline": "1台→社内→画面→業務",
+      "narration": "1台で試し、社内のサーバーに置き、ブラウザの画面を用意し、業務に組み込む。段階を踏んで広げます。",
+      "reading": "いちだいで試し、社内のサーバーに置き、ブラウザの画面を用意し、業務に組み込む。段階を踏んで、広げます。",
+      "telops": [
+        "広げ方は【4段階】",
+        "いきなり【大きな設備は要らない】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-29-q-chiisana-kaisha-local-llm/c.png",
+      "kicker": "始める前に",
+      "headline": "社内のネットワークだけで",
+      "narration": "任せる作業を3つ程度に絞ること。そしてインターネット側には出さず、社内のネットワークだけで使います。",
+      "reading": "任せる作業を、みっつ程度に絞ること。そして、インターネット側には出さず、社内のネットワークだけで、使います。",
+      "telops": [
+        "任せる作業を【3つに絞る】",
+        "インターネット側に【出さない】"
+      ]
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2026-12-29-q-chiisana-kaisha-local-llm/d.png",
+      "kicker": "当社でできること",
+      "headline": "規模に合った構成を",
+      "narration": "エクスブリッジは、自社のサーバーでOllamaを日常の業務に使っています。御社の規模に合う構成をご相談ください。",
+      "reading": "エクスブリッジは、自社のサーバーで、オラマを、日常の業務に使っています。御社の規模に合う構成を、ご相談ください。",
+      "telops": [
+        "日常の業務で【使っている】",
+        "御社の規模に【合った構成】"
+      ]
+    },
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-q-chiisana-kaisha-local-llm-8s.mp4",
+      "kicker": "小さな会社のローカルLLM",
+      "headline": "最初の3つは、何ですか",
+      "narration": "御社でAIに任せたい作業を、3つ挙げるなら何でしょう。続きは、エクスブリッジのサイトで。",
+      "reading": "御社で、エーアイに任せたい作業を、みっつ挙げるなら、何でしょう。続きは、エクスブリッジのサイトで。",
+      "telops": [
+        "任せたい作業を【3つ】",
+        "続きは【エクスブリッジのサイト】で"
+      ],
+      "bg_start": 4
+    }
+  ],
+  "kurage_job_id": "7176df34771ed714"
+}
