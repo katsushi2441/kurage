@@ -1,0 +1,90 @@
+{
+  "slug": "2027-01-02-gptada",
+  "title": "GPT-Ada とは｜OpenAI が協力企業だけに出した未公開モデル",
+  "blog_url": "https://exbridge.jp/vibeblog/2027-01-02-gpt-ada-toha-openai-voyager.html",
+  "summary": "OpenAI が2026年12月に始めた協力企業向けの Voyager で最初に出した GPT-Ada を、OpenAI の公式の発表から整理します。誰がどこから使えるのか、安全性の書き方、報道の指摘、2024年に終わった昔の ada との違い。",
+  "keywords": [
+    "GPT-Ada",
+    "OpenAI",
+    "Voyager",
+    "Codex",
+    "LLM"
+  ],
+  "bgm": "kpvgen/outputs/acestep_queue/kosatsu-tension-bgm-01.mp3",
+  "bgm_volume": 0.17,
+  "scenes": [
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-gptada-8s.mp4",
+      "kicker": "GPT-Ada",
+      "headline": "一般には未公開",
+      "narration": "GPT-Ada。OpenAIが12月に始めたVoyagerで、最初に出したモデルです。まだ誰でも使えるものではありません。",
+      "reading": "ジーピーティー、エイダ。オープンエーアイが、じゅうにがつに始めたボイジャーで、最初に出したモデルです。まだ誰でも使えるものではありません。",
+      "telops": [
+        "【Voyager】の最初のモデル",
+        "一般には【未公開】"
+      ],
+      "bg_start": 0
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2027-01-02-gptada/s1.jpg",
+      "kicker": "Voyager",
+      "headline": "選ばれた協力企業だけ",
+      "narration": "Voyagerは、選ばれた少数の企業と研究機関が、まだ出していない力を先に使う仕組みです。",
+      "reading": "ボイジャーは、選ばれた少数の企業と研究機関が、まだ出していない力を、先に使う仕組みです。",
+      "telops": [
+        "少数の【協力企業】",
+        "先に【使って】一緒に作る"
+      ],
+      "bg_marks": []
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2027-01-02-gptada/s2.jpg",
+      "kicker": "使える場所",
+      "headline": "Codex と API から",
+      "narration": "協力企業は、CodexとOpenAIのAPI、協力先のサービスから使えます。一般に出す日付は書かれていません。",
+      "reading": "協力企業は、コーデックスと、オープンエーアイのエーピーアイ、協力先のサービスから使えます。一般に出す日付は、書かれていません。",
+      "telops": [
+        "【Codex】と【API】",
+        "一般公開の日付は【未定】"
+      ],
+      "bg_marks": []
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2027-01-02-gptada/s3.jpg",
+      "kicker": "安全性",
+      "headline": "外の評価は見えない",
+      "narration": "OpenAIは安全性の試験を一通り受けたと書いています。一方で報道は、外の評価者が試した様子は見えないと指摘しました。",
+      "reading": "オープンエーアイは、安全性の試験を一通り受けたと書いています。一方で報道は、外の評価者が試した様子は見えない、と指摘しました。",
+      "telops": [
+        "OpenAI は【試験済み】",
+        "報道は【外の評価】を指摘"
+      ],
+      "bg_marks": []
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2027-01-02-gptada/s4.jpg",
+      "kicker": "名前の混同",
+      "headline": "昔の ada とは別",
+      "narration": "GPT-3のadaは2024年1月に提供を終えています。埋め込みのada-002や、Adaという会社とも別のものです。",
+      "reading": "ジーピーティースリーのエイダは、にせんにじゅうよねんいちがつに、提供を終えています。埋め込みのエイダ、ぜろぜろにや、エイダという会社とも、別のものです。",
+      "telops": [
+        "昔の ada は【2024年に終了】",
+        "Ada という【会社】とも別"
+      ],
+      "bg_marks": []
+    },
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-gptada-8s.mp4",
+      "kicker": "まとめ",
+      "headline": "強いモデルの新しい出し方",
+      "narration": "強いモデルを、選んだ相手に用途を決めて出す。その最初の例です。続きは、エクスブリッジのブログで。",
+      "reading": "強いモデルを、選んだ相手に、用途を決めて出す。その最初の例です。続きは、エクスブリッジのブログで。",
+      "telops": [
+        "用途を決めて【出す】",
+        "続きは【エクスブリッジのブログ】で"
+      ],
+      "bg_start": 4
+    }
+  ],
+  "kurage_job_id": "b5bbe357e359595a"
+}

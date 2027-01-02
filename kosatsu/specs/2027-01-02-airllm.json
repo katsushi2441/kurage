@@ -1,0 +1,91 @@
+{
+  "slug": "2027-01-02-airllm",
+  "title": "AirLLM とは｜4GBの GPU で70Bを動かす仕組みと代わりに払うもの",
+  "blog_url": "https://exbridge.jp/vibeblog/2027-01-02-airllm-toha-4gb-gpu-layer-load.html",
+  "summary": "小さな GPU で70B級の言語モデルを動かす Apache-2.0 の Python ライブラリ AirLLM を、GitHub の公式の説明から整理します。1層ずつ読み込む仕組み、4bit・8bit の圧縮、速さとディスクの容量で引き換えにするもの。",
+  "keywords": [
+    "AirLLM",
+    "LLM",
+    "GPU",
+    "VRAM",
+    "ローカルLLM",
+    "Python"
+  ],
+  "bgm": "kpvgen/outputs/acestep_queue/kosatsu-tension-bgm-01.mp3",
+  "bgm_volume": 0.17,
+  "scenes": [
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-airllm-8s.mp4",
+      "kicker": "AirLLM",
+      "headline": "小さなGPUで動かす",
+      "narration": "AirLLM。4GBほどのGPUでも、70B級の言語モデルを動かせるようにするライブラリです。",
+      "reading": "エアーエルエルエム。よんギガバイトほどのジーピーユーでも、ななじゅうビー級の言語モデルを動かせるようにする、ライブラリです。",
+      "telops": [
+        "【4GB】の GPU で",
+        "【70B級】のモデル"
+      ],
+      "bg_start": 0
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2027-01-02-airllm/s1.jpg",
+      "kicker": "仕組み",
+      "headline": "1層ずつ読み込む",
+      "narration": "全部を一度に載せず、層ごとに分けて、今使う1層だけをGPUに読み込みます。メモリは1層の大きさで決まります。",
+      "reading": "全部を一度に載せず、層ごとに分けて、今使ういっそうだけを、ジーピーユーに読み込みます。メモリは、いっそうの大きさで決まります。",
+      "telops": [
+        "【1層ずつ】読み込む",
+        "メモリは【1層分】"
+      ],
+      "bg_marks": []
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2027-01-02-airllm/s2.jpg",
+      "kicker": "代わりに払うもの",
+      "headline": "速さとディスク",
+      "narration": "1トークンごとに全部の層を読み直すので、速さはディスクしだい。最初に分けて保存し直すので、空きも要ります。",
+      "reading": "いちトークンごとに、全部の層を読み直すので、速さはディスクしだい。最初に分けて保存し直すので、空きも要ります。",
+      "telops": [
+        "速さは【ディスク】しだい",
+        "ディスクの【空き】が要る"
+      ],
+      "bg_marks": []
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2027-01-02-airllm/s3.jpg",
+      "kicker": "圧縮",
+      "headline": "4bit と 8bit",
+      "narration": "読み込む量を減らすために、重みを4ビットか8ビットに圧縮できます。公式の説明では最大3倍速くなるとしています。",
+      "reading": "読み込む量を減らすために、重みを、よんビットか、はちビットに圧縮できます。公式の説明では、最大さんばい速くなる、としています。",
+      "telops": [
+        "【4bit・8bit】に圧縮",
+        "公式は【最大3倍】"
+      ],
+      "bg_marks": []
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2027-01-02-airllm/s4.jpg",
+      "kicker": "入れ方",
+      "headline": "pip で入る",
+      "narration": "pip install airllmで入ります。MacはAppleシリコンだけで、今はLlamaと同じ形のモデルに限られます。",
+      "reading": "ピップ、インストール、エアーエルエルエムで入ります。マックは、アップルシリコンだけで、今は、ラマと同じ形のモデルに限られます。",
+      "telops": [
+        "【pip】で入る",
+        "Mac は【制限あり】"
+      ],
+      "bg_marks": []
+    },
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-airllm-8s.mp4",
+      "kicker": "まとめ",
+      "headline": "待てる仕事に向く",
+      "narration": "即答が要る仕事には向きません。大きなモデルの答えを、まず手元で確かめたいときの道具です。続きは、エクスブリッジのブログで。",
+      "reading": "即答が要る仕事には向きません。大きなモデルの答えを、まず手元で確かめたいときの道具です。続きは、エクスブリッジのブログで。",
+      "telops": [
+        "【待てる】仕事に向く",
+        "続きは【エクスブリッジのブログ】で"
+      ],
+      "bg_start": 4
+    }
+  ],
+  "kurage_job_id": "3356731dd3bb3e5d"
+}

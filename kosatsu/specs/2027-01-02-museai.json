@@ -1,0 +1,90 @@
+{
+  "slug": "2027-01-02-museai",
+  "title": "Muse AI とは｜Meta の AI エージェント同士が予定を決める",
+  "blog_url": "https://exbridge.jp/vibeblog/2027-01-02-muse-ai-toha-meta-muse-network.html",
+  "summary": "Meta が2026年9月に米国で始めた個人向けの AI エージェント Muse と、12月に始まった Muse 同士で予定を決める Muse Network を、Meta の公式の発表から整理します。送る前に確かめる仕組みと、同じ名前の別の AI との違い。",
+  "keywords": [
+    "Muse AI",
+    "Meta",
+    "Muse Network",
+    "Muse Spark",
+    "AIエージェント"
+  ],
+  "bgm": "kpvgen/outputs/acestep_queue/kosatsu-tension-bgm-01.mp3",
+  "bgm_volume": 0.17,
+  "scenes": [
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-museai-8s.mp4",
+      "kicker": "Muse AI",
+      "headline": "Meta の AI エージェント",
+      "narration": "Muse AI。Metaが9月に米国で始めた、個人向けのAIエージェントです。中ではモデルのMuse Sparkが動いています。",
+      "reading": "ミューズ、エーアイ。メタが、くがつに米国で始めた、個人向けのエーアイエージェントです。中では、モデルのミューズスパークが動いています。",
+      "telops": [
+        "Meta の【AIエージェント】",
+        "中身は【Muse Spark】"
+      ],
+      "bg_start": 0
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2027-01-02-museai/s1.jpg",
+      "kicker": "Muse とは",
+      "headline": "答えるだけでなく動く",
+      "narration": "メールを送る、旅行を予約する、目標を計画に分ける。質問に答えるだけでなく、実際に仕事をするとされています。",
+      "reading": "メールを送る、旅行を予約する、目標を計画に分ける。質問に答えるだけでなく、実際に仕事をする、とされています。",
+      "telops": [
+        "メールや【予約】まで",
+        "実際に【仕事をする】"
+      ],
+      "bg_marks": []
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2027-01-02-museai/s2.jpg",
+      "kicker": "Muse Network",
+      "headline": "Muse同士で予定調整",
+      "narration": "12月のMuse Networkでは、信頼する相手のMuseとつなぎ、エージェント同士で予定を合わせます。",
+      "reading": "じゅうにがつの、ミューズネットワークでは、信頼する相手のミューズとつなぎ、エージェント同士で予定を合わせます。",
+      "telops": [
+        "信頼する【相手】とつなぐ",
+        "エージェント同士で【予定】"
+      ],
+      "bg_marks": []
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2027-01-02-museai/s3.jpg",
+      "kicker": "確かめる仕組み",
+      "headline": "許した範囲を超える前に",
+      "narration": "やりとりは暗号化され、会話は全部追えます。許した範囲を超える内容を伝える前には、本人に確かめます。",
+      "reading": "やりとりは暗号化され、会話は全部追えます。許した範囲を超える内容を伝える前には、本人に確かめます。",
+      "telops": [
+        "通信は【暗号化】",
+        "超える前に【本人に確認】"
+      ],
+      "bg_marks": []
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2027-01-02-museai/s4.jpg",
+      "kicker": "同じ名前",
+      "headline": "別のMuseもある",
+      "narration": "Microsoftが2025年に発表した、ゲームの画面を作るMuseとは別のものです。日本で使えるかは公式の案内で確かめてください。",
+      "reading": "マイクロソフトが、にせんにじゅうごねんに発表した、ゲームの画面を作るミューズとは、別のものです。日本で使えるかは、公式の案内で確かめてください。",
+      "telops": [
+        "Microsoft の Muse とは【別】",
+        "日本は【公式で確認】"
+      ],
+      "bg_marks": []
+    },
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-museai-8s.mp4",
+      "kicker": "まとめ",
+      "headline": "人が確かめる場所を先に",
+      "narration": "AIに人の代わりをさせるときは、どこで人が確かめるかを先に決める。続きは、エクスブリッジのブログで。",
+      "reading": "エーアイに人の代わりをさせるときは、どこで人が確かめるかを、先に決める。続きは、エクスブリッジのブログで。",
+      "telops": [
+        "確かめる【場所】を先に",
+        "続きは【エクスブリッジのブログ】で"
+      ],
+      "bg_start": 4
+    }
+  ],
+  "kurage_job_id": "0b3286e4626126e3"
+}

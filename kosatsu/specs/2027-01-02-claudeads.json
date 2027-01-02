@@ -1,0 +1,90 @@
+{
+  "slug": "2027-01-02-claudeads",
+  "title": "claude-ads とは｜広告の監査は AI、変更は人の承認のあと",
+  "blog_url": "https://exbridge.jp/vibeblog/2027-01-02-claude-ads-toha-paid-ads-skill.html",
+  "summary": "Claude Code などで Google 広告や Meta 広告のアカウントを監査する MIT ライセンスのスキル claude-ads を、GitHub の公式の説明から整理します。12の広告の場を3段で扱う考え方、既定は読むだけで変更には承認が要る作り、同じ名前の別のものとの違い。",
+  "keywords": [
+    "claude-ads",
+    "Claude Code",
+    "Google広告",
+    "Meta広告",
+    "広告 監査"
+  ],
+  "bgm": "kpvgen/outputs/acestep_queue/kosatsu-tension-bgm-01.mp3",
+  "bgm_volume": 0.17,
+  "scenes": [
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-claudeads-8s.mp4",
+      "kicker": "claude-ads",
+      "headline": "広告を監査するスキル",
+      "narration": "claude-ads。Claude Codeなどで、Google広告やMeta広告のアカウントを監査する、オープンソースのスキルです。",
+      "reading": "クロード、アズ。クロードコードなどで、グーグル広告や、メタ広告のアカウントを監査する、オープンソースのスキルです。",
+      "telops": [
+        "Claude Code の【スキル】",
+        "広告を【監査】する"
+      ],
+      "bg_start": 0
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2027-01-02-claudeads/s1.jpg",
+      "kicker": "3段で扱う",
+      "headline": "点数はGoogleとMeta",
+      "narration": "対象は12の広告の場。点数まで出すのはGoogleとMetaだけで、根拠のデータが6割そろったときに限ります。",
+      "reading": "対象は、じゅうにの広告の場。点数まで出すのは、グーグルとメタだけで、根拠のデータが、ろくわりそろったときに限ります。",
+      "telops": [
+        "対象は【12】の場",
+        "点数は【Google と Meta】"
+      ],
+      "bg_marks": []
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2027-01-02-claudeads/s2.jpg",
+      "kicker": "コマンド",
+      "headline": "/ads audit で監査",
+      "narration": "スラッシュ ads audit で監査、ads mathで広告費と売上の計算、ads reportで報告書を作ります。",
+      "reading": "スラッシュ、アズ、オーディットで監査、アズ、マスで、広告費と売上の計算、アズ、レポートで、報告書を作ります。",
+      "telops": [
+        "【/ads audit】で監査",
+        "報告書まで【作る】"
+      ],
+      "bg_marks": []
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2027-01-02-claudeads/s3.jpg",
+      "kicker": "既定は読むだけ",
+      "headline": "変更は承認のあと",
+      "narration": "既定では読むだけです。設定を変えるには、対象の指定、前後の差、持ち主の承認、元に戻す道がそろう必要があります。",
+      "reading": "既定では、読むだけです。設定を変えるには、対象の指定、前後の差、持ち主の承認、元に戻す道が、そろう必要があります。",
+      "telops": [
+        "既定は【読むだけ】",
+        "変更は【承認】のあと"
+      ],
+      "bg_marks": []
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2027-01-02-claudeads/s4.jpg",
+      "kicker": "同じ名前",
+      "headline": "同じ名前の別もの",
+      "narration": "同じ名前の別のリポジトリもあります。Claudeに広告を入れないというAnthropicの表明とも別の話です。",
+      "reading": "同じ名前の、別のリポジトリもあります。クロードに広告を入れない、というアンソロピックの表明とも、別の話です。",
+      "telops": [
+        "同じ名前の【別のリポジトリ】",
+        "Claude の【広告】とも別"
+      ],
+      "bg_marks": []
+    },
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-claudeads-8s.mp4",
+      "kicker": "まとめ",
+      "headline": "点検は AI、決めるのは人",
+      "narration": "点検と案づくりはAI、変えるのは人が承認したものだけ。続きは、エクスブリッジのブログで。",
+      "reading": "点検と案づくりはエーアイ、変えるのは、人が承認したものだけ。続きは、エクスブリッジのブログで。",
+      "telops": [
+        "点検は【AI】、決めるのは【人】",
+        "続きは【エクスブリッジのブログ】で"
+      ],
+      "bg_start": 4
+    }
+  ],
+  "kurage_job_id": "f38aae810569dd85"
+}

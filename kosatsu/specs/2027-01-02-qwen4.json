@@ -1,0 +1,91 @@
+{
+  "slug": "2027-01-02-qwen4",
+  "title": "Qwen4 35B A3B とは｜総35B・動くのは約3Bの MoE",
+  "blog_url": "https://exbridge.jp/vibeblog/2027-01-02-qwen4-35b-a3b-toha-moe-gguf.html",
+  "summary": "Alibaba の Qwen チームが2026年12月に Apache-2.0 で公開した Qwen4-35B-A3B を、公式の記事とモデルカードから整理します。名前の35BとA3Bの意味、256個の専門家のうち動く数、100万トークンの文脈、GGUF で手元に落とすときの大きさ。",
+  "keywords": [
+    "Qwen4",
+    "Qwen4-35B-A3B",
+    "MoE",
+    "LLM",
+    "GGUF",
+    "ローカルLLM"
+  ],
+  "bgm": "kpvgen/outputs/acestep_queue/kosatsu-tension-bgm-01.mp3",
+  "bgm_volume": 0.17,
+  "scenes": [
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-qwen4-8s.mp4",
+      "kicker": "Qwen4 35B A3B",
+      "headline": "名前の数字を読む",
+      "narration": "Qwen4 35B A3B。12月に公開された、Qwen 4 の最初のモデルです。名前の数字の意味から見ていきます。",
+      "reading": "クウェンフォー、さんじゅうごビー、エースリービー。じゅうにがつに公開された、クウェンフォーの最初のモデルです。名前の数字の意味から見ていきます。",
+      "telops": [
+        "【Apache-2.0】で公開",
+        "名前の【数字】を読む"
+      ],
+      "bg_start": 0
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2027-01-02-qwen4/s1.jpg",
+      "kicker": "35B と A3B",
+      "headline": "動くのは約30億だけ",
+      "narration": "35Bは本体のパラメータがおよそ350億。A3BのAはActiveで、1トークンで動くのはおよそ30億だけです。",
+      "reading": "さんじゅうごビーは、本体のパラメータが、およそさんびゃくごじゅうおく。エースリービーのエーは、アクティブで、いちトークンで動くのは、およそさんじゅうおくだけです。",
+      "telops": [
+        "本体は【約350億】",
+        "動くのは【約30億】"
+      ],
+      "bg_marks": []
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2027-01-02-qwen4/s2.jpg",
+      "kicker": "中の作り",
+      "headline": "256個の専門家",
+      "narration": "256個の専門家のうち、1トークンで動くのは8個と共有の1個。文脈は最初から100万トークンです。",
+      "reading": "にひゃくごじゅうろっこの専門家のうち、いちトークンで動くのは、はっこと、共有のいっこ。文脈は、最初から、ひゃくまんトークンです。",
+      "telops": [
+        "専門家は【256個】",
+        "文脈は【100万トークン】"
+      ],
+      "bg_marks": []
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2027-01-02-qwen4/s3.jpg",
+      "kicker": "性能",
+      "headline": "公表値で読む",
+      "narration": "モデルカードに文字で載っている数字は一部だけ。比べるときは、自分の仕事の問題で確かめるのが確かです。",
+      "reading": "モデルカードに、文字で載っている数字は、一部だけ。比べるときは、自分の仕事の問題で確かめるのが確かです。",
+      "telops": [
+        "数字は【公表値】",
+        "自分の仕事で【確かめる】"
+      ],
+      "bg_marks": []
+    },
+    {
+      "bg": "kurage/kosatsu/assets/2027-01-02-qwen4/s4.jpg",
+      "kicker": "動かし方",
+      "headline": "容れ物は35Bより大きい",
+      "narration": "vLLMやSGLangで立ち上げられます。GGUFのQ4_K_Mでもおよそ33GBあり、名前の35Bより大きな容れ物が要ります。",
+      "reading": "ブイエルエルエムや、エスジーラングで立ち上げられます。ジージーユーエフの、キューフォーでも、およそさんじゅうさんギガバイトあり、名前のさんじゅうごビーより大きな容れ物が要ります。",
+      "telops": [
+        "Q4_K_M で【約33GB】",
+        "先に【メモリ】を確かめる"
+      ],
+      "bg_marks": []
+    },
+    {
+      "bg": "kpvgen/outputs/h3_queue/h3-kosatsu-qwen4-8s.mp4",
+      "kicker": "まとめ",
+      "headline": "載るかを先に確かめる",
+      "narration": "長い資料と画像を自社のサーバーで読ませたい会社の候補です。続きは、エクスブリッジのブログで。",
+      "reading": "長い資料と画像を、自社のサーバーで読ませたい会社の候補です。続きは、エクスブリッジのブログで。",
+      "telops": [
+        "自社の【サーバー】で",
+        "続きは【エクスブリッジのブログ】で"
+      ],
+      "bg_start": 4
+    }
+  ],
+  "kurage_job_id": "4ccf6802b36f176a"
+}
